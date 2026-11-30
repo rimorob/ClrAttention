@@ -1,0 +1,23 @@
+"dataset","pairs","n","a","b","spearman"
+"ecomac","registered candidate pairs",209450,"Q-comb","Q-stou",0.941215781869483
+"ecomac","registered candidate pairs",209450,"Q-comb","X-comb",0.850222972679455
+"ecomac","registered candidate pairs",209450,"Q-comb","X-stou",0.726796723602994
+"ecomac","registered candidate pairs",209450,"Q-comb","N",0.871234608332595
+"ecomac","registered candidate pairs",209450,"Q-stou","X-comb",0.783548803962225
+"ecomac","registered candidate pairs",209450,"Q-stou","X-stou",0.733955089330248
+"ecomac","registered candidate pairs",209450,"Q-stou","N",0.918317094370921
+"ecomac","registered candidate pairs",209450,"X-comb","X-stou",0.912650858426523
+"ecomac","registered candidate pairs",209450,"X-comb","N",0.872012718572006
+"ecomac","registered candidate pairs",209450,"X-stou","N",0.91210197115788
+"ecomac","random upper-triangle sample",1000000,"registered s","Q-comb",0.893866643119155
+"ecomac","random upper-triangle sample",1000000,"registered s","Q-stou",0.916675419894768
+"ecomac","random upper-triangle sample",1000000,"registered s","X-comb",0.894799867559876
+"ecomac","random upper-triangle sample",1000000,"registered s","X-stou",0.919488252954802
+"ecomac","random upper-triangle sample",1000000,"Q-comb","Q-stou",0.995515829749921
+"ecomac","random upper-triangle sample",1000000,"Q-comb","X-comb",0.999450031238363
+"ecomac","random upper-triangle sample",1000000,"Q-stou","X-stou",0.999051026908516
+"ecomac","random upper-triangle sample",1000000,"X-comb","X-stou",0.993882930924247
+"ecomac","random upper-triangle sample, registered s > 0",525330,"registered s","Q-comb",0.883678809504164
+"ecomac","random upper-triangle sample, registered s > 0",525330,"registered s","Q-stou",0.936870771159843
+"ecomac","random upper-triangle sample, registered s > 0",525330,"registered s","X-comb",0.875573914434333
+"ecomac","random upper-triangle sample, registered s > 0",525330,"registered s","X-stou",0.936094833875423
