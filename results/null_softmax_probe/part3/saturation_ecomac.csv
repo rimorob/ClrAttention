@@ -1,0 +1,2 @@
+"dataset","calibration","n_candidate_pairs","q_floor","share_pairs_both_q_at_floor","share_pairs_either_q_at_floor","share_genes_with_a_saturated_candidate","share_pairs_either_tail_at_lafloor_G0","share_pairs_either_tail_at_lafloor_C1","share_pairs_either_tail_at_lafloor_C2"
+"ecomac","Q0",209450,2.38771758076455e-05,1,1,1,0,0,0

@@ -1,0 +1,5 @@
+"dataset","fit","share_rows_prop_above_fit99_gt_1pct","median_prop_above_fit99","q10_prop","q90_prop"
+"m3d","C1 observed rows (fixed df)",1,0.188780260707635,0.14804469273743,0.219972067039106
+"m3d","C2 observed rows (fitted df)",1,0.100791433891993,0.0621508379888268,0.144087523277467
+"m3d","G0 observed rows (null fit from all permutations)",1,0.924348230912477,0.801443202979516,0.973929236499069
+"m3d","G0 held-out permutation 10 rows (null fit from 1..9)",0.999767279497324,0.018389199255121,0.0151303538175047,0.0216480446927374

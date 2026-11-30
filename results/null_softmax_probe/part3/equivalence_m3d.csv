@@ -1,0 +1,12 @@
+"dataset","pairs","n","variant","spearman_with_Q_comb","spearman_with_N"
+"m3d","registered candidate pairs",214850,"C1-comb",0.89034646315553,0.866346103322227
+"m3d","registered candidate pairs",214850,"C1-stou",0.825715886535323,0.926017667435383
+"m3d","registered candidate pairs",214850,"C2-comb",0.88750507980365,0.869807862784851
+"m3d","registered candidate pairs",214850,"C2-stou",0.823531624109432,0.923589293643895
+"m3d","registered candidate pairs",214850,"G0-comb",0.591048014876463,0.582919168154453
+"m3d","registered candidate pairs",214850,"G0-stou",0.587254880785443,0.582282177126992
+"m3d","registered candidate pairs",214850,"Q0-comb",0.0240453482452225,0.0274708640841578
+"m3d","registered candidate pairs",214850,"Q0-stou",0.0240453482452225,0.0274708640841578
+"m3d","registered candidate pairs",214850,"Q-comb",1,0.876830440526567
+"m3d","registered candidate pairs",214850,"X-comb",0.872968280736735,0.891369221693
+"m3d","registered candidate pairs",214850,"N",0.876830440526567,1
