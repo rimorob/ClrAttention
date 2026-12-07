@@ -1,0 +1,12 @@
+[07:57:16] options: ds=ecomac genes=0 tag= out=results/hc_eig_scoring 
+[07:57:52] regulons >= 5 genes: SC 149, all 191; complexes 124 
+[07:58:10] arm LOCAL read: 18 s 
+[07:58:27] arm V2 read: 17 s 
+[07:58:45] arm FLAT50 read: 17 s 
+[07:59:02] arm HCU read: 17 s 
+[07:59:19] arm HCL read: 17 s 
+[07:59:37] arm EIG read: 18 s 
+[07:59:37] per-regulon tables written; FliZ regulon rows: TF:FliZ, TF:FliZ, TF:FliZ, TF:FliZ, TF:FliZ, TF:FliZ, TF:FliZ, TF:FliZ, TF:FliZ, TF:FliZ, TF:FliZ, TF:FliZ 
+[07:59:38] SC: weighted AP equals ap_fast/base (max abs diff 0) 
+[08:03:43] all: weighted AP equals ap_fast/base (max abs diff 0) 
+[08:08:40] done: 684 s, peak RSS 2.81 GB 

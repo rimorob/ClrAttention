@@ -1,0 +1,60 @@
+[07:40:57] options: ds=ecomac threads=4 genes=400 tag=_smoke out=results/hc_eig_scoring/smoke 
+[07:41:21] ecomac: 400 genes x 2198 experiments [SMOKE SUBSET, synthetic truths, reuse gates skipped] 
+[07:41:21] truths: SC (50403 pairs, 4792 pos); all (47278 pairs, 5304 pos); complexes (52975 pairs, 4951 pos) 
+[07:41:23] MI + CLR fit: 2 s 
+[07:41:23] genes with a positive candidate: 400 of 400; V2 tau 0.65722636 
+[07:41:24] arm LOCAL   scored; SC pooled 1.018, all pooled 1.035, complexes pooled 1.011, SC tf 0.994, all tf 0.992 (0 s) 
+[07:41:24] arm V2      scored; SC pooled 1.014, all pooled 1.028, complexes pooled 1.003, SC tf 0.988, all tf 0.996 (0 s) 
+[07:41:24] rho_hat = 0.7018 
+[07:41:25] arm E: 14 of 400 rows with a fit failure/fallback (glm:14); 1 s 
+[07:41:25] H-G: k* median 10, q10 4, q90 22, share k* = 0 0.0000, share k* >= 50 0.0000 
+[07:41:26] arm FLAT50  scored; SC pooled 1.038, all pooled 1.087, complexes pooled 0.967, SC tf 1.047, all tf 0.964 (0 s) 
+[07:41:26] arm HCU     scored; SC pooled 1.005, all pooled 1.019, complexes pooled 1.036, SC tf 0.994, all tf 1.003 (0 s) 
+[07:41:26] arm HCL     scored; SC pooled 1.005, all pooled 1.018, complexes pooled 1.034, SC tf 0.996, all tf 1.001 (0 s) 
+[07:41:26] HCU abstaining rows 0, HCL abstaining rows 8 (k* = 0 or sum of 1 - lfdr < 1) 
+[07:41:27] eigengene  1: var 0.1922, best gene b3659, R2 (1 gene / 3 genes) recomputed 0.578 / 0.827 (original 0.593 / 0.841), match 1.000 / 1.000 -> keep 
+[07:41:28] eigengene  2: var 0.0853, best gene b3705, R2 (1 gene / 3 genes) recomputed 0.567 / 0.799 (original 0.587 / 0.827), match 1.000 / 0.999 -> keep 
+[07:41:29] eigengene  3: var 0.0620, best gene b1414, R2 (1 gene / 3 genes) recomputed 0.403 / 0.643 (original 0.424 / 0.678), match 1.000 / 0.998 -> keep 
+[07:41:29] eigengene  4: var 0.0477, best gene b4343, R2 (1 gene / 3 genes) recomputed 0.236 / 0.401 (original 0.288 / 0.694), match 0.994 / 0.821 -> keep 
+[07:41:30] eigengene  5: var 0.0449, best gene b3829, R2 (1 gene / 3 genes) recomputed 0.515 / 0.678 (original 0.542 / 0.757), match 0.986 / 0.983 -> keep 
+[07:41:31] eigengene  6: var 0.0390, best gene b4332, R2 (1 gene / 3 genes) recomputed 0.225 / 0.606 (original 0.245 / 0.630), match 0.998 / 0.996 -> keep 
+[07:41:32] eigengene  7: var 0.0303, best gene b1055, R2 (1 gene / 3 genes) recomputed 0.131 / 0.491 (original 0.267 / 0.548), match 0.923 / 0.993 -> keep 
+[07:41:32] eigengene  8: var 0.0294, best gene b1587, R2 (1 gene / 3 genes) recomputed 0.363 / 0.587 (original 0.347 / 0.661), match 0.980 / 0.976 -> keep 
+[07:41:33] eigengene  9: var 0.0242, best gene b1890, R2 (1 gene / 3 genes) recomputed 0.233 / 0.451 (original 0.292 / 0.590), match 0.956 / 0.965 -> keep 
+[07:41:34] eigengene 10: var 0.0203, best gene b1317, R2 (1 gene / 3 genes) recomputed 0.198 / 0.429 (original 0.211 / 0.482), match 0.999 / 0.995 -> keep 
+[07:41:35] eigengene 11: var 0.0183, best gene b1683, R2 (1 gene / 3 genes) recomputed 0.058 / 0.187 (original 0.153 / 0.468), match 0.910 / 0.764 -> keep 
+[07:41:35] eigengene 12: var 0.0171, best gene b0920, R2 (1 gene / 3 genes) recomputed 0.114 / 0.164 (original 0.139 / 0.386), match 0.984 / 0.906 -> keep 
+[07:41:36] eigengene 13: var 0.0159, best gene b4332, R2 (1 gene / 3 genes) recomputed 0.194 / 0.418 (original 0.157 / 0.438), match 0.972 / 0.968 -> keep 
+[07:41:37] eigengene 14: var 0.0136, best gene b1289, R2 (1 gene / 3 genes) recomputed 0.111 / 0.299 (original 0.129 / 0.410), match 0.995 / 0.953 -> keep 
+[07:41:37] eigengene 15: var 0.0128, best gene b2198, R2 (1 gene / 3 genes) recomputed 0.136 / 0.298 (original 0.132 / 0.321), match 0.996 / 0.992 -> keep 
+[07:41:38] eigengene 16: var 0.0119, best gene b0546, R2 (1 gene / 3 genes) recomputed 0.164 / 0.311 (original 0.170 / 0.399), match 0.975 / 0.935 -> keep 
+[07:41:39] eigengene 17: var 0.0114, best gene b0466, R2 (1 gene / 3 genes) recomputed 0.133 / 0.340 (original 0.145 / 0.425), match 0.987 / 0.984 -> keep 
+[07:41:40] eigengene 18: var 0.0095, best gene b3936, R2 (1 gene / 3 genes) recomputed 0.090 / 0.155 (original 0.142 / 0.325), match 0.965 / 0.803 -> keep 
+[07:41:40] eigengene 19: var 0.0090, best gene b1841, R2 (1 gene / 3 genes) recomputed 0.099 / 0.203 (original 0.104 / 0.317), match 0.992 / 0.819 -> keep 
+[07:41:41] eigengene 20: var 0.0086, best gene b1243, R2 (1 gene / 3 genes) recomputed 0.025 / 0.034 (original 0.151 / 0.357), match 0.601 / 0.578 -> keep 
+[07:41:42] eigengene 21: var 0.0082, best gene b4244, R2 (1 gene / 3 genes) recomputed 0.023 / 0.072 (original 0.086 / 0.298), match 0.682 / 0.667 -> keep 
+[07:41:42] eigengene 22: var 0.0075, best gene b0989, R2 (1 gene / 3 genes) recomputed 0.045 / 0.036 (original 0.091 / 0.292), match 0.944 / 0.543 -> keep 
+[07:41:43] eigengene 23: var 0.0070, best gene b0015, R2 (1 gene / 3 genes) recomputed 0.046 / 0.198 (original 0.088 / 0.257), match 0.990 / 0.991 -> keep 
+[07:41:44] eigengene 24: var 0.0066, best gene b2155, R2 (1 gene / 3 genes) recomputed 0.054 / 0.064 (original 0.188 / 0.326), match 0.656 / 0.552 -> keep 
+[07:41:45] eigengene 25: var 0.0061, best gene b0291, R2 (1 gene / 3 genes) recomputed 0.049 / 0.079 (original 0.108 / 0.281), match 0.832 / 0.642 -> keep 
+[07:41:45] eigengene 26: var 0.0060, best gene b1321, R2 (1 gene / 3 genes) recomputed 0.043 / 0.081 (original 0.066 / 0.196), match 0.989 / 0.778 -> keep 
+[07:41:46] eigengene 27: var 0.0058, best gene b3665, R2 (1 gene / 3 genes) recomputed 0.041 / 0.145 (original 0.058 / 0.216), match 0.970 / 0.769 -> keep 
+[07:41:47] eigengene 28: var 0.0056, best gene b2600, R2 (1 gene / 3 genes) recomputed 0.066 / 0.140 (original 0.080 / 0.207), match 0.975 / 0.936 -> keep 
+[07:41:47] eigengene 29: var 0.0051, best gene b0294, R2 (1 gene / 3 genes) recomputed 0.016 / 0.039 (original 0.059 / 0.180), match 0.675 / 0.765 -> keep 
+[07:41:48] eigengene 30: var 0.0049, best gene b3559, R2 (1 gene / 3 genes) recomputed 0.047 / 0.125 (original 0.057 / 0.216), match 0.987 / 0.932 -> keep 
+[07:41:49] eigengene 31: var 0.0047, best gene b2000, R2 (1 gene / 3 genes) recomputed 0.017 / 0.052 (original 0.054 / 0.181), match 0.780 / 0.797 -> keep 
+[07:41:50] eigengene 32: var 0.0046, best gene b0791, R2 (1 gene / 3 genes) recomputed 0.050 / 0.043 (original 0.069 / 0.182), match 0.971 / 0.561 -> keep 
+[07:41:50] eigengene 33: var 0.0044, best gene b1167, R2 (1 gene / 3 genes) recomputed 0.005 / 0.017 (original 0.054 / 0.187), match 0.669 / 0.590 -> keep 
+[07:41:51] eigengene 34: var 0.0042, best gene b0015, R2 (1 gene / 3 genes) recomputed 0.029 / 0.039 (original 0.071 / 0.156), match 0.790 / 0.677 -> keep 
+[07:41:52] eigengene 35: var 0.0041, best gene b3744, R2 (1 gene / 3 genes) recomputed 0.030 / 0.112 (original 0.054 / 0.147), match 0.968 / 0.955 -> keep 
+[07:41:52] eigengene 36: var 0.0041, best gene b2752, R2 (1 gene / 3 genes) recomputed 0.004 / 0.008 (original 0.042 / 0.180), match 0.576 / 0.400 -> keep 
+[07:41:53] eigengene 37: var 0.0038, best gene b2555, R2 (1 gene / 3 genes) recomputed 0.037 / 0.069 (original 0.051 / 0.143), match 0.985 / 0.824 -> keep 
+[07:41:54] eigengene 38: var 0.0037, best gene b3553, R2 (1 gene / 3 genes) recomputed 0.046 / 0.052 (original 0.054 / 0.120), match 0.900 / 0.854 -> keep 
+[07:41:54] eigengene 39: var 0.0037, best gene b3020, R2 (1 gene / 3 genes) recomputed 0.023 / 0.030 (original 0.035 / 0.141), match 0.898 / 0.564 -> keep 
+[07:41:55] eigengene 40: var 0.0034, best gene b2260, R2 (1 gene / 3 genes) recomputed 0.001 / 0.006 (original 0.043 / 0.143), match 0.633 / 0.257 -> keep 
+[07:41:55] eigengene screen: 0 of 40 dropped (29 s); kept 40 
+[07:41:55] EIG row builder without eigengene nodes vs registered LOCAL attention: max abs diff 0 
+[07:41:57] gene block of the augmented MI vs the original: max abs diff 0 
+[07:41:57] EIG graph: 440 nodes; genes with at least one eigengene among their candidates 400 (mean 3.65 eigengenes per gene) 
+[07:41:58] arm EIG     scored; SC pooled 1.017, all pooled 1.028, complexes pooled 1.013, SC tf 0.988, all tf 0.989 (0 s) 
+[07:41:58] done: 61 s, peak RSS 1.64 GB 

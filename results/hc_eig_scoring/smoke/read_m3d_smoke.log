@@ -1,0 +1,12 @@
+[07:42:59] options: ds=m3d genes=500 tag=_smoke out=results/hc_eig_scoring/smoke 
+[07:43:10] regulons >= 5 genes: SC 60, all 60; complexes 30 
+[07:43:11] arm LOCAL read: 1 s 
+[07:43:12] arm V2 read: 1 s 
+[07:43:13] arm FLAT50 read: 1 s 
+[07:43:14] arm HCU read: 1 s 
+[07:43:15] arm HCL read: 1 s 
+[07:43:16] arm EIG read: 1 s 
+[07:43:16] per-regulon tables written; FliZ regulon rows:  
+[07:43:16] SC: weighted AP equals ap_fast/base (max abs diff 0) 
+[07:43:21] all: weighted AP equals ap_fast/base (max abs diff 0) 
+[07:43:26] done: 27 s, peak RSS 1.21 GB 

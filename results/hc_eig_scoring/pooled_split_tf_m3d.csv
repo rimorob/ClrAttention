@@ -1,0 +1,55 @@
+"dataset","truth","arm","group","n_pairs","n_pos","aupr_over_base"
+"m3d","SC","LOCAL","all pairs",1762067,166112,1.72077799557486
+"m3d","SC","LOCAL","pair involves a TF",261714,24845,1.38231552112704
+"m3d","SC","LOCAL","pair involves no TF",1500353,141267,1.7804671874127
+"m3d","all","LOCAL","all pairs",3031397,365163,1.55545209099172
+"m3d","all","LOCAL","pair involves a TF",385772,47397,1.23243815596038
+"m3d","all","LOCAL","pair involves no TF",2645625,317766,1.60465302434481
+"m3d","complexes","LOCAL","all pairs",156267,1150,26.1020947627331
+"m3d","complexes","LOCAL","pair involves a TF",2787,18,10.6969132284849
+"m3d","complexes","LOCAL","pair involves no TF",153480,1132,26.3980848913435
+"m3d","SC","V2","all pairs",1762067,166112,1.5613541788417
+"m3d","SC","V2","pair involves a TF",261714,24845,1.2877810196216
+"m3d","SC","V2","pair involves no TF",1500353,141267,1.60964009425377
+"m3d","all","V2","all pairs",3031397,365163,1.44046427527346
+"m3d","all","V2","pair involves a TF",385772,47397,1.17681600815721
+"m3d","all","V2","pair involves no TF",2645625,317766,1.48108808298091
+"m3d","complexes","V2","all pairs",156267,1150,21.1642496868697
+"m3d","complexes","V2","pair involves a TF",2787,18,4.78444609588408
+"m3d","complexes","V2","pair involves no TF",153480,1132,21.4061906684329
+"m3d","SC","FLAT50","all pairs",1762067,166112,1.59584367415325
+"m3d","SC","FLAT50","pair involves a TF",261714,24845,1.36074655323163
+"m3d","SC","FLAT50","pair involves no TF",1500353,141267,1.63713577752992
+"m3d","all","FLAT50","all pairs",3031397,365163,1.50823868470926
+"m3d","all","FLAT50","pair involves a TF",385772,47397,1.23558885209156
+"m3d","all","FLAT50","pair involves no TF",2645625,317766,1.5491791713397
+"m3d","complexes","FLAT50","all pairs",156267,1150,26.0388633162912
+"m3d","complexes","FLAT50","pair involves a TF",2787,18,2.01422184944225
+"m3d","complexes","FLAT50","pair involves no TF",153480,1132,26.417026122209
+"m3d","SC","HCU","all pairs",1762067,166112,1.66113837620559
+"m3d","SC","HCU","pair involves a TF",261714,24845,1.36442025920086
+"m3d","SC","HCU","pair involves no TF",1500353,141267,1.71306210489416
+"m3d","all","HCU","all pairs",3031397,365163,1.54019968802704
+"m3d","all","HCU","pair involves a TF",385772,47397,1.23417345592831
+"m3d","all","HCU","pair involves no TF",2645625,317766,1.58646406284718
+"m3d","complexes","HCU","all pairs",156267,1150,27.5674910132897
+"m3d","complexes","HCU","pair involves a TF",2787,18,2.0231798919366
+"m3d","complexes","HCU","pair involves no TF",153480,1132,27.9577313904783
+"m3d","SC","HCL","all pairs",1762067,166112,1.67310561857484
+"m3d","SC","HCL","pair involves a TF",261714,24845,1.37820741478022
+"m3d","SC","HCL","pair involves no TF",1500353,141267,1.72498017664384
+"m3d","all","HCL","all pairs",3031397,365163,1.54379594572529
+"m3d","all","HCL","pair involves a TF",385772,47397,1.2436124188383
+"m3d","all","HCL","pair involves no TF",2645625,317766,1.58926581619861
+"m3d","complexes","HCL","all pairs",156267,1150,26.53387050367
+"m3d","complexes","HCL","pair involves a TF",2787,18,2.03087893024184
+"m3d","complexes","HCL","pair involves no TF",153480,1132,26.8996011751423
+"m3d","SC","EIG","all pairs",1762067,166112,1.72182772302432
+"m3d","SC","EIG","pair involves a TF",261714,24845,1.37396113635436
+"m3d","SC","EIG","pair involves no TF",1500353,141267,1.78334575184474
+"m3d","all","EIG","all pairs",3031397,365163,1.5573020218278
+"m3d","all","EIG","pair involves a TF",385772,47397,1.23644266414334
+"m3d","all","EIG","pair involves no TF",2645625,317766,1.60615785832891
+"m3d","complexes","EIG","all pairs",156267,1150,26.1827971031932
+"m3d","complexes","EIG","pair involves a TF",2787,18,10.6470854276505
+"m3d","complexes","EIG","pair involves no TF",153480,1132,26.4827946165221
