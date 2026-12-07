@@ -1,0 +1,4 @@
+"dataset","variant","n_pairs","spearman_with_Qcomb_logit"
+"ecomac","R-glob",209450,0.783006021759692
+"ecomac","R-row",209450,0.790246075541273
+"ecomac","E",209450,0.385358509445826

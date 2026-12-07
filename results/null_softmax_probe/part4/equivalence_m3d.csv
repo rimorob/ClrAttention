@@ -1,0 +1,4 @@
+"dataset","variant","n_pairs","spearman_with_Qcomb_logit"
+"m3d","R-glob",214850,0.788129672326947
+"m3d","R-row",214850,0.795837646391673
+"m3d","E",214850,0.461112123729645
