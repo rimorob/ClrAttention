@@ -1,0 +1,97 @@
+"dataset","truth","exclusion","method","ratio"
+"m3d","SC","none (original)","CLR",6.75224880911245
+"m3d","SC","none (original)","aCLR",5.17018992587461
+"m3d","SC","none (original)","tcaCLR",5.83966841041718
+"m3d","SC","none (original)","tcaCLR2",4.38533641679374
+"m3d","SC","none (original)","GENIE3",6.5419302028981
+"m3d","SC","none (original)","PIDC",5.53290181765513
+"m3d","SC","none (original)","GRNBoost2",5.17397910316619
+"m3d","SC","none (original)","abs_r",3.74363875683409
+"m3d","SC","excl b1921 (main head TF)","CLR",7.84551078582084
+"m3d","SC","excl b1921 (main head TF)","aCLR",5.25104709215388
+"m3d","SC","excl b1921 (main head TF)","tcaCLR",7.80056036029332
+"m3d","SC","excl b1921 (main head TF)","tcaCLR2",6.07277398743711
+"m3d","SC","excl b1921 (main head TF)","GENIE3",6.88841620727546
+"m3d","SC","excl b1921 (main head TF)","PIDC",5.97635488435528
+"m3d","SC","excl b1921 (main head TF)","GRNBoost2",5.3057919562865
+"m3d","SC","excl b1921 (main head TF)","abs_r",4.59026330647301
+"m3d","SC","excl union of top-100 TFs (b1891+b1892+b1921)","CLR",5.76042250061239
+"m3d","SC","excl union of top-100 TFs (b1891+b1892+b1921)","aCLR",4.87495308324219
+"m3d","SC","excl union of top-100 TFs (b1891+b1892+b1921)","tcaCLR",4.83791054512277
+"m3d","SC","excl union of top-100 TFs (b1891+b1892+b1921)","tcaCLR2",2.86233039194035
+"m3d","SC","excl union of top-100 TFs (b1891+b1892+b1921)","GENIE3",5.92936400751389
+"m3d","SC","excl union of top-100 TFs (b1891+b1892+b1921)","PIDC",4.20313307374463
+"m3d","SC","excl union of top-100 TFs (b1891+b1892+b1921)","GRNBoost2",5.14755597887362
+"m3d","SC","excl union of top-100 TFs (b1891+b1892+b1921)","abs_r",3.70245147180158
+"m3d","SC","null: one random TF removed (median over 100 draws)","CLR",6.73819518927313
+"m3d","SC","null: one random TF removed (median over 100 draws)","aCLR",5.16542686676283
+"m3d","SC","null: one random TF removed (median over 100 draws)","tcaCLR",5.82616962835482
+"m3d","SC","null: one random TF removed (median over 100 draws)","tcaCLR2",4.37738093478421
+"m3d","SC","null: one random TF removed (median over 100 draws)","GENIE3",6.53047897089135
+"m3d","SC","null: one random TF removed (median over 100 draws)","PIDC",5.52541861995158
+"m3d","SC","null: one random TF removed (median over 100 draws)","GRNBoost2",5.16697561941528
+"m3d","SC","null: one random TF removed (median over 100 draws)","abs_r",3.7353553719897
+"m3d","SC","null: one random TF removed (min over 100 draws)","CLR",5.80616967437471
+"m3d","SC","null: one random TF removed (min over 100 draws)","aCLR",4.96253684921246
+"m3d","SC","null: one random TF removed (min over 100 draws)","tcaCLR",4.75853026786865
+"m3d","SC","null: one random TF removed (min over 100 draws)","tcaCLR2",3.35905601839919
+"m3d","SC","null: one random TF removed (min over 100 draws)","GENIE3",6.02796788629156
+"m3d","SC","null: one random TF removed (min over 100 draws)","PIDC",4.45106761560276
+"m3d","SC","null: one random TF removed (min over 100 draws)","GRNBoost2",5.00339966464199
+"m3d","SC","null: one random TF removed (min over 100 draws)","abs_r",3.19075935334124
+"m3d","SC","null: one random TF removed (max over 100 draws)","CLR",7.74275621975203
+"m3d","SC","null: one random TF removed (max over 100 draws)","aCLR",5.98756908772128
+"m3d","SC","null: one random TF removed (max over 100 draws)","tcaCLR",6.72556922133009
+"m3d","SC","null: one random TF removed (max over 100 draws)","tcaCLR2",5.01645790570695
+"m3d","SC","null: one random TF removed (max over 100 draws)","GENIE3",7.50583296151896
+"m3d","SC","null: one random TF removed (max over 100 draws)","PIDC",6.32112369675877
+"m3d","SC","null: one random TF removed (max over 100 draws)","GRNBoost2",5.8906658304569
+"m3d","SC","null: one random TF removed (max over 100 draws)","abs_r",4.12350104978052
+"m3d","all","none (original)","CLR",4.95339459248719
+"m3d","all","none (original)","aCLR",3.91929648490886
+"m3d","all","none (original)","tcaCLR",4.39445613132705
+"m3d","all","none (original)","tcaCLR2",3.42047442647523
+"m3d","all","none (original)","GENIE3",4.72422592700283
+"m3d","all","none (original)","PIDC",4.14114716990833
+"m3d","all","none (original)","GRNBoost2",3.76466831366904
+"m3d","all","none (original)","abs_r",2.65384721980969
+"m3d","all","excl b1921 (main head TF)","CLR",5.53772909624051
+"m3d","all","excl b1921 (main head TF)","aCLR",3.96066644914676
+"m3d","all","excl b1921 (main head TF)","tcaCLR",5.55322245463932
+"m3d","all","excl b1921 (main head TF)","tcaCLR2",4.38289347897607
+"m3d","all","excl b1921 (main head TF)","GENIE3",4.91597536576776
+"m3d","all","excl b1921 (main head TF)","PIDC",4.40051127033725
+"m3d","all","excl b1921 (main head TF)","GRNBoost2",3.83376947082063
+"m3d","all","excl b1921 (main head TF)","abs_r",2.99356980569741
+"m3d","all","excl union of top-100 TFs (b1891+b1892+b1921)","CLR",4.48066222620986
+"m3d","all","excl union of top-100 TFs (b1891+b1892+b1921)","aCLR",3.85141083204502
+"m3d","all","excl union of top-100 TFs (b1891+b1892+b1921)","tcaCLR",4.19991974835967
+"m3d","all","excl union of top-100 TFs (b1891+b1892+b1921)","tcaCLR2",2.75080634058018
+"m3d","all","excl union of top-100 TFs (b1891+b1892+b1921)","GENIE3",4.48754619416539
+"m3d","all","excl union of top-100 TFs (b1891+b1892+b1921)","PIDC",3.45493250124006
+"m3d","all","excl union of top-100 TFs (b1891+b1892+b1921)","GRNBoost2",3.8134658582421
+"m3d","all","excl union of top-100 TFs (b1891+b1892+b1921)","abs_r",2.67177053449004
+"m3d","all","null: one random TF removed (median over 100 draws)","CLR",4.94543880275793
+"m3d","all","null: one random TF removed (median over 100 draws)","aCLR",3.91549070749796
+"m3d","all","null: one random TF removed (median over 100 draws)","tcaCLR",4.38643155668981
+"m3d","all","null: one random TF removed (median over 100 draws)","tcaCLR2",3.41546741686245
+"m3d","all","null: one random TF removed (median over 100 draws)","GENIE3",4.71796403178055
+"m3d","all","null: one random TF removed (median over 100 draws)","PIDC",4.13497963529174
+"m3d","all","null: one random TF removed (median over 100 draws)","GRNBoost2",3.7610949233603
+"m3d","all","null: one random TF removed (median over 100 draws)","abs_r",2.65002586669308
+"m3d","all","null: one random TF removed (min over 100 draws)","CLR",4.78645792737057
+"m3d","all","null: one random TF removed (min over 100 draws)","aCLR",3.78825020184309
+"m3d","all","null: one random TF removed (min over 100 draws)","tcaCLR",4.30984712739901
+"m3d","all","null: one random TF removed (min over 100 draws)","tcaCLR2",3.37295633067844
+"m3d","all","null: one random TF removed (min over 100 draws)","GENIE3",4.56857574411545
+"m3d","all","null: one random TF removed (min over 100 draws)","PIDC",3.99171618460746
+"m3d","all","null: one random TF removed (min over 100 draws)","GRNBoost2",3.61178050070565
+"m3d","all","null: one random TF removed (min over 100 draws)","abs_r",2.55689272407642
+"m3d","all","null: one random TF removed (max over 100 draws)","CLR",5.30200801772591
+"m3d","all","null: one random TF removed (max over 100 draws)","aCLR",4.16315082671604
+"m3d","all","null: one random TF removed (max over 100 draws)","tcaCLR",4.68606409256382
+"m3d","all","null: one random TF removed (max over 100 draws)","tcaCLR2",3.62691104190646
+"m3d","all","null: one random TF removed (max over 100 draws)","GENIE3",5.04382420932465
+"m3d","all","null: one random TF removed (max over 100 draws)","PIDC",4.40937993928062
+"m3d","all","null: one random TF removed (max over 100 draws)","GRNBoost2",4.01014548950709
+"m3d","all","null: one random TF removed (max over 100 draws)","abs_r",2.96754694291998

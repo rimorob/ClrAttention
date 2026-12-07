@@ -1,0 +1,3 @@
+"dataset","set","n","rank_S0_MI","rank_S1_CLR_unclipped","rank_S2_CLR","rank_S3_A_sym","rank_S4_t1","rank_S4_t9","rank_S5d_tcaCLR","rank_S4_t25","rank_S6_tcaCLR2"
+"m3d","median universe rank of the 30 highest b1921 pairs of tcaCLR",30,23.5,62.5,62.5,2728.5,2728.5,656,15.5,120.5,15.5
+"m3d","median universe rank of the true targets of b1921",23,88076,156878,171780,11940,11940,628683,249497,685848,304614

@@ -1,0 +1,27 @@
+"dataset","truth","stage","label","ratio","median_auroc","hubctrl_ratio","p100","p1000","n_tf_top100","n_tf_top1000","b1921_share_top100","hub5_share_top1000"
+"ecomac","SC","X1_S2_trunc50","S2 restricted to pairs in either gene's top-50 positive partners",4.8188320984772,0.508514118213487,4.24254061702198,0.4,0.175,35,151,0.3,0.001
+"ecomac","all","X1_S2_trunc50","S2 restricted to pairs in either gene's top-50 positive partners",3.28323477761044,0.510419472162055,2.87812711297188,0.41,0.196,36,160,0.29,0.002
+"ecomac","SC","X2_S3_globalT","(A+A')/2 with one global temperature (tau 0.619)",2.85178255710544,0.508499957517913,2.77236131861557,0.34,0.087,88,197,0.01,0.005
+"ecomac","all","X2_S3_globalT","(A+A')/2 with one global temperature (tau 0.619)",2.08318523259086,0.510418531369871,1.98843145300343,0.32,0.113,93,231,0.01,0.004
+"ecomac","SC","X3_S4_globalT_t1","global-T walk P^1 symmetric",2.85178255710544,0.508499957517913,2.77236131861557,0.34,0.087,88,197,0.01,0.005
+"ecomac","all","X3_S4_globalT_t1","global-T walk P^1 symmetric",2.08318523259086,0.510418531369871,1.98843145300343,0.32,0.113,93,231,0.01,0.004
+"ecomac","SC","X3_S4_globalT_t2","global-T walk P^2 symmetric",3.30654673930785,0.560555103982374,3.29109609742441,0.36,0.114,86,197,0.01,0.002
+"ecomac","all","X3_S4_globalT_t2","global-T walk P^2 symmetric",2.40430841334541,0.54981255483768,2.39018009436517,0.35,0.136,91,231,0.01,0.003
+"ecomac","SC","X3_S4_globalT_t3","global-T walk P^3 symmetric",3.44827948073587,0.534988445313679,3.3460832562196,0.4,0.114,75,197,0.01,0.002
+"ecomac","all","X3_S4_globalT_t3","global-T walk P^3 symmetric",2.47704230595844,0.525855658058157,2.38859031171895,0.4,0.139,83,230,0.01,0.002
+"ecomac","SC","X3_S4_globalT_t4","global-T walk P^4 symmetric",3.5359174957509,0.522007151856942,3.39889702649999,0.4,0.116,73,196,0.01,0.001
+"ecomac","all","X3_S4_globalT_t4","global-T walk P^4 symmetric",2.53059114389539,0.524203357247588,2.41371559132153,0.46,0.141,71,228,0.01,0.002
+"ecomac","SC","X3_S4_globalT_t6","global-T walk P^6 symmetric",3.54344386032089,0.516646585354201,3.38607853087652,0.41,0.112,60,190,0.01,0.001
+"ecomac","all","X3_S4_globalT_t6","global-T walk P^6 symmetric",2.53203174064844,0.523579004973036,2.39118373638051,0.45,0.13,65,217,0.01,0.002
+"ecomac","SC","X3_S4_globalT_t9","global-T walk P^9 symmetric",3.43460844856102,0.521481354226787,3.2539141799806,0.42,0.105,57,191,0.01,0.001
+"ecomac","all","X3_S4_globalT_t9","global-T walk P^9 symmetric",2.46096346106434,0.522777512598347,2.30148156014324,0.47,0.123,60,217,0.01,0.003
+"ecomac","SC","X3_S5d_globalT_t9","global-T tcaCLR read-out at t = 9",6.6573809604983,0.572858187026095,5.4524769264324,0.4,0.205,33,95,0.2,0
+"ecomac","all","X3_S5d_globalT_t9","global-T tcaCLR read-out at t = 9",4.34510113238036,0.555225594768425,3.64700331202857,0.41,0.229,36,107,0.16,0
+"ecomac","SC","X3_S4_globalT_t13","global-T walk P^13 symmetric",3.3555884267575,0.523866470769126,3.16393955832269,0.45,0.099,57,193,0.01,0.001
+"ecomac","all","X3_S4_globalT_t13","global-T walk P^13 symmetric",2.41170556626549,0.527764713974489,2.23850195923658,0.49,0.12,60,219,0.01,0.003
+"ecomac","SC","X3_S4_globalT_t18","global-T walk P^18 symmetric",3.29722207886447,0.526833262694487,3.09186313838079,0.46,0.099,55,192,0.01,0.001
+"ecomac","all","X3_S4_globalT_t18","global-T walk P^18 symmetric",2.38184580221783,0.532417795282118,2.19289294695145,0.51,0.115,57,220,0.01,0.002
+"ecomac","SC","X3_S5d_globalT_t18","global-T tcaCLR read-out at t = 18",6.53851818943909,0.58618250331961,5.21202820239271,0.4,0.195,31,96,0.24,0
+"ecomac","all","X3_S5d_globalT_t18","global-T tcaCLR read-out at t = 18",4.28653446980142,0.567557081676545,3.50195261070649,0.41,0.22,32,102,0.21,0
+"ecomac","SC","X3_S4_globalT_t25","global-T walk P^25 symmetric",3.26337973554579,0.528940065602896,3.00368598400024,0.46,0.098,56,190,0.01,0.001
+"ecomac","all","X3_S4_globalT_t25","global-T walk P^25 symmetric",2.36769342143512,0.525275545871905,2.14588057661818,0.5,0.119,58,219,0.01,0.002

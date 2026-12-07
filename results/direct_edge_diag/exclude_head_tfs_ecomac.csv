@@ -1,0 +1,97 @@
+"dataset","truth","exclusion","method","ratio"
+"ecomac","SC","none (original)","CLR",5.1678546973298
+"ecomac","SC","none (original)","aCLR",4.78845428687462
+"ecomac","SC","none (original)","tcaCLR",5.55783470470523
+"ecomac","SC","none (original)","tcaCLR2",4.73525786518334
+"ecomac","SC","none (original)","GENIE3",5.76858022135715
+"ecomac","SC","none (original)","PIDC",4.66293941217993
+"ecomac","SC","none (original)","GRNBoost2",5.81918532380204
+"ecomac","SC","none (original)","abs_r",2.43351063239057
+"ecomac","SC","excl b1921 (main head TF)","CLR",5.70809385176825
+"ecomac","SC","excl b1921 (main head TF)","aCLR",4.89695362858603
+"ecomac","SC","excl b1921 (main head TF)","tcaCLR",7.02743071575228
+"ecomac","SC","excl b1921 (main head TF)","tcaCLR2",5.98278831223044
+"ecomac","SC","excl b1921 (main head TF)","GENIE3",6.1311434077975
+"ecomac","SC","excl b1921 (main head TF)","PIDC",5.37634617595773
+"ecomac","SC","excl b1921 (main head TF)","GRNBoost2",5.9007681700617
+"ecomac","SC","excl b1921 (main head TF)","abs_r",3.05255539218652
+"ecomac","SC","excl union of top-100 TFs (b1891+b1892+b1921)","CLR",4.40921031779276
+"ecomac","SC","excl union of top-100 TFs (b1891+b1892+b1921)","aCLR",4.51700922982096
+"ecomac","SC","excl union of top-100 TFs (b1891+b1892+b1921)","tcaCLR",4.68337402869184
+"ecomac","SC","excl union of top-100 TFs (b1891+b1892+b1921)","tcaCLR2",3.56929044003489
+"ecomac","SC","excl union of top-100 TFs (b1891+b1892+b1921)","GENIE3",5.54822347800334
+"ecomac","SC","excl union of top-100 TFs (b1891+b1892+b1921)","PIDC",3.44733441901177
+"ecomac","SC","excl union of top-100 TFs (b1891+b1892+b1921)","GRNBoost2",5.72973891946569
+"ecomac","SC","excl union of top-100 TFs (b1891+b1892+b1921)","abs_r",2.90852099841091
+"ecomac","SC","null: one random TF removed (median over 100 draws)","CLR",5.15923180714614
+"ecomac","SC","null: one random TF removed (median over 100 draws)","aCLR",4.78315392179871
+"ecomac","SC","null: one random TF removed (median over 100 draws)","tcaCLR",5.5477835853062
+"ecomac","SC","null: one random TF removed (median over 100 draws)","tcaCLR2",4.72827185161106
+"ecomac","SC","null: one random TF removed (median over 100 draws)","GENIE3",5.75923028220778
+"ecomac","SC","null: one random TF removed (median over 100 draws)","PIDC",4.65592526642591
+"ecomac","SC","null: one random TF removed (median over 100 draws)","GRNBoost2",5.8093611205503
+"ecomac","SC","null: one random TF removed (median over 100 draws)","abs_r",2.43042611335836
+"ecomac","SC","null: one random TF removed (min over 100 draws)","CLR",4.51299396409922
+"ecomac","SC","null: one random TF removed (min over 100 draws)","aCLR",4.47593556900588
+"ecomac","SC","null: one random TF removed (min over 100 draws)","tcaCLR",4.52616835943591
+"ecomac","SC","null: one random TF removed (min over 100 draws)","tcaCLR2",3.73077884943361
+"ecomac","SC","null: one random TF removed (min over 100 draws)","GENIE3",5.3567680605925
+"ecomac","SC","null: one random TF removed (min over 100 draws)","PIDC",3.6497795810311
+"ecomac","SC","null: one random TF removed (min over 100 draws)","GRNBoost2",5.54366720998841
+"ecomac","SC","null: one random TF removed (min over 100 draws)","abs_r",2.17487414261739
+"ecomac","SC","null: one random TF removed (max over 100 draws)","CLR",6.55062249589236
+"ecomac","SC","null: one random TF removed (max over 100 draws)","aCLR",6.0343255708054
+"ecomac","SC","null: one random TF removed (max over 100 draws)","tcaCLR",7.02743071575228
+"ecomac","SC","null: one random TF removed (max over 100 draws)","tcaCLR2",5.98278831223044
+"ecomac","SC","null: one random TF removed (max over 100 draws)","GENIE3",7.37023999451083
+"ecomac","SC","null: one random TF removed (max over 100 draws)","PIDC",5.72932793570299
+"ecomac","SC","null: one random TF removed (max over 100 draws)","GRNBoost2",7.3913138286368
+"ecomac","SC","null: one random TF removed (max over 100 draws)","abs_r",3.05255539218652
+"ecomac","all","none (original)","CLR",3.52817014324039
+"ecomac","all","none (original)","aCLR",3.42159378020517
+"ecomac","all","none (original)","tcaCLR",3.84689399579211
+"ecomac","all","none (original)","tcaCLR2",3.37512708018445
+"ecomac","all","none (original)","GENIE3",3.99131465644454
+"ecomac","all","none (original)","PIDC",3.15820251826228
+"ecomac","all","none (original)","GRNBoost2",3.99060733465513
+"ecomac","all","none (original)","abs_r",1.73005991759454
+"ecomac","all","excl b1921 (main head TF)","CLR",3.80589047944438
+"ecomac","all","excl b1921 (main head TF)","aCLR",3.47509005979771
+"ecomac","all","excl b1921 (main head TF)","tcaCLR",4.63408645430038
+"ecomac","all","excl b1921 (main head TF)","tcaCLR2",4.04521040770615
+"ecomac","all","excl b1921 (main head TF)","GENIE3",4.17668138353443
+"ecomac","all","excl b1921 (main head TF)","PIDC",3.5097219868842
+"ecomac","all","excl b1921 (main head TF)","GRNBoost2",4.03084381154228
+"ecomac","all","excl b1921 (main head TF)","abs_r",1.97774325860856
+"ecomac","all","excl union of top-100 TFs (b1891+b1892+b1921)","CLR",3.20158282869813
+"ecomac","all","excl union of top-100 TFs (b1891+b1892+b1921)","aCLR",3.35523753431902
+"ecomac","all","excl union of top-100 TFs (b1891+b1892+b1921)","tcaCLR",3.32776577132223
+"ecomac","all","excl union of top-100 TFs (b1891+b1892+b1921)","tcaCLR2",2.71021309946936
+"ecomac","all","excl union of top-100 TFs (b1891+b1892+b1921)","GENIE3",3.96698141753705
+"ecomac","all","excl union of top-100 TFs (b1891+b1892+b1921)","PIDC",2.58062141750922
+"ecomac","all","excl union of top-100 TFs (b1891+b1892+b1921)","GRNBoost2",4.015546860129
+"ecomac","all","excl union of top-100 TFs (b1891+b1892+b1921)","abs_r",1.94351493801461
+"ecomac","all","null: one random TF removed (median over 100 draws)","CLR",3.52186185554166
+"ecomac","all","null: one random TF removed (median over 100 draws)","aCLR",3.41734020019419
+"ecomac","all","null: one random TF removed (median over 100 draws)","tcaCLR",3.83958621226081
+"ecomac","all","null: one random TF removed (median over 100 draws)","tcaCLR2",3.36966553710615
+"ecomac","all","null: one random TF removed (median over 100 draws)","GENIE3",3.9849065353339
+"ecomac","all","null: one random TF removed (median over 100 draws)","PIDC",3.1525562515617
+"ecomac","all","null: one random TF removed (median over 100 draws)","GRNBoost2",3.98281513813105
+"ecomac","all","null: one random TF removed (median over 100 draws)","abs_r",1.72739950406245
+"ecomac","all","null: one random TF removed (min over 100 draws)","CLR",3.2178700036325
+"ecomac","all","null: one random TF removed (min over 100 draws)","aCLR",3.27337845292323
+"ecomac","all","null: one random TF removed (min over 100 draws)","tcaCLR",3.29337051288072
+"ecomac","all","null: one random TF removed (min over 100 draws)","tcaCLR2",2.83557980467011
+"ecomac","all","null: one random TF removed (min over 100 draws)","GENIE3",3.80374535739811
+"ecomac","all","null: one random TF removed (min over 100 draws)","PIDC",2.64908403531439
+"ecomac","all","null: one random TF removed (min over 100 draws)","GRNBoost2",3.86199984869228
+"ecomac","all","null: one random TF removed (min over 100 draws)","abs_r",1.68616707885928
+"ecomac","all","null: one random TF removed (max over 100 draws)","CLR",4.03434534419072
+"ecomac","all","null: one random TF removed (max over 100 draws)","aCLR",3.88979331547366
+"ecomac","all","null: one random TF removed (max over 100 draws)","tcaCLR",4.29938423534186
+"ecomac","all","null: one random TF removed (max over 100 draws)","tcaCLR2",3.67382051288952
+"ecomac","all","null: one random TF removed (max over 100 draws)","GENIE3",4.5950069129654
+"ecomac","all","null: one random TF removed (max over 100 draws)","PIDC",3.51618614562749
+"ecomac","all","null: one random TF removed (max over 100 draws)","GRNBoost2",4.57115164578616
+"ecomac","all","null: one random TF removed (max over 100 draws)","abs_r",1.90047008214886
