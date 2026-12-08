@@ -1,0 +1,9 @@
+[20:16:09] options: ds=ecomac threads=26 genes=0 tag= out=results/symlog_arm 
+[20:17:05] SC: 197 TFs, 805730 universe pairs, 3879 positives; same-operon TF-target pairs dropped in the sensitivity: 210 (134 positive) 
+[20:17:21]   SC main: CLR 5.168, LOCAL 5.558, SYMLOG 6.010 (16 s) 
+[20:17:34]   SC same_operon_dropped: CLR 3.046, LOCAL 4.222, SYMLOG 4.511 (13 s) 
+[20:17:36] all: 231 TFs, 940863 universe pairs, 6140 positives; same-operon TF-target pairs dropped in the sensitivity: 253 (171 positive) 
+[20:17:52]   all main: CLR 3.528, LOCAL 3.847, SYMLOG 4.086 (16 s) 
+[20:18:08]   all same_operon_dropped: CLR 2.196, LOCAL 2.965, SYMLOG 3.146 (16 s) 
+[20:18:16] regulons >= 5 genes: SC 149, all 191; complexes 124 
+[20:18:24] done: 135 s, peak RSS 2.85 GB 

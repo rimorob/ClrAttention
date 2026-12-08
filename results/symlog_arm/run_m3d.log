@@ -1,0 +1,8 @@
+[20:14:16] options: ds=m3d threads=26 genes=0 tag= out=results/symlog_arm 
+[20:14:33] m3d: 4297 genes x 466 experiments 
+[20:14:58] unreachable off-diagonal share of P^9: 0.00070 
+[20:15:07] arm CLR    SC pooled 1.441, all pooled 1.368, complexes pooled 21.810, SC pooled 1.404, all pooled 1.335, complexes pooled 16.661, SC tf 6.752, SC tf 5.968, all tf 4.953, all tf 4.266 
+[20:15:16] arm LOCAL  SC pooled 1.721, all pooled 1.555, complexes pooled 26.102, SC pooled 1.630, all pooled 1.457, complexes pooled 19.653, SC tf 5.840, SC tf 5.761, all tf 4.394, all tf 4.085 
+[20:15:25] arm SYMLOG SC pooled 1.733, all pooled 1.523, complexes pooled 23.298, SC pooled 1.681, all pooled 1.486, complexes pooled 18.896, SC tf 6.421, SC tf 6.364, all tf 4.670, all tf 4.419 
+[20:15:25] GATE PASSED: 18 checks, max abs diff 0.00209 
+[20:15:33] done: 76 s, peak RSS 2.98 GB 

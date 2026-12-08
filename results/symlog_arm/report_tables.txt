@@ -1,0 +1,120 @@
+Units: AUPR/base = average precision divided by the positive rate of the truth. strong/confirmed = RegulonDB regulons with strong or confirmed evidence; all = all-evidence regulons.
+
+==  pooled_aupr_over_base 
+ dataset     truth value.CLR value.LOCAL value.SYMLOG sym_over_local
+     m3d        SC     1.441       1.721        1.733         1.0069
+     m3d       all     1.368       1.555        1.523         0.9794
+     m3d complexes    21.810      26.102       23.298         0.8926
+  ecomac        SC     1.387       1.718        1.742         1.0141
+  ecomac       all     1.334       1.581        1.535         0.9711
+  ecomac complexes    22.952      26.286       21.874         0.8322
+
+==  tf_aupr_ratio 
+ dataset truth value.CLR value.LOCAL value.SYMLOG sym_over_local
+     m3d    SC     6.752       5.840        6.421          1.100
+     m3d   all     4.953       4.394        4.670          1.063
+  ecomac    SC     5.168       5.558        6.010          1.081
+  ecomac   all     3.528       3.847        4.086          1.062
+
+==  tf_auroc_median 
+ dataset truth value.CLR value.LOCAL value.SYMLOG sym_over_local
+     m3d    SC    0.5953      0.6273       0.6596          1.051
+     m3d   all    0.5959      0.6209       0.6278          1.011
+  ecomac    SC    0.5913      0.5993       0.6460          1.078
+  ecomac   all    0.5871      0.5927       0.6232          1.051
+
+== TF-to-gene AUPR/base with and without same-operon TF-target pairs
+ dataset truth             variant n_pairs n_pos aupr_over_base.CLR aupr_over_base.LOCAL aupr_over_base.SYMLOG
+     m3d    SC                main  835203  3971              6.752                5.840                 6.421
+     m3d    SC same_operon_dropped  834988  3834              4.164                4.250                 4.626
+     m3d   all                main  982065  6302              4.953                4.394                 4.670
+     m3d   all same_operon_dropped  981806  6128              3.406                3.308                 3.465
+  ecomac    SC                main  805730  3879              5.168                5.558                 6.010
+  ecomac    SC same_operon_dropped  805520  3745              3.046                4.222                 4.511
+  ecomac   all                main  940863  6140              3.528                3.847                 4.086
+  ecomac   all same_operon_dropped  940610  5969              2.196                2.965                 3.146
+
+== TF-block bootstrap (1000 resamples, seed 1) ratios
+ dataset truth             variant          ratio  point boot_median boot_q025 boot_q975 boot_share_above_1 boot_resamples
+     m3d    SC                main SYMLOG / LOCAL 1.0996      1.0862    1.0206     1.212              0.994           1000
+     m3d    SC                main   SYMLOG / CLR 0.9510      0.9727    0.7940     1.205              0.409           1000
+     m3d    SC                main    LOCAL / CLR 0.8648      0.8906    0.7152     1.101              0.179           1000
+     m3d    SC same_operon_dropped SYMLOG / LOCAL 1.0886      1.0724    0.9934     1.209              0.971           1000
+     m3d    SC same_operon_dropped   SYMLOG / CLR 1.1109      1.1218    0.8942     1.531              0.848           1000
+     m3d    SC same_operon_dropped    LOCAL / CLR 1.0204      1.0336    0.8305     1.427              0.621           1000
+     m3d   all                main SYMLOG / LOCAL 1.0627      1.0518    0.9720     1.156              0.913           1000
+     m3d   all                main   SYMLOG / CLR 0.9428      0.9640    0.7817     1.155              0.349           1000
+     m3d   all                main    LOCAL / CLR 0.8872      0.9095    0.7326     1.094              0.206           1000
+     m3d   all same_operon_dropped SYMLOG / LOCAL 1.0476      1.0369    0.9429     1.139              0.805           1000
+     m3d   all same_operon_dropped   SYMLOG / CLR 1.0174      1.0387    0.8080     1.323              0.616           1000
+     m3d   all same_operon_dropped    LOCAL / CLR 0.9712      0.9985    0.7779     1.286              0.495           1000
+  ecomac    SC                main SYMLOG / LOCAL 1.0814      1.0902    0.9898     1.204              0.960           1000
+  ecomac    SC                main   SYMLOG / CLR 1.1630      1.1896    0.8499     1.641              0.851           1000
+  ecomac    SC                main    LOCAL / CLR 1.0755      1.0976    0.7880     1.410              0.723           1000
+  ecomac    SC same_operon_dropped SYMLOG / LOCAL 1.0683      1.0813    0.9551     1.222              0.887           1000
+  ecomac    SC same_operon_dropped   SYMLOG / CLR 1.4807      1.4782    1.0254     2.258              0.981           1000
+  ecomac    SC same_operon_dropped    LOCAL / CLR 1.3860      1.3733    0.9929     1.881              0.971           1000
+  ecomac   all                main SYMLOG / LOCAL 1.0621      1.0671    0.9704     1.166              0.925           1000
+  ecomac   all                main   SYMLOG / CLR 1.1581      1.1716    0.9013     1.496              0.889           1000
+  ecomac   all                main    LOCAL / CLR 1.0903      1.1028    0.8567     1.341              0.791           1000
+  ecomac   all same_operon_dropped SYMLOG / LOCAL 1.0612      1.0730    0.9559     1.196              0.893           1000
+  ecomac   all same_operon_dropped   SYMLOG / CLR 1.4326      1.4266    1.1037     1.970              0.994           1000
+  ecomac   all same_operon_dropped    LOCAL / CLR 1.3499      1.3400    1.0657     1.710              0.992           1000
+
+== FliZ share and distinct TFs, top 100 TF edges
+ dataset truth    arm fliz_share_top100 n_distinct_tfs_top100 max_tf_share_top100 precision_top100
+     m3d    SC    CLR              0.34                    36                0.34             0.43
+     m3d    SC  LOCAL              0.53                     3                0.53             0.26
+     m3d    SC SYMLOG              0.50                     3                0.50             0.32
+     m3d   all    CLR              0.29                    42                0.29             0.52
+     m3d   all  LOCAL              0.53                     3                0.53             0.30
+     m3d   all SYMLOG              0.50                     4                0.50             0.36
+  ecomac    SC    CLR              0.30                    35                0.30             0.40
+  ecomac    SC  LOCAL              0.54                     3                0.54             0.24
+  ecomac    SC SYMLOG              0.51                     4                0.51             0.33
+  ecomac   all    CLR              0.29                    36                0.29             0.41
+  ecomac   all  LOCAL              0.54                     3                0.54             0.24
+  ecomac   all SYMLOG              0.51                     5                0.51             0.32
+
+== per-regulon AP paired, SYMLOG vs reference, by size bin (median of AP ratios)
+ dataset level    arm versus size_bin n_regulons median_ratio wins losses ties
+     m3d    SC SYMLOG  LOCAL      5-9         71       1.0687   45     25    1
+     m3d    SC SYMLOG  LOCAL    10-29         43       1.0145   26     17    0
+     m3d    SC SYMLOG  LOCAL    30-99         20       1.0776   13      7    0
+     m3d    SC SYMLOG  LOCAL     100+         10       0.9866    5      5    0
+     m3d    SC SYMLOG  LOCAL      all        144       1.0516   89     54    1
+     m3d    SC SYMLOG    CLR      5-9         71       1.0618   40     30    1
+     m3d    SC SYMLOG    CLR    10-29         43       1.0438   25     18    0
+     m3d    SC SYMLOG    CLR    30-99         20       1.1479   18      2    0
+     m3d    SC SYMLOG    CLR     100+         10       1.1759    8      2    0
+     m3d    SC SYMLOG    CLR      all        144       1.0895   91     52    1
+     m3d   all SYMLOG  LOCAL      5-9         71       1.0493   48     23    0
+     m3d   all SYMLOG  LOCAL    10-29         65       1.0496   43     22    0
+     m3d   all SYMLOG  LOCAL    30-99         28       1.0399   17     11    0
+     m3d   all SYMLOG  LOCAL     100+         17       0.9622    5     12    0
+     m3d   all SYMLOG  LOCAL      all        181       1.0413  113     68    0
+     m3d   all SYMLOG    CLR      5-9         71       1.0361   38     33    0
+     m3d   all SYMLOG    CLR    10-29         65       1.0896   41     24    0
+     m3d   all SYMLOG    CLR    30-99         28       1.1130   21      7    0
+     m3d   all SYMLOG    CLR     100+         17       1.1446   16      1    0
+     m3d   all SYMLOG    CLR      all        181       1.1040  116     65    0
+  ecomac    SC SYMLOG  LOCAL      5-9         66       1.0650   40     23    3
+  ecomac    SC SYMLOG  LOCAL    10-29         42       1.0502   25     17    0
+  ecomac    SC SYMLOG  LOCAL    30-99         20       1.1562   13      7    0
+  ecomac    SC SYMLOG  LOCAL     100+         10       1.0038    5      5    0
+  ecomac    SC SYMLOG  LOCAL      all        138       1.0514   83     52    3
+  ecomac    SC SYMLOG    CLR      5-9         66       1.1287   42     23    1
+  ecomac    SC SYMLOG    CLR    10-29         42       1.2332   29     13    0
+  ecomac    SC SYMLOG    CLR    30-99         20       1.3395   20      0    0
+  ecomac    SC SYMLOG    CLR     100+         10       1.2131    8      2    0
+  ecomac    SC SYMLOG    CLR      all        138       1.2218   99     38    1
+  ecomac   all SYMLOG  LOCAL      5-9         67       1.0574   42     24    1
+  ecomac   all SYMLOG  LOCAL    10-29         65       1.0414   43     22    0
+  ecomac   all SYMLOG  LOCAL    30-99         28       1.0308   16     12    0
+  ecomac   all SYMLOG  LOCAL     100+         16       0.9708    5     11    0
+  ecomac   all SYMLOG  LOCAL      all        176       1.0345  106     69    1
+  ecomac   all SYMLOG    CLR      5-9         67       1.1262   40     27    0
+  ecomac   all SYMLOG    CLR    10-29         65       1.2292   46     19    0
+  ecomac   all SYMLOG    CLR    30-99         28       1.1525   26      2    0
+  ecomac   all SYMLOG    CLR     100+         16       1.1829   14      2    0
+  ecomac   all SYMLOG    CLR      all        176       1.1676  126     50    0

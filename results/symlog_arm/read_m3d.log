@@ -1,0 +1,9 @@
+[20:15:36] options: ds=m3d threads=26 genes=0 tag= out=results/symlog_arm 
+[20:15:55] SC: 199 TFs, 835203 universe pairs, 3971 positives; same-operon TF-target pairs dropped in the sensitivity: 215 (137 positive) 
+[20:16:09]   SC main: CLR 6.752, LOCAL 5.840, SYMLOG 6.421 (14 s) 
+[20:16:23]   SC same_operon_dropped: CLR 4.164, LOCAL 4.250, SYMLOG 4.626 (14 s) 
+[20:16:25] all: 235 TFs, 982065 universe pairs, 6302 positives; same-operon TF-target pairs dropped in the sensitivity: 259 (174 positive) 
+[20:16:42]   all main: CLR 4.953, LOCAL 4.394, SYMLOG 4.670 (17 s) 
+[20:16:59]   all same_operon_dropped: CLR 3.406, LOCAL 3.308, SYMLOG 3.465 (17 s) 
+[20:17:06] regulons >= 5 genes: SC 155, all 196; complexes 129 
+[20:17:20] done: 104 s, peak RSS 2.50 GB 

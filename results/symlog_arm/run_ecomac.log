@@ -1,0 +1,8 @@
+[20:14:18] options: ds=ecomac threads=26 genes=0 tag= out=results/symlog_arm 
+[20:14:48] ecomac: 4189 genes x 2198 experiments 
+[20:15:25] unreachable off-diagonal share of P^9: 0.00095 
+[20:15:34] arm CLR    SC pooled 1.387, all pooled 1.334, complexes pooled 22.952, SC pooled 1.366, all pooled 1.287, complexes pooled 17.359, SC tf 5.168, SC tf 4.656, all tf 3.528, all tf 3.185 
+[20:15:43] arm LOCAL  SC pooled 1.718, all pooled 1.581, complexes pooled 26.286, SC pooled 1.645, all pooled 1.462, complexes pooled 19.369, SC tf 5.558, SC tf 5.413, all tf 3.847, all tf 3.695 
+[20:15:52] arm SYMLOG SC pooled 1.742, all pooled 1.535, complexes pooled 21.874, SC pooled 1.699, all pooled 1.489, complexes pooled 17.203, SC tf 6.010, SC tf 6.141, all tf 4.086, all tf 4.158 
+[20:15:52] GATE PASSED: 14 checks, max abs diff 0.000165 
+[20:16:01] done: 102 s, peak RSS 3.23 GB 

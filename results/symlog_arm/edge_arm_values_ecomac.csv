@@ -1,0 +1,13 @@
+"dataset","truth","variant","arm","aupr_over_base","n_tfs","n_pairs","n_pos"
+"ecomac","SC","main","CLR",5.1678546973298,197,805730,3879
+"ecomac","SC","main","LOCAL",5.55783470470523,197,805730,3879
+"ecomac","SC","main","SYMLOG",6.01022702764786,197,805730,3879
+"ecomac","SC","same_operon_dropped","CLR",3.04634094491549,197,805520,3745
+"ecomac","SC","same_operon_dropped","LOCAL",4.22222528161117,197,805520,3745
+"ecomac","SC","same_operon_dropped","SYMLOG",4.51074148820321,197,805520,3745
+"ecomac","all","main","CLR",3.52817014324039,231,940863,6140
+"ecomac","all","main","LOCAL",3.84689399579211,231,940863,6140
+"ecomac","all","main","SYMLOG",4.08584456587808,231,940863,6140
+"ecomac","all","same_operon_dropped","CLR",2.19627949325586,231,940610,5969
+"ecomac","all","same_operon_dropped","LOCAL",2.96481987973754,231,940610,5969
+"ecomac","all","same_operon_dropped","SYMLOG",3.14629321820228,231,940610,5969
