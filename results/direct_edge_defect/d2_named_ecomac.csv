@@ -1,0 +1,3 @@
+"dataset","regulon_set","named_regulons_present","n_genes_union","median_percentile_union","mean_percentile_union","share_union_above_0.90"
+"ecomac","SC","TF:FlhDC+sigma:sigma28",51,0.992838386249702,0.950299336731589,0.901960784313726
+"ecomac","all","TF:FlhDC+sigma:sigma28",133,0.902840773454285,0.774784299014426,0.503759398496241

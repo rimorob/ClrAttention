@@ -1,0 +1,37 @@
+"truth","scope","metric","value","depth","dataset","role","stored_RE_value","abs_diff_vs_stored"
+"SC","raw","pooled_aupr_over_base",1.5613541788417,9,"m3d","t = 9 fixed",NA,NA
+"all","raw","pooled_aupr_over_base",1.44046427527346,9,"m3d","t = 9 fixed",NA,NA
+"complexes","raw","pooled_aupr_over_base",21.1642496868697,9,"m3d","t = 9 fixed",NA,NA
+"SC","hub_att","pooled_aupr_over_base",1.48038522578338,9,"m3d","t = 9 fixed",NA,NA
+"all","hub_att","pooled_aupr_over_base",1.35759661296545,9,"m3d","t = 9 fixed",NA,NA
+"complexes","hub_att","pooled_aupr_over_base",16.4843574913389,9,"m3d","t = 9 fixed",NA,NA
+"SC","raw","tf_aupr_ratio",7.81766697417573,9,"m3d","t = 9 fixed",NA,NA
+"SC","raw","tf_auroc_median",0.604588865595155,9,"m3d","t = 9 fixed",NA,NA
+"SC","hub_att","tf_aupr_ratio",6.91527662561193,9,"m3d","t = 9 fixed",NA,NA
+"all","raw","tf_aupr_ratio",5.56405548028925,9,"m3d","t = 9 fixed",NA,NA
+"all","raw","tf_auroc_median",0.596820766885554,9,"m3d","t = 9 fixed",NA,NA
+"all","hub_att","tf_aupr_ratio",4.78648553582615,9,"m3d","t = 9 fixed",NA,NA
+"SC","raw","pooled_aupr_over_base",1.58337174200725,50,"m3d","new edge depth (tau re-solved per permutation)",NA,NA
+"all","raw","pooled_aupr_over_base",1.45281207917105,50,"m3d","new edge depth (tau re-solved per permutation)",NA,NA
+"complexes","raw","pooled_aupr_over_base",18.0888334077161,50,"m3d","new edge depth (tau re-solved per permutation)",NA,NA
+"SC","hub_att","pooled_aupr_over_base",1.46848063094526,50,"m3d","new edge depth (tau re-solved per permutation)",NA,NA
+"all","hub_att","pooled_aupr_over_base",1.32469372004832,50,"m3d","new edge depth (tau re-solved per permutation)",NA,NA
+"complexes","hub_att","pooled_aupr_over_base",13.0263983493713,50,"m3d","new edge depth (tau re-solved per permutation)",NA,NA
+"SC","raw","tf_aupr_ratio",7.52560113507194,50,"m3d","new edge depth (tau re-solved per permutation)",NA,NA
+"SC","raw","tf_auroc_median",0.606840202059238,50,"m3d","new edge depth (tau re-solved per permutation)",NA,NA
+"SC","hub_att","tf_aupr_ratio",6.6948669937072,50,"m3d","new edge depth (tau re-solved per permutation)",NA,NA
+"all","raw","tf_aupr_ratio",5.35981374884152,50,"m3d","new edge depth (tau re-solved per permutation)",NA,NA
+"all","raw","tf_auroc_median",0.591912866802118,50,"m3d","new edge depth (tau re-solved per permutation)",NA,NA
+"all","hub_att","tf_aupr_ratio",4.57469689291986,50,"m3d","new edge depth (tau re-solved per permutation)",NA,NA
+"SC","raw","pooled_aupr_over_base",1.5914679584866,87,"m3d","old edge depth (observed tau)",1.5914679584866,2.44249065417534e-15
+"all","raw","pooled_aupr_over_base",1.45409431446476,87,"m3d","old edge depth (observed tau)",1.45409431446476,4.66293670342566e-15
+"complexes","raw","pooled_aupr_over_base",16.7332940316799,87,"m3d","old edge depth (observed tau)",16.7332940316799,3.90798504668055e-14
+"SC","hub_att","pooled_aupr_over_base",1.47266660689235,87,"m3d","old edge depth (observed tau)",1.47266660689235,3.77475828372553e-15
+"all","hub_att","pooled_aupr_over_base",1.32009761850021,87,"m3d","old edge depth (observed tau)",1.32009761850021,3.10862446895044e-15
+"complexes","hub_att","pooled_aupr_over_base",12.0448918265272,87,"m3d","old edge depth (observed tau)",12.0448918265272,4.61852778244065e-14
+"SC","raw","tf_aupr_ratio",7.4769853110626,87,"m3d","old edge depth (observed tau)",7.4769853110626,2.66453525910038e-15
+"SC","raw","tf_auroc_median",0.59853249475891,87,"m3d","old edge depth (observed tau)",0.59853249475891,1.11022302462516e-16
+"SC","hub_att","tf_aupr_ratio",6.69411465063553,87,"m3d","old edge depth (observed tau)",6.69411465063553,2.66453525910038e-15
+"all","raw","tf_aupr_ratio",5.33801684092907,87,"m3d","old edge depth (observed tau)",5.33801684092907,3.5527136788005e-15
+"all","raw","tf_auroc_median",0.589642052954422,87,"m3d","old edge depth (observed tau)",0.589642052954422,0
+"all","hub_att","tf_aupr_ratio",4.56364884702702,87,"m3d","old edge depth (observed tau)",4.56364884702702,1.77635683940025e-15

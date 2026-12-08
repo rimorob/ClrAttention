@@ -1,0 +1,36 @@
+[17:50:45] m3d: 4297 genes x 466 experiments; observed V2 tau 0.54124824
+[17:51:01] perm 1: tau 0.541248 -> 0.695685, edge 0.973746 -> 0.946797 (16 s)
+[17:51:18] perm 2: tau 0.541248 -> 0.692206, edge 0.968690 -> 0.942660 (17 s)
+[17:51:35] perm 3: tau 0.541248 -> 0.690659, edge 0.977319 -> 0.953025 (17 s)
+[17:51:51] perm 4: tau 0.541248 -> 0.688070, edge 0.962631 -> 0.941978 (16 s)
+[17:52:08] perm 5: tau 0.541248 -> 0.691914, edge 0.971407 -> 0.949771 (16 s)
+[17:52:24] perm 6: tau 0.541248 -> 0.688128, edge 0.967327 -> 0.936991 (16 s)
+[17:52:41] perm 7: tau 0.541248 -> 0.685773, edge 0.960874 -> 0.939365 (17 s)
+[17:52:58] perm 8: tau 0.541248 -> 0.692848, edge 0.962444 -> 0.933719 (17 s)
+[17:53:13] perm 9: tau 0.541248 -> 0.690955, edge 0.953312 -> 0.928250 (16 s)
+[17:53:30] perm 10: tau 0.541248 -> 0.683485, edge 0.962990 -> 0.944313 (16 s)
+[17:53:30] E2 gate: old edge reproduces the stored per-permutation edges to 4.11e-15; recomputed old depth 87 vs stored 87
+[17:54:09] real-data V2 tau 0.54124824 (stored 0.54124824)
+[17:54:33] V2 scored at t = 9
+[17:55:02] V2 scored at t = 50
+[17:55:16] V2 scored at t = 87
+[17:55:16] WARNING: V2 at the old depth differs from the stored RE row
+[17:55:16] done: 282 s, peak RSS 3.71 GB
+[18:04:25] m3d: 4297 genes x 466 experiments; observed V2 tau 0.54124824
+[18:04:41] perm 1: tau 0.541248 -> 0.695685, edge 0.973746 -> 0.946797 (16 s)
+[18:04:57] perm 2: tau 0.541248 -> 0.692206, edge 0.968690 -> 0.942660 (15 s)
+[18:05:12] perm 3: tau 0.541248 -> 0.690659, edge 0.977319 -> 0.953025 (16 s)
+[18:05:28] perm 4: tau 0.541248 -> 0.688070, edge 0.962631 -> 0.941978 (15 s)
+[18:05:43] perm 5: tau 0.541248 -> 0.691914, edge 0.971407 -> 0.949771 (16 s)
+[18:05:59] perm 6: tau 0.541248 -> 0.688128, edge 0.967327 -> 0.936991 (16 s)
+[18:06:14] perm 7: tau 0.541248 -> 0.685773, edge 0.960874 -> 0.939365 (16 s)
+[18:06:30] perm 8: tau 0.541248 -> 0.692848, edge 0.962444 -> 0.933719 (16 s)
+[18:06:46] perm 9: tau 0.541248 -> 0.690955, edge 0.953312 -> 0.928250 (16 s)
+[18:07:01] perm 10: tau 0.541248 -> 0.683485, edge 0.962990 -> 0.944313 (16 s)
+[18:07:01] E2 gate: old edge reproduces the stored per-permutation edges to 4.11e-15; recomputed old depth 87 vs stored 87
+[18:07:39] real-data V2 tau 0.54124824 (stored 0.54124824)
+[18:08:05] V2 scored at t = 9
+[18:08:35] V2 scored at t = 50
+[18:08:51] V2 scored at t = 87
+[18:08:51] V2 at the old depth reproduces the stored RE row
+[18:08:51] done: 276 s, peak RSS 3.59 GB

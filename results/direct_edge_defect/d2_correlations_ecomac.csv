@@ -1,0 +1,2 @@
+"dataset","n_genes","spearman_iso_maxlocal","spearman_iso_maxclr","spearman_maxlocal_maxclr","pearson_iso_maxlocal","pearson_iso_maxclr","iso_median","iso_q10","iso_q90"
+"ecomac",4189,0.687253269421755,0.610502033466629,0.858686271754698,0.733898860076536,0.498567263103947,0.370999198090852,0.200768065891802,0.737977106350897

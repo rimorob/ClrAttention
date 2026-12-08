@@ -1,0 +1,37 @@
+"truth","scope","metric","value","depth","dataset","role","stored_RE_value","abs_diff_vs_stored"
+"SC","raw","pooled_aupr_over_base",1.55015066188256,9,"ecomac","t = 9 fixed",NA,NA
+"all","raw","pooled_aupr_over_base",1.42778851563902,9,"ecomac","t = 9 fixed",NA,NA
+"complexes","raw","pooled_aupr_over_base",23.4313482316821,9,"ecomac","t = 9 fixed",NA,NA
+"SC","hub_att","pooled_aupr_over_base",1.47914171788371,9,"ecomac","t = 9 fixed",NA,NA
+"all","hub_att","pooled_aupr_over_base",1.32768863381003,9,"ecomac","t = 9 fixed",NA,NA
+"complexes","hub_att","pooled_aupr_over_base",17.7297575581913,9,"ecomac","t = 9 fixed",NA,NA
+"SC","raw","tf_aupr_ratio",6.6573809604983,9,"ecomac","t = 9 fixed",NA,NA
+"SC","raw","tf_auroc_median",0.572858187026095,9,"ecomac","t = 9 fixed",NA,NA
+"SC","hub_att","tf_aupr_ratio",5.4524769264324,9,"ecomac","t = 9 fixed",NA,NA
+"all","raw","tf_aupr_ratio",4.34510113238036,9,"ecomac","t = 9 fixed",NA,NA
+"all","raw","tf_auroc_median",0.549197844007609,9,"ecomac","t = 9 fixed",NA,NA
+"all","hub_att","tf_aupr_ratio",3.64700331202857,9,"ecomac","t = 9 fixed",NA,NA
+"SC","raw","pooled_aupr_over_base",1.53990215139735,51,"ecomac","old edge depth (observed tau)",1.53990215139735,3.99680288865056e-15
+"all","raw","pooled_aupr_over_base",1.43999567540201,51,"ecomac","old edge depth (observed tau)",1.43999567540201,4.66293670342566e-15
+"complexes","raw","pooled_aupr_over_base",22.231207356781,51,"ecomac","old edge depth (observed tau)",22.231207356781,1.4210854715202e-14
+"SC","hub_att","pooled_aupr_over_base",1.42103446208851,51,"ecomac","old edge depth (observed tau)",1.42103446208851,1.99840144432528e-15
+"all","hub_att","pooled_aupr_over_base",1.28177366283022,51,"ecomac","old edge depth (observed tau)",1.28177366283022,2.44249065417534e-15
+"complexes","hub_att","pooled_aupr_over_base",15.4623446051806,51,"ecomac","old edge depth (observed tau)",15.4623446051806,8.88178419700125e-15
+"SC","raw","tf_aupr_ratio",6.28942000337327,51,"ecomac","old edge depth (observed tau)",6.28942000337327,3.5527136788005e-15
+"SC","raw","tf_auroc_median",0.60771954937422,51,"ecomac","old edge depth (observed tau)",0.60771954937422,2.22044604925031e-16
+"SC","hub_att","tf_aupr_ratio",4.93044681886753,51,"ecomac","old edge depth (observed tau)",4.93044681886753,4.44089209850063e-15
+"all","raw","tf_aupr_ratio",4.18494208291405,51,"ecomac","old edge depth (observed tau)",4.18494208291405,8.88178419700125e-16
+"all","raw","tf_auroc_median",0.576723272167955,51,"ecomac","old edge depth (observed tau)",0.576723272167955,3.33066907387547e-16
+"all","hub_att","tf_aupr_ratio",3.34472088150579,51,"ecomac","old edge depth (observed tau)",3.34472088150579,3.5527136788005e-15
+"SC","raw","pooled_aupr_over_base",1.5358097024311,71,"ecomac","new edge depth (tau re-solved per permutation)",NA,NA
+"all","raw","pooled_aupr_over_base",1.4407675764387,71,"ecomac","new edge depth (tau re-solved per permutation)",NA,NA
+"complexes","raw","pooled_aupr_over_base",21.6219205756093,71,"ecomac","new edge depth (tau re-solved per permutation)",NA,NA
+"SC","hub_att","pooled_aupr_over_base",1.41502445504001,71,"ecomac","new edge depth (tau re-solved per permutation)",NA,NA
+"all","hub_att","pooled_aupr_over_base",1.27916146138096,71,"ecomac","new edge depth (tau re-solved per permutation)",NA,NA
+"complexes","hub_att","pooled_aupr_over_base",14.7979196334379,71,"ecomac","new edge depth (tau re-solved per permutation)",NA,NA
+"SC","raw","tf_aupr_ratio",6.29467517995167,71,"ecomac","new edge depth (tau re-solved per permutation)",NA,NA
+"SC","raw","tf_auroc_median",0.607925199085288,71,"ecomac","new edge depth (tau re-solved per permutation)",NA,NA
+"SC","hub_att","tf_aupr_ratio",4.90194351780048,71,"ecomac","new edge depth (tau re-solved per permutation)",NA,NA
+"all","raw","tf_aupr_ratio",4.19510738629503,71,"ecomac","new edge depth (tau re-solved per permutation)",NA,NA
+"all","raw","tf_auroc_median",0.581918201387228,71,"ecomac","new edge depth (tau re-solved per permutation)",NA,NA
+"all","hub_att","tf_aupr_ratio",3.33438673265117,71,"ecomac","new edge depth (tau re-solved per permutation)",NA,NA

@@ -1,0 +1,10 @@
+[18:04:27] ecomac: G = 4189; V2 tau 0.61883725
+[18:04:40] local P^9 read-out vs cache: max abs diff 2.66e-15; genes without a defined isolation (no candidates): 0
+[18:04:52] GATE PASSED
+[18:04:52] SC: 197 TFs, 805730 universe pairs, 3879 positives; same-operon TF-target pairs dropped in the sensitivity: 210 (134 positive)
+[18:07:48]   SC main: CLR 5.168, local 5.558, V2 6.657, S5x 6.010 (175 s)
+[18:10:39]   SC same_operon_dropped: CLR 3.046, local 4.222, V2 4.080, S5x 4.511 (172 s)
+[18:10:40] all: 231 TFs, 940863 universe pairs, 6140 positives; same-operon TF-target pairs dropped in the sensitivity: 253 (171 positive)
+[18:14:10]   all main: CLR 3.528, local 3.847, V2 4.345, S5x 4.086 (210 s)
+[18:17:31]   all same_operon_dropped: CLR 2.196, local 2.965, V2 2.835, S5x 3.146 (201 s)
+[18:17:33] done: 801 s, peak RSS 3.31 GB

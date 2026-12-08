@@ -1,0 +1,2 @@
+"dataset","tau_observed","tau_resolved_mean","tau_resolved_min","tau_resolved_max","edge_old","edge_old_stored","edge_new","edge_new_min","edge_new_max","t_old","t_old_stored","t_new","tstar_old","tstar_new","capped_new","max_abs_diff_edge_old_vs_stored"
+"ecomac",0.618837254863558,0.526850785645893,0.522573785167977,0.533923251767109,0.942617222405594,0.942617222405594,0.958640531348736,0.940104838602656,0.972800266515679,51,51,71,50.6935037420833,70.9231841983422,0,3.33066907387547e-15

@@ -1,0 +1,13 @@
+"dataset","truth","arm","fliz_share_top100","n_distinct_tfs_top100","max_tf_share_top100","precision_top100"
+"ecomac","SC","LOCAL",0.54,3,0.54,0.24
+"ecomac","all","LOCAL",0.54,3,0.54,0.24
+"ecomac","SC","V2",0.2,33,0.2,0.4
+"ecomac","all","V2",0.16,36,0.16,0.41
+"ecomac","SC","FLAT50",0.55,3,0.55,0.31
+"ecomac","all","FLAT50",0.55,3,0.55,0.34
+"ecomac","SC","HCU",0.53,3,0.53,0.33
+"ecomac","all","HCU",0.53,3,0.53,0.36
+"ecomac","SC","HCL",0.52,3,0.52,0.34
+"ecomac","all","HCL",0.52,3,0.52,0.37
+"ecomac","SC","EIG",0.54,3,0.54,0.25
+"ecomac","all","EIG",0.54,3,0.54,0.25

@@ -1,0 +1,9 @@
+"dataset","check","recomputed","expected","abs_diff","pass"
+"m3d","CLR TF-to-gene AUPR/base, strong/confirmed",6.75224880911245,6.752,0.000248809112449955,TRUE
+"m3d","tcaCLR TF-to-gene AUPR/base, strong/confirmed",5.83966841041718,5.84,0.000331589582821756,TRUE
+"m3d","rebuilt local equals cached tcaCLR (max abs diff of the matrix)",3.5527136788005e-15,0,3.5527136788005e-15,TRUE
+"m3d","V2 tau equals variant_info",0.541248243651482,0.541248243651482,2.22044604925031e-16,TRUE
+"m3d","V2 AUPR/base SC equals recipe_ladder variants",7.81766697417573,7.81766697417573,3.5527136788005e-15,TRUE
+"m3d","S5x AUPR/base SC equals recipe_ladder stage_metrics",6.42110163585722,6.42110163585722,0,TRUE
+"m3d","V2 AUPR/base all equals recipe_ladder variants",5.56405548028925,5.56405548028925,4.44089209850063e-15,TRUE
+"m3d","S5x AUPR/base all equals recipe_ladder stage_metrics",4.66990844564996,4.66990844564996,8.88178419700125e-16,TRUE

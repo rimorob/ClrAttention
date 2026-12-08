@@ -1,0 +1,2 @@
+"dataset","tau_global","eff_mean","eff_min","eff_q10","eff_median","eff_q90","eff_max","registered_eff_median","max_weight_median_V2","max_weight_median_registered","max_weight_median_V1","cor_maxclr_maxweight_V2_spearman","cor_maxclr_maxweight_V2_pearson"
+"m3d",0.541248243651482,10,1,1.03348488110203,5.44247208094941,26.8426507336047,46.3658721902741,10,0.513818880258808,0.418956570390063,0.1,0.774202931354088,0.633638304839678

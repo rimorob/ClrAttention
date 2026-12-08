@@ -1,0 +1,10 @@
+[18:04:26] m3d: G = 4297; V2 tau 0.54124824
+[18:04:40] local P^9 read-out vs cache: max abs diff 3.55e-15; genes without a defined isolation (no candidates): 0
+[18:04:52] GATE PASSED
+[18:04:52] SC: 199 TFs, 835203 universe pairs, 3971 positives; same-operon TF-target pairs dropped in the sensitivity: 215 (137 positive)
+[18:08:00]   SC main: CLR 6.752, local 5.840, V2 7.818, S5x 6.421 (188 s)
+[18:11:02]   SC same_operon_dropped: CLR 4.164, local 4.250, V2 4.932, S5x 4.626 (182 s)
+[18:11:02] all: 235 TFs, 982065 universe pairs, 6302 positives; same-operon TF-target pairs dropped in the sensitivity: 259 (174 positive)
+[18:14:45]   all main: CLR 4.953, local 4.394, V2 5.564, S5x 4.670 (222 s)
+[18:18:19]   all same_operon_dropped: CLR 3.406, local 3.308, V2 3.910, S5x 3.465 (214 s)
+[18:18:21] done: 850 s, peak RSS 3.16 GB

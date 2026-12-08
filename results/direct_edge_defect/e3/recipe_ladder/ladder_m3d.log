@@ -1,0 +1,29 @@
+[17:51:42] m3d: G = 4297, t2 = 25; hub5 (highest MI row mean): b3255, b3166, b3167, b3703, b3838 
+[17:52:22] S0_MI          SC ratio 3.422  all ratio 2.513 
+[17:52:50] S1_CLR_unclipped SC ratio 6.805  all ratio 5.010 
+[17:53:10] S2_CLR         SC ratio 6.752  all ratio 4.953 
+[17:53:21] S3_A_sym       SC ratio 3.439  all ratio 2.521 
+[17:53:32] S4_t1          SC ratio 3.439  all ratio 2.521 
+[17:53:49] S4_t2          SC ratio 4.114  all ratio 2.987 
+[17:54:15] S4_t3          SC ratio 4.403  all ratio 3.204 
+[17:54:44] S4_t4          SC ratio 4.653  all ratio 3.380 
+[17:55:12] S4_t6          SC ratio 5.006  all ratio 3.654 
+[17:55:42] S4_t9          SC ratio 5.170  all ratio 3.919 
+[17:56:09] S5a_logP_sym   SC ratio 4.819  all ratio 3.557 
+[17:56:37] S5b_rowz_noclip SC ratio 5.850  all ratio 4.406 
+[17:56:58] S5c_rowz_clip  SC ratio 5.840  all ratio 4.394 
+[17:57:21] S5d_tcaCLR     SC ratio 5.840  all ratio 4.394 
+[17:57:48] S5x_symlog_rowz SC ratio 6.421  all ratio 4.670 
+[17:58:17] S4_t13         SC ratio 4.823  all ratio 3.784 
+[17:58:46] S4_t18         SC ratio 3.969  all ratio 3.239 
+[17:59:14] S4_t25         SC ratio 3.197  all ratio 2.723 
+[17:59:37] S6_tcaCLR2     SC ratio 4.385  all ratio 3.420 
+[17:59:38] unreachable off-diagonal share of P^9: 0.00070 
+[17:59:38] GATE PASSED 
+[17:59:55] rank trace written: 4296 b1921 universe pairs, 23 true targets 
+[18:00:36] V1_hard_top10  SC ratio 3.262  all ratio 3.025 
+[18:01:06] V2_global_temp SC ratio 7.818  all ratio 5.564 
+[18:01:36] V3_no_lazy     SC ratio 4.809  all ratio 3.724 
+[18:02:05] V4_PMI_then_CLR SC ratio 5.836  all ratio 4.272 
+[18:02:36] V5_PMI_global_z SC ratio 2.977  all ratio 2.249 
+[18:02:37] done; peak RSS 6.3 GB 

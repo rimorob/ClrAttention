@@ -11,7 +11,7 @@ SBKEY <- c(CLR = "CLR", aCLR = "Attention", tcaCLR = "a3r", GENIE3 = "GENIE3", P
 # original pooled metric of one truth u (edge_universe): AP of S[i, j] (i < j) over u$label divided by the positive rate
 orig_ratio <- function(S, u) ap_fast(S[cbind(u$i, u$j)], u$label) / mean(u$label)
 # per-TF accuracy: one row per TF with at least `min_pos` unique truth targets (the TF itself is not a candidate; candidates = all other genes)
-tf_rows <- function(S, u, G, min_pos = 5L) {
+tf_rows <- function(S, u, G, min_pos = 3L) {   # rule fixed at 3 known targets (was 5) by docs/plans/direct_edge_defect_diagnostics_plan.md E3: same as sb_per_tf_median_auroc
   out <- lapply(names(u$targets), function(tn) {
     t <- as.integer(tn); tg <- setdiff(unique(u$targets[[tn]]), t); if (length(tg) < min_pos) return(NULL)
     y <- integer(G); y[tg] <- 1L; ok <- rep(TRUE, G); ok[t] <- FALSE; s <- S[t, ok]; yy <- y[ok]

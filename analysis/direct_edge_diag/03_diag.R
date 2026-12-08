@@ -10,7 +10,7 @@ K <- load_cache(ds, O$out); G <- K$G; genes <- K$genes; S <- K$S; H <- outer(K$q
 say <- tsb_say(file.path(O$out, sprintf("diag_%s.log", ds)))
 W <- function(x, f) utils::write.csv(x, file.path(O$out, sprintf(f, ds)), row.names = FALSE)
 KS <- c(50L, 100L, 500L, 1000L, 5000L); TOP <- 1000L
-sizeclass <- function(n) cut(n, c(4, 10, 30, 100, Inf), labels = c("5-10", "11-30", "31-100", ">100"))
+sizeclass <- function(n) cut(n, c(2, 4, 10, 30, 100, Inf), labels = c("3-4", "5-10", "11-30", "31-100", ">100"))   # "3-4" added when the per-TF rule moved from 5 to 3 targets (plan E3)
 sym <- data.frame(method = METH, max_abs_asymmetry = vapply(S, function(x) max(abs(x - t(x))), 0)); W(sym, "symmetry_%s.csv"); print(sym)
 
 summ <- list(); vari <- list(); hprec <- list(); hshare <- list(); hnew <- list(); hyb <- list()
@@ -25,7 +25,7 @@ for (tr in names(K$U)) { u <- K$U[[tr]]; i <- u$i; j <- u$j; lab <- u$label; n <
   for (k in seq_along(FIVE)) { x <- pt[[k]]; stopifnot(identical(x$tf_idx, base$tf_idx)); wide[[paste0("auroc_", FIVE[k])]] <- x$auroc; wide[[paste0("ap_", FIVE[k])]] <- x$ap; wide[[paste0("apratio_", FIVE[k])]] <- x$ap_ratio }
   wide <- wide[order(-wide$n_targets), ]; utils::write.csv(wide, file.path(O$out, sprintf("per_tf_%s_%s.csv", ds, tr)), row.names = FALSE)
   cls <- as.character(sizeclass(wide$n_targets))
-  for (cl in c(levels(sizeclass(1)), "all (>=5)")) { sel <- if (cl == "all (>=5)") rep(TRUE, nrow(wide)) else cls == cl; if (!any(sel)) next
+  for (cl in c(levels(sizeclass(1)), "all (>=3)")) { sel <- if (cl == "all (>=3)") rep(TRUE, nrow(wide)) else cls == cl; if (!any(sel)) next
     for (m in FIVE) summ[[length(summ) + 1L]] <- data.frame(dataset = ds, truth = tr, size_class = cl, n_tfs = sum(sel), method = m,
       mean_ap_ratio = mean(wide[[paste0("apratio_", m)]][sel]), median_ap_ratio = stats::median(wide[[paste0("apratio_", m)]][sel]),
       mean_auroc = mean(wide[[paste0("auroc_", m)]][sel]), median_auroc = stats::median(wide[[paste0("auroc_", m)]][sel]),

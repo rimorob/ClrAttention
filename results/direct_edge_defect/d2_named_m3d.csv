@@ -1,0 +1,3 @@
+"dataset","regulon_set","named_regulons_present","n_genes_union","median_percentile_union","mean_percentile_union","share_union_above_0.90"
+"m3d","SC","TF:FlhDC+sigma:sigma28",51,0.99185478240633,0.947929928312959,0.92156862745098
+"m3d","all","TF:FlhDC+sigma:sigma28",135,0.93670002327205,0.763671467604444,0.540740740740741
