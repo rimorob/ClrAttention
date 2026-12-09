@@ -1,0 +1,5 @@
+"check","recomputed","expected","tol","abs_diff","pass","dataset"
+"V2 tau = global_temp_ladder tau_table.csv (relative)",0.393378767883207,0.393378767883207,1e-09,9.99200722162641e-16,TRUE,"hepg2"
+"restricted TF-to-gene CLR vs results/v2_tf_edge/cache/edge_hepg2.rds",1.26735137369328,1.26735137369328,1e-09,0,TRUE,"hepg2"
+"restricted TF-to-gene local vs results/v2_tf_edge/cache/edge_hepg2.rds",1.31075041497301,1.31075041497301,1e-09,0,TRUE,"hepg2"
+"restricted TF-to-gene V2 vs results/v2_tf_edge/cache/edge_hepg2.rds",1.29382908882432,1.29382908882432,1e-09,0,TRUE,"hepg2"

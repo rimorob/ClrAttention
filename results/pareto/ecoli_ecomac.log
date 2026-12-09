@@ -1,0 +1,4 @@
+[19:32:02] ecomac: 4189 genes; restricted TF-to-gene 376861 pairs (3879 positive, 197 TFs); co-membership 1673101 pairs (157159 positive) 
+[19:32:25] direct_edge_diag matrices symmetric as stored: CLR TRUE, aCLR TRUE, tcaCLR TRUE, tcaCLR2 TRUE, GENIE3 TRUE, PIDC TRUE, GRNBoost2 TRUE, abs_r TRUE 
+[19:32:40] GATE PASSED: 17 checks, max abs diff 4.66e-15 
+[19:32:40] done: 39 points, 68 s, peak RSS 3.65 GB 

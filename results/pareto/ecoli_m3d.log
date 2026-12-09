@@ -1,0 +1,7 @@
+[19:31:46] m3d: 4297 genes; restricted TF-to-gene 391035 pairs (3971 positive, 199 TFs); co-membership 1762067 pairs (166112 positive) 
+[19:32:05] direct_edge_diag matrices symmetric as stored: CLR TRUE, aCLR TRUE, tcaCLR TRUE, tcaCLR2 TRUE, GENIE3 TRUE, PIDC TRUE, GRNBoost2 TRUE, abs_r TRUE 
+[19:32:16] GATE FAILED 
+[19:33:25] m3d: 4297 genes; restricted TF-to-gene 391035 pairs (3971 positive, 199 TFs); co-membership 1762067 pairs (166112 positive) 
+[19:33:45] direct_edge_diag matrices symmetric as stored: CLR TRUE, aCLR TRUE, tcaCLR TRUE, tcaCLR2 TRUE, GENIE3 TRUE, PIDC TRUE, GRNBoost2 TRUE, abs_r TRUE 
+[19:33:56] GATE PASSED: 24 checks, max abs diff 4.22e-15 
+[19:33:56] done: 39 points, 47 s, peak RSS 4.03 GB 
