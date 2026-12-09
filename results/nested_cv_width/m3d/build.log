@@ -1,0 +1,33 @@
+[18:42:16] options: ds=m3d threads=8 out=results/nested_cv_width 
+[18:42:29] m3d: 4297 genes; co-membership 1762067 pairs (166112 positive), 155 regulons; TF-to-gene 835203 pairs (3971 positive), 199 TFs 
+[18:42:41] MI + CLR fit: 11 s 
+[18:42:57] L_ref (local, 10): 7 s, peak RSS 1.9 GB 
+[18:43:14] L_W2 (local, 2): 9 s, peak RSS 1.9 GB 
+[18:43:35] L_W3 (local, 3): 10 s, peak RSS 2.0 GB 
+[18:43:50] L_W4 (local, 4): 6 s, peak RSS 2.0 GB 
+[18:44:05] L_W6 (local, 6): 6 s, peak RSS 2.0 GB 
+[18:44:29] L_W8 (local, 8): 8 s, peak RSS 2.0 GB 
+[18:44:43] L_W12 (local, 12): 6 s, peak RSS 2.0 GB 
+[18:45:01] L_W16 (local, 16): 9 s, peak RSS 2.1 GB 
+[18:45:20] L_W24 (local, 24): 9 s, peak RSS 2.2 GB 
+[18:45:38] L_W32 (local, 32): 9 s, peak RSS 2.5 GB 
+[18:45:58] L_W48 (local, 48): 10 s, peak RSS 2.8 GB 
+[18:46:21] L_W64 (local, 64): 11 s, peak RSS 2.9 GB 
+[18:46:45] L_W96 (local, 96): 10 s, peak RSS 2.9 GB 
+[18:47:11] L_W128 (local, 128): 12 s, peak RSS 2.9 GB 
+[18:47:16] V2 temperature tau = 0.5412482437 (stored 0.5412482437, rel diff 4.4e-16) 
+[18:47:22] G_V2 (global, 0.541248): 6 s, peak RSS 3.0 GB 
+[18:47:29] G_T-4.00 (global, 0.0625): 6 s, peak RSS 3.2 GB 
+[18:47:35] G_T-3.50 (global, 0.0883883): 5 s, peak RSS 3.2 GB 
+[18:47:42] G_T-3.00 (global, 0.125): 6 s, peak RSS 3.2 GB 
+[18:47:48] G_T-2.50 (global, 0.176777): 6 s, peak RSS 3.2 GB 
+[18:47:55] G_T-2.00 (global, 0.25): 6 s, peak RSS 3.2 GB 
+[18:48:01] G_T-1.50 (global, 0.353553): 6 s, peak RSS 3.2 GB 
+[18:48:08] G_T-1.00 (global, 0.5): 6 s, peak RSS 3.2 GB 
+[18:48:14] G_T-0.50 (global, 0.707107): 6 s, peak RSS 3.2 GB 
+[18:48:21] G_T+0.00 (global, 1): 6 s, peak RSS 3.2 GB 
+[18:48:28] G_T+0.50 (global, 1.41421): 6 s, peak RSS 3.2 GB 
+[18:48:35] G_T+1.00 (global, 2): 6 s, peak RSS 3.2 GB 
+[18:48:41] G_T+1.50 (global, 2.82843): 5 s, peak RSS 3.2 GB 
+[18:48:48] G_T+2.00 (global, 4): 6 s, peak RSS 3.2 GB 
+[18:48:50] saved results/nested_cv_width/m3d/pair_scores.rds (28 operators); done: 394 s, peak RSS 3.22 GB 

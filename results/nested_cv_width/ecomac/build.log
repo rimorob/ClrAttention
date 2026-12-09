@@ -1,0 +1,33 @@
+[18:42:18] options: ds=ecomac threads=8 out=results/nested_cv_width 
+[18:42:52] ecomac: 4189 genes; co-membership 1673101 pairs (157159 positive), 149 regulons; TF-to-gene 805730 pairs (3879 positive), 197 TFs 
+[18:43:44] MI + CLR fit: 52 s 
+[18:43:59] L_ref (local, 10): 9 s, peak RSS 2.4 GB 
+[18:44:13] L_W2 (local, 2): 8 s, peak RSS 2.4 GB 
+[18:44:31] L_W3 (local, 3): 8 s, peak RSS 2.4 GB 
+[18:44:49] L_W4 (local, 4): 8 s, peak RSS 2.4 GB 
+[18:45:10] L_W6 (local, 6): 9 s, peak RSS 2.4 GB 
+[18:45:31] L_W8 (local, 8): 9 s, peak RSS 2.4 GB 
+[18:45:47] L_W12 (local, 12): 7 s, peak RSS 2.6 GB 
+[18:46:07] L_W16 (local, 16): 8 s, peak RSS 2.7 GB 
+[18:46:28] L_W24 (local, 24): 7 s, peak RSS 2.8 GB 
+[18:46:45] L_W32 (local, 32): 8 s, peak RSS 2.8 GB 
+[18:47:03] L_W48 (local, 48): 8 s, peak RSS 2.9 GB 
+[18:47:24] L_W64 (local, 64): 9 s, peak RSS 2.9 GB 
+[18:47:49] L_W96 (local, 96): 11 s, peak RSS 3.0 GB 
+[18:48:18] L_W128 (local, 128): 13 s, peak RSS 3.0 GB 
+[18:48:23] V2 temperature tau = 0.6188372549 (stored 0.6188372549, rel diff 0) 
+[18:48:30] G_V2 (global, 0.618837): 7 s, peak RSS 3.6 GB 
+[18:48:37] G_T-4.00 (global, 0.0625): 5 s, peak RSS 3.6 GB 
+[18:48:42] G_T-3.50 (global, 0.0883883): 5 s, peak RSS 3.6 GB 
+[18:48:49] G_T-3.00 (global, 0.125): 5 s, peak RSS 3.6 GB 
+[18:48:55] G_T-2.50 (global, 0.176777): 5 s, peak RSS 3.6 GB 
+[18:49:01] G_T-2.00 (global, 0.25): 5 s, peak RSS 3.6 GB 
+[18:49:07] G_T-1.50 (global, 0.353553): 5 s, peak RSS 3.6 GB 
+[18:49:13] G_T-1.00 (global, 0.5): 5 s, peak RSS 3.6 GB 
+[18:49:20] G_T-0.50 (global, 0.707107): 6 s, peak RSS 3.6 GB 
+[18:49:27] G_T+0.00 (global, 1): 6 s, peak RSS 3.6 GB 
+[18:49:33] G_T+0.50 (global, 1.41421): 5 s, peak RSS 3.6 GB 
+[18:49:39] G_T+1.00 (global, 2): 5 s, peak RSS 3.6 GB 
+[18:49:44] G_T+1.50 (global, 2.82843): 5 s, peak RSS 3.6 GB 
+[18:49:50] G_T+2.00 (global, 4): 4 s, peak RSS 3.6 GB 
+[18:49:52] saved results/nested_cv_width/ecomac/pair_scores.rds (28 operators); done: 454 s, peak RSS 3.59 GB 

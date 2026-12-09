@@ -1,0 +1,9 @@
+"dataset","split","grid","share_within_octave","prediction","held"
+"ecomac","gene","global",0.69,"TF edges: within-octave share < 80% at f = 5%",TRUE
+"ecomac","gene","local",0.47,"TF edges: within-octave share < 80% at f = 5%",TRUE
+"m3d","gene","global",0.755,"TF edges: within-octave share < 80% at f = 5%",TRUE
+"m3d","gene","local",0.425,"TF edges: within-octave share < 80% at f = 5%",TRUE
+"ecomac","unit","global",0.555,"TF edges: within-octave share < 80% at f = 5%",TRUE
+"ecomac","unit","local",0.285,"TF edges: within-octave share < 80% at f = 5%",TRUE
+"m3d","unit","global",0.505,"TF edges: within-octave share < 80% at f = 5%",TRUE
+"m3d","unit","local",0.29,"TF edges: within-octave share < 80% at f = 5%",TRUE

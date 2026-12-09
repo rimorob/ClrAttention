@@ -1,0 +1,7 @@
+[18:52:19] options: ds=ecomac cores=16 reps=200 tag= out=results/nested_cv_width 
+[18:52:20] TF-to-gene: broad 805730 pairs (3879 positive); restricted to 2012 genes with a known edge: 376861 pairs (3879 positive); 197 TFs 
+[18:52:20] co-membership: 1673101 pairs (157159 positive), 149 regulons 
+[18:52:33] gate: 28 operators, max abs diff TF-to-gene 4.4e-15, co-membership 4.9e-15; keff 10 TF-to-gene broad 5.5578 (restricted 4.0639), V2 6.6574 (restricted 4.4039) 
+[18:52:41] 2400 tasks (200 repeats x 2 splits x 2 metrics x 3 fractions) on 16 cores 
+[19:13:04] repeats: 1224 s, peak RSS (main) 1.77 GB 
+[19:13:13] done: 1254 s 
