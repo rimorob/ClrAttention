@@ -14,5 +14,8 @@ Prediction: V2 / local above 1 on K562 DoRothEA A-B with the interval excluding 
 ## Part B. 2007-style universe on E. coli (descriptive)
 Faith et al. 2007 counted precision only over predicted edges between genes with known RegulonDB connectivity. Re-score CLR, local, V2 and symmetrised-log on M3D and EcoMAC, both RegulonDB truths, restricted to pairs whose two genes both appear in at least one RegulonDB TF-to-gene interaction; with and without same-operon TF-target pairs dropped neutrally. Reuse the cached scores. AUPR/base and precision at the top 100, 500, 1000.
 
+## Amendment (8 Dec, before any number was read by the lead)
+PI rule, now made explicit: genes with no known edge in the truth are dropped from the evaluation universe, because sensitivity and specificity cannot be computed for them (the assumption that the truth is complete patently fails for genes it says nothing about). This matches Faith et al. 2007 (precision counted only over edges between genes with known connectivity). Therefore, in part A, the PRIMARY universe for H1, the HepG2 replication and all secondary rows is: known regulators x genes that have at least one known edge in that truth (as regulator or target). The broad universe (every known regulator x every measured gene) is reported alongside as a sensitivity. The readings and the robustness condition are unchanged, applied to the primary universe.
+
 ## Not done
 No B. subtilis. No new truth downloaded. Human truths were used before for co-membership, never for V2 versus local TF-to-gene edges.
