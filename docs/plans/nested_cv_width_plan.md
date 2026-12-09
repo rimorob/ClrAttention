@@ -13,6 +13,9 @@ Written before any number of this study exists. PI idea (8 Dec): set the width (
 ## Procedure
 For each compendium (M3D, EcoMAC), metric, grid, and tuning fraction f in {5%, 10%, 20%}: 200 repeats (seed 1). Draw f of the units at random as the tuning set; pick the grid value with the highest metric on the tuning set; score that value on the remaining units (test set). Compare with (a) the oracle (best value on the test set) and (b) the fixed default (keff 10 for local; V2 tau for global).
 
+## Amendment (8 Dec, before any number was read): gene-based split, PI's intended design
+Run in addition to the unit splits above, same grids, metrics, fractions, repeats and reading. Draw f of ALL measured genes at random (f in {5%, 10%, 20%}). Tuning pairs = universe pairs with at least one gene in the draw; test pairs = universe pairs with neither gene in the draw (no pair on both sides). Choose the grid value on the tuning pairs, score it on the test pairs, compare with oracle and fixed default as above. Report the gene split and the unit split side by side; the fixed reading applies to each separately.
+
 ## Read-outs
 Distribution of the chosen value (share within one octave of the oracle); test-set regret (oracle minus chosen, relative); gain of chosen over the fixed default (median, 10th/90th percentile, share of repeats with a gain); whether the chosen value transfers between the two metrics (TF edges vs co-membership).
 
