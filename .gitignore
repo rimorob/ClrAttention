@@ -25,3 +25,4 @@ docs/status/
 jobs_pc2/
 results/hc_eig_scoring/cache/
 results/symlog_arm/cache/
+results/nested_cv_width/*/pair_scores.rds
