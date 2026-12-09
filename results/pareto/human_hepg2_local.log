@@ -1,0 +1,20 @@
+[19:51:23] hepg2, family local: 9622 genes x 739 experiments, 12 threads 
+[19:51:29] HepG2 DoRothEA A-B co-membership built: 125 regulons, 2961 genes in them 
+[19:51:29] restricted TF-to-gene 467727 pairs (6377 positive, 179 regulators, 2703 known genes); co-membership 4382280 pairs (823232 positive); complexes (complexes_main) 2079772 pairs (17417 positive) 
+[19:52:29] fit 102 s 
+[19:53:24] local: TF-to-gene 1.3108, co-membership 1.1421, complexes 7.9885 (53 s, peak RSS 7.1 GB) 
+[19:54:10] L_W2: TF-to-gene 1.0083, co-membership 1.0702, complexes 7.1072 (46 s, peak RSS 7.4 GB) 
+[19:54:59] L_W3: TF-to-gene 1.1173, co-membership 1.0924, complexes 8.4668 (49 s, peak RSS 7.4 GB) 
+[19:55:45] L_W4: TF-to-gene 1.1689, co-membership 1.1054, complexes 8.1303 (46 s, peak RSS 7.4 GB) 
+[19:56:37] L_W6: TF-to-gene 1.2339, co-membership 1.1198, complexes 8.0726 (52 s, peak RSS 7.4 GB) 
+[19:57:26] L_W8: TF-to-gene 1.2505, co-membership 1.1310, complexes 8.0119 (49 s, peak RSS 7.4 GB) 
+[19:58:18] L_W12: TF-to-gene 1.3159, co-membership 1.1427, complexes 7.9938 (53 s, peak RSS 7.7 GB) 
+[19:59:13] L_W16: TF-to-gene 1.3390, co-membership 1.1504, complexes 7.8134 (55 s, peak RSS 7.7 GB) 
+[20:00:17] L_W24: TF-to-gene 1.3565, co-membership 1.1572, complexes 7.4069 (64 s, peak RSS 7.7 GB) 
+[20:01:28] L_W32: TF-to-gene 1.3552, co-membership 1.1606, complexes 7.1956 (71 s, peak RSS 7.7 GB) 
+[20:02:50] L_W48: TF-to-gene 1.3241, co-membership 1.1602, complexes 6.7581 (82 s, peak RSS 7.7 GB) 
+[20:04:22] L_W64: TF-to-gene 1.3058, co-membership 1.1585, complexes 6.4848 (92 s, peak RSS 8.0 GB) 
+[20:06:15] L_W96: TF-to-gene 1.2789, co-membership 1.1537, complexes 6.2298 (113 s, peak RSS 8.5 GB) 
+[20:08:21] L_W128: TF-to-gene 1.2573, co-membership 1.1482, complexes 6.0964 (126 s, peak RSS 8.7 GB) 
+[20:08:21] GATE PASSED: 19 checks, max abs diff 5.33e-15 
+[20:08:21] done: 13 points, 1054 s, peak RSS 8.69 GB 

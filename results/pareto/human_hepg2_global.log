@@ -1,0 +1,19 @@
+[19:51:21] hepg2, family global: 9622 genes x 739 experiments, 12 threads 
+[19:51:27] HepG2 DoRothEA A-B co-membership built: 125 regulons, 2961 genes in them 
+[19:51:27] restricted TF-to-gene 467727 pairs (6377 positive, 179 regulators, 2703 known genes); co-membership 4382280 pairs (823232 positive); complexes (complexes_main) 2079772 pairs (17417 positive) 
+[19:52:25] fit 100 s 
+[19:53:20] G_T-4.00: TF-to-gene 1.2752, co-membership 1.1101, complexes 8.1964 (40 s, peak RSS 7.1 GB) 
+[19:53:59] G_T-3.50: TF-to-gene 1.2752, co-membership 1.1107, complexes 8.2104 (39 s, peak RSS 7.1 GB) 
+[19:54:37] G_T-3.00: TF-to-gene 1.2743, co-membership 1.1117, complexes 8.2326 (37 s, peak RSS 7.1 GB) 
+[19:55:14] G_T-2.50: TF-to-gene 1.2738, co-membership 1.1134, complexes 8.2658 (38 s, peak RSS 7.1 GB) 
+[19:55:51] G_T-2.00: TF-to-gene 1.2765, co-membership 1.1161, complexes 8.3106 (37 s, peak RSS 7.1 GB) 
+[19:56:35] G_T-1.50: TF-to-gene 1.2873, co-membership 1.1198, complexes 8.3660 (44 s, peak RSS 7.1 GB) 
+[19:57:14] G_T-1.00: TF-to-gene 1.3144, co-membership 1.1233, complexes 8.4284 (39 s, peak RSS 7.1 GB) 
+[19:57:50] G_T-0.50: TF-to-gene 1.3557, co-membership 1.1261, complexes 8.4694 (36 s, peak RSS 7.1 GB) 
+[19:58:30] G_T+0.00: TF-to-gene 1.3954, co-membership 1.1291, complexes 8.4075 (40 s, peak RSS 7.1 GB) 
+[19:59:10] G_T+0.50: TF-to-gene 1.4048, co-membership 1.1320, complexes 8.1771 (40 s, peak RSS 7.1 GB) 
+[19:59:46] G_T+1.00: TF-to-gene 1.3932, co-membership 1.1339, complexes 7.8305 (36 s, peak RSS 7.1 GB) 
+[20:00:22] G_T+1.50: TF-to-gene 1.3441, co-membership 1.1351, complexes 7.4703 (36 s, peak RSS 7.1 GB) 
+[20:01:00] G_T+2.00: TF-to-gene 1.3279, co-membership 1.1358, complexes 7.1956 (38 s, peak RSS 7.1 GB) 
+[20:01:00] GATE PASSED: 17 checks, max abs diff 5.33e-15 
+[20:01:00] done: 13 points, 616 s, peak RSS 7.05 GB 

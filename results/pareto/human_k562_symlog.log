@@ -1,0 +1,6 @@
+[19:55:48] k562, family symlog: 5671 genes x 707 experiments, 6 threads 
+[19:55:50] restricted TF-to-gene 296325 pairs (4368 positive, 150 regulators, 2051 known genes); co-membership 2797795 pairs (512093 positive); complexes (CORUM) 2552670 pairs (33840 positive) 
+[19:56:21] fit 76 s 
+[19:56:52] unreachable off-diagonal share of P^9: 0.00282 
+[19:56:52] GATE PASSED: 6 checks, max abs diff 4.22e-15 
+[19:56:52] done: 1 points, 107 s, peak RSS 4.48 GB 

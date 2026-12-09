@@ -2,6 +2,7 @@
 # Pareto-frontier figure (DESCRIPTIVE ONLY; no claim): assembles results/pareto/points_<ds>.csv (pa_ecoli.R, pa_human.R) and draws, per dataset panel,
 # x = restricted TF-to-gene AUPR/base vs y = pooled regulon co-membership AUPR/base, with the Pareto frontier (non-dominated points, higher is better on both
 # axes, over every plotted point including ladder rungs) as a staircase. Second version: both axes as ratio to CLR of the same panel, log scale.
+# Human extension (docs/plans/pareto_human_extension_plan.md): also reads points_<k562|hepg2>_<family>.csv; complexes (human panels) as a table column, not plotted.
 # Outputs: results/pareto/pareto_points.csv (tidy, every plotted point and its source file), pareto_frontier.png, pareto_frontier_ratio_to_clr.png (300 dpi).
 #   Rscript analysis/pareto/pa_figure.R
 source("analysis/plot_theme.R")
@@ -9,7 +10,13 @@ OUT <- "results/pareto"
 DS <- c(m3d = "M3D (E. coli): RegulonDB strong/confirmed", ecomac = "EcoMAC (E. coli): RegulonDB strong/confirmed",
         k562 = "K562 (human, Perturb-seq bulk): DoRothEA A-B", hepg2 = "HepG2 (human): DoRothEA A-B")
 fs <- file.path(OUT, sprintf("points_%s.csv", names(DS))); have <- file.exists(fs); if (!all(have)) message("missing panels: ", paste(names(DS)[!have], collapse = ", "))
-P <- do.call(rbind, lapply(fs[have], utils::read.csv, stringsAsFactors = FALSE)); P$ladder[is.na(P$ladder)] <- ""
+# human extension (docs/plans/pareto_human_extension_plan.md): points_<k562|hepg2>_<symlog|flat50|global|local>.csv (analysis/pareto/pa_human_ext.R), written only when their gate passed
+fx <- c(file.path(OUT, sprintf("points_%s_%s.csv", rep(c("k562", "hepg2"), each = 4), c("symlog", "flat50", "global", "local"))),
+        file.path(OUT, "points_hepg2_baselines.csv")); hx <- file.exists(fx)   # HepG2 GENIE3 / GRNBoost2 / PIDC: analysis/pareto/pa_hepg2_baselines.R
+if (!all(hx)) message("missing extension files: ", paste(basename(fx[!hx]), collapse = ", "))
+CX <- c("truth_complexes", "complexes_aupr_over_base", "n_pairs_complexes", "n_pos_complexes")   # complexes read-out: human panels only, a table column, not plotted
+P <- do.call(rbind, lapply(c(fs[have], fx[hx]), function(f) { d <- utils::read.csv(f, stringsAsFactors = FALSE); for (k in setdiff(CX, names(d))) d[[k]] <- NA; d })); P$ladder[is.na(P$ladder)] <- ""
+stopifnot(!anyDuplicated(paste(P$dataset, P$method_id)))
 P$panel <- factor(DS[P$dataset], levels = DS[names(DS)[have]])
 
 ## ---- frontier (non-dominated: no other point at least as good on both axes and strictly better on one) ------------------------------------------------
@@ -17,10 +24,12 @@ nondom <- function(x, y) vapply(seq_along(x), function(k) !any((x >= x[k] & y >=
 P <- do.call(rbind, lapply(split(P, P$dataset), function(d) {
   clr <- d[d$method_id == "CLR", ]; stopifnot(nrow(clr) == 1L)
   d$tf_gene_ratio_to_clr <- d$tf_gene_aupr_over_base / clr$tf_gene_aupr_over_base; d$comembership_ratio_to_clr <- d$comembership_aupr_over_base / clr$comembership_aupr_over_base
+  d$complexes_ratio_to_clr <- d$complexes_aupr_over_base / clr$complexes_aupr_over_base
   d$on_frontier <- nondom(d$tf_gene_aupr_over_base, d$comembership_aupr_over_base); d }))
 P <- P[order(match(P$dataset, names(DS)), P$family != "reference", P$ladder != "", P$method_id), ]; rownames(P) <- NULL
 cols <- c("dataset", "panel", "truth_tf_gene", "truth_comembership", "method_id", "method_label", "family", "ladder", "ladder_value", "tf_gene_aupr_over_base", "comembership_aupr_over_base",
-          "tf_gene_ratio_to_clr", "comembership_ratio_to_clr", "on_frontier", "n_pairs_tf_gene", "n_pos_tf_gene", "n_pairs_comembership", "n_pos_comembership", "provenance", "source_file")
+          "tf_gene_ratio_to_clr", "comembership_ratio_to_clr", "on_frontier", "truth_complexes", "complexes_aupr_over_base", "complexes_ratio_to_clr",
+          "n_pairs_tf_gene", "n_pos_tf_gene", "n_pairs_comembership", "n_pos_comembership", "n_pairs_complexes", "n_pos_complexes", "provenance", "source_file")
 gl <- P[, cols]; gl$panel <- as.character(gl$panel); utils::write.csv(gl, file.path(OUT, "pareto_points.csv"), row.names = FALSE)
 
 ## ---- drawing ----------------------------------------------------------------------------------------------------------------------------------------
@@ -65,7 +74,7 @@ draw <- function(P, xv, yv, xlab, ylab, title, logs = FALSE, out) {
     labs(x = xlab, y = ylab, title = title,
          subtitle = "Each point is one method's score on the two read-outs; circled points are on the Pareto frontier (dotted staircase; higher is better on both axes). Orange diamond = CLR (2007 reference). Descriptive only.",
          caption = paste("Restricted TF-to-gene universe = known regulators x genes with at least one known edge in that truth. Co-membership on E. coli drops same-operon pairs.",
-                         "Ladders: E. coli only (no stored pair scores elsewhere). Missing points are listed in results/pareto/pareto_points.csv provenance and the run notes.", sep = "\n")) +
+                         "Ladders on all four panels (human rungs rebuilt with the existing code). Complexes (human panels) are a column of results/pareto/pareto_points.csv, not plotted.", sep = "\n")) +
     theme_clr(10) + theme(legend.position = "bottom", plot.subtitle = element_text(size = rel(0.8))) + guides(colour = guide_legend(nrow = 2, override.aes = list(size = 2.5)))
   if (logs) p <- p + scale_x_log10() + scale_y_log10()
   save_fig(p, out, width = 14, height = 11.5, dpi = 300) }

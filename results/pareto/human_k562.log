@@ -7,3 +7,12 @@
 [19:34:02] PIDC: results/baselines_k562ess_truthgenes_genie3/pidc_scores.rds, symmetric as stored: TRUE 
 [19:34:03] GATE PASSED: 8 checks, max abs diff 5.11e-15 
 [19:34:03] done: 8 points, 149 s, peak RSS 4.78 GB 
+[19:57:38] k562: 5671 genes x 707 experiments 
+[19:57:39] restricted TF-to-gene 296325 pairs (4368 positive, 150 regulators, 2051 known genes); co-membership 2797795 pairs (512093 positive); complexes (CORUM) 2552670 pairs (33840 positive) 
+[19:58:28] fit 93 s 
+[19:59:28] scores built (t2 = 29) 
+[19:59:32] GENIE3: results/baselines_k562ess_truthgenes_genie3/genie3_scores.rds, symmetric as stored: TRUE 
+[19:59:38] GRNBoost2: results/baselines_k562ess_truthgenes_genie3/grnboost2_scores.rds, symmetric as stored: TRUE 
+[19:59:43] PIDC: results/baselines_k562ess_truthgenes_genie3/pidc_scores.rds, symmetric as stored: TRUE 
+[19:59:45] GATE PASSED: 28 checks, max abs diff 5.11e-15 
+[19:59:45] done: 8 points, 170 s, peak RSS 4.97 GB 

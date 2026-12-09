@@ -1,0 +1,7 @@
+"check","recomputed","expected","tol","abs_diff","pass","dataset"
+"TF-to-gene CLR vs pareto_points.csv",1.26735137369328,1.26735137369328,1e-09,2.44249065417534e-15,TRUE,"hepg2"
+"co-membership CLR vs pareto_points.csv",1.14203602382766,1.14203602382766,1e-09,1.77635683940025e-15,TRUE,"hepg2"
+"complexes CLR vs surface_all.csv R9 complexes_main raw CLR",6.94715529071137,6.94715529071137,1e-09,3.5527136788005e-15,TRUE,"hepg2"
+"TF-to-gene local vs pareto_points.csv",1.31075041497301,1.31075041497301,1e-09,3.5527136788005e-15,TRUE,"hepg2"
+"co-membership local vs pareto_points.csv",1.14209606581391,1.14209606581391,1e-09,3.5527136788005e-15,TRUE,"hepg2"
+"complexes local vs surface_all.csv R9 complexes_main raw tcaCLR",7.98846556319054,7.98846556319054,1e-09,4.44089209850063e-15,TRUE,"hepg2"

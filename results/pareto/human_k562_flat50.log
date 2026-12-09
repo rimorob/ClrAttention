@@ -1,0 +1,7 @@
+[19:51:24] k562, family flat50: 5671 genes x 707 experiments, 6 threads 
+[19:51:26] restricted TF-to-gene 296325 pairs (4368 positive, 150 regulators, 2051 known genes); co-membership 2797795 pairs (512093 positive); complexes (CORUM) 2552670 pairs (33840 positive) 
+[19:51:59] fit 77 s 
+[19:52:07] genes with a positive candidate: 5671 of 5671; V2 tau 0.35134925 
+[19:52:35] FLAT50 effective partners: median 50.0 (rows with partners 5671) 
+[19:52:35] GATE PASSED: 6 checks, max abs diff 4.22e-15 
+[19:52:36] done: 1 points, 113 s, peak RSS 4.10 GB 

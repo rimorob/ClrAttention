@@ -1,0 +1,7 @@
+[20:07:03] HepG2 DoRothEA A-B co-membership built: 125 regulons, 2961 genes in them 
+[20:07:03] restricted TF-to-gene 467727 pairs (6377 positive, 179 regulators, 2703 known genes); co-membership 4382280 pairs (823232 positive); complexes (complexes_main) 2079772 pairs (17417 positive) 
+[20:07:16] GENIE3: results/baselines_hepg2/genie3_scores.rds, symmetric as stored: TRUE 
+[20:07:30] GRNBoost2: results/baselines_hepg2/grnboost2_scores.rds, symmetric as stored: TRUE 
+[20:07:44] PIDC: results/baselines_hepg2/pidc_scores.rds, symmetric as stored: TRUE 
+[20:07:46] GATE PASSED: 27 checks, max abs diff 4.44e-15 
+[20:07:46] done: 3 points, 89 s, peak RSS 7.06 GB 

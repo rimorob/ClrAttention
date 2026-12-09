@@ -1,0 +1,8 @@
+[20:01:46] hepg2, family flat50: 9622 genes x 739 experiments, 8 threads 
+[20:01:51] HepG2 DoRothEA A-B co-membership built: 125 regulons, 2961 genes in them 
+[20:01:51] restricted TF-to-gene 467727 pairs (6377 positive, 179 regulators, 2703 known genes); co-membership 4382280 pairs (823232 positive); complexes (complexes_main) 2079772 pairs (17417 positive) 
+[20:03:01] fit 113 s 
+[20:03:17] genes with a positive candidate: 9622 of 9622; V2 tau 0.39337877 
+[20:04:49] FLAT50 effective partners: median 50.0 (rows with partners 9622) 
+[20:04:49] GATE PASSED: 6 checks, max abs diff 3.55e-15 
+[20:04:49] done: 1 points, 221 s, peak RSS 10.15 GB 

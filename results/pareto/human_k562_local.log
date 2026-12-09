@@ -1,0 +1,19 @@
+[19:53:26] k562, family local: 5671 genes x 707 experiments, 8 threads 
+[19:53:28] restricted TF-to-gene 296325 pairs (4368 positive, 150 regulators, 2051 known genes); co-membership 2797795 pairs (512093 positive); complexes (CORUM) 2552670 pairs (33840 positive) 
+[19:53:53] fit 71 s 
+[19:54:13] local: TF-to-gene 1.4128, co-membership 1.1124, complexes 7.9533 (19 s, peak RSS 3.7 GB) 
+[19:54:29] L_W2: TF-to-gene 1.3526, co-membership 1.0964, complexes 4.0835 (17 s, peak RSS 4.2 GB) 
+[19:54:49] L_W3: TF-to-gene 1.3740, co-membership 1.1080, complexes 5.8328 (20 s, peak RSS 4.2 GB) 
+[19:55:05] L_W4: TF-to-gene 1.4113, co-membership 1.1115, complexes 6.1923 (16 s, peak RSS 4.2 GB) 
+[19:55:22] L_W6: TF-to-gene 1.3962, co-membership 1.1154, complexes 6.9169 (17 s, peak RSS 4.2 GB) 
+[19:55:40] L_W8: TF-to-gene 1.4331, co-membership 1.1151, complexes 7.4338 (18 s, peak RSS 4.4 GB) 
+[19:55:58] L_W12: TF-to-gene 1.4131, co-membership 1.1126, complexes 8.1579 (18 s, peak RSS 4.4 GB) 
+[19:56:20] L_W16: TF-to-gene 1.4152, co-membership 1.1100, complexes 8.4768 (22 s, peak RSS 4.4 GB) 
+[19:56:40] L_W24: TF-to-gene 1.3771, co-membership 1.1054, complexes 8.4919 (20 s, peak RSS 4.4 GB) 
+[19:57:03] L_W32: TF-to-gene 1.3585, co-membership 1.1014, complexes 8.4227 (23 s, peak RSS 4.5 GB) 
+[19:57:28] L_W48: TF-to-gene 1.3209, co-membership 1.0940, complexes 8.0607 (26 s, peak RSS 4.7 GB) 
+[19:57:57] L_W64: TF-to-gene 1.2966, co-membership 1.0881, complexes 7.7100 (29 s, peak RSS 5.0 GB) 
+[19:58:33] L_W96: TF-to-gene 1.2568, co-membership 1.0783, complexes 7.1557 (36 s, peak RSS 5.4 GB) 
+[19:59:16] L_W128: TF-to-gene 1.2324, co-membership 1.0708, complexes 6.7476 (43 s, peak RSS 5.7 GB) 
+[19:59:16] GATE PASSED: 32 checks, max abs diff 4.88e-15 
+[19:59:16] done: 13 points, 394 s, peak RSS 5.70 GB 
