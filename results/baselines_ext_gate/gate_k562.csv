@@ -1,0 +1,17 @@
+"check","recomputed","expected","abs_diff","tol","pass"
+"genie3 DoRothEA_AB pooled co-membership AUPR/base vs results/baselines_k562ess_truthgenes_genie3/metrics.csv (5671 genes)",1.0767513432793,1.0767513432793,2.22044604925031e-16,1e-09,TRUE
+"genie3 DoRothEA_ABC pooled co-membership AUPR/base vs results/baselines_k562ess_truthgenes_genie3/metrics.csv (5671 genes)",1.03920311815348,1.03920311815348,4.44089209850063e-15,1e-09,TRUE
+"genie3 CollecTRI pooled co-membership AUPR/base vs results/baselines_k562ess_truthgenes_genie3/metrics.csv (5671 genes)",1.04308570315301,1.04308570315302,3.10862446895044e-15,1e-09,TRUE
+"genie3 CORUM pooled co-membership AUPR/base vs results/baselines_k562ess_truthgenes_genie3/metrics.csv (5671 genes)",6.32054918563636,6.32054918563634,1.59872115546023e-14,1e-09,TRUE
+"pidc DoRothEA_AB pooled co-membership AUPR/base vs results/baselines_k562ess_truthgenes_genie3/metrics.csv (5671 genes)",1.06850814041527,1.06850814041527,4.44089209850063e-15,1e-09,TRUE
+"pidc DoRothEA_ABC pooled co-membership AUPR/base vs results/baselines_k562ess_truthgenes_genie3/metrics.csv (5671 genes)",1.03652243614502,1.03652243614502,2.22044604925031e-15,1e-09,TRUE
+"pidc CollecTRI pooled co-membership AUPR/base vs results/baselines_k562ess_truthgenes_genie3/metrics.csv (5671 genes)",1.04509164392474,1.04509164392474,2.44249065417534e-15,1e-09,TRUE
+"pidc CORUM pooled co-membership AUPR/base vs results/baselines_k562ess_truthgenes_genie3/metrics.csv (5671 genes)",6.32506674595443,6.3250667459544,2.30926389122033e-14,1e-09,TRUE
+"abs_r TF-to-gene DoRothEA A-B vs pareto_points.csv",1.184275497507,1.184275497507,4.66293670342566e-15,1e-09,TRUE
+"abs_r co-membership DoRothEA A-B vs pareto_points.csv",1.04942992103989,1.04942992103989,4.88498130835069e-15,1e-09,TRUE
+"GENIE3 TF-to-gene DoRothEA A-B vs pareto_points.csv",1.25465293741693,1.25465293741693,2.22044604925031e-15,1e-09,TRUE
+"GENIE3 co-membership DoRothEA A-B vs pareto_points.csv",1.0767513432793,1.0767513432793,4.44089209850063e-15,1e-09,TRUE
+"GRNBoost2 TF-to-gene DoRothEA A-B vs pareto_points.csv",1.19554516084366,1.19554516084366,2.66453525910038e-15,1e-09,TRUE
+"GRNBoost2 co-membership DoRothEA A-B vs pareto_points.csv",1.05099815026655,1.05099815026655,2.22044604925031e-15,1e-09,TRUE
+"PIDC TF-to-gene DoRothEA A-B vs pareto_points.csv",1.24972907475641,1.24972907475641,3.77475828372553e-15,1e-09,TRUE
+"PIDC co-membership DoRothEA A-B vs pareto_points.csv",1.06850814041527,1.06850814041527,2.88657986402541e-15,1e-09,TRUE

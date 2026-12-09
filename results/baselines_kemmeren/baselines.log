@@ -1,0 +1,9 @@
+[19:57:59] kemmeren: 6169 genes x 1283 profiles (ladder matrix, wl_load) 
+[19:58:08] stored method outputs: same genes, same order as the ladder matrix 
+[19:58:09] tf_DREAM5_net4: 214263 pairs, 3791 positive (base 0.01769) 
+[19:58:09] co_complexes_main: 875781 pairs, 10308 positive (base 0.01177) 
+[19:59:10] genie3: built, checked, saved results/baselines_kemmeren/genie3_scores.rds, scored (23 s) 
+[20:00:03] grnboost2: built, checked, saved results/baselines_kemmeren/grnboost2_scores.rds, scored (54 s) 
+[20:00:27] pidc: built, checked, saved results/baselines_kemmeren/pidc_scores.rds, scored (24 s) 
+[20:00:28] GATE PASSED: 3 checks 
+[20:00:28] done: 164 s, peak RSS 3.19 GB 

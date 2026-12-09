@@ -1,0 +1,12 @@
+[20:00:11] hepg2: 9622 genes x 739 profiles (ladder matrix, wl_load) 
+[20:00:25] stored method outputs: same genes, same order as the ladder matrix 
+[20:00:41] tf_DoRothEA_AB: 467727 pairs, 6377 positive (base 0.01363) 
+[20:00:41] tf_DoRothEA_AC: 1001331 pairs, 13948 positive (base 0.01393) 
+[20:00:41] tf_CollecTRI: 1543590 pairs, 16044 positive (base 0.01039) 
+[20:00:41] co_complexes_main: 2079772 pairs, 17417 positive (base 0.00837) 
+[20:00:41] co_DoRothEA_AB: 4382280 pairs, 823232 positive (base 0.18785) 
+[20:02:31] genie3: built, checked, saved results/baselines_hepg2/genie3_scores.rds, scored (57 s) 
+[20:03:40] grnboost2: built, checked, saved results/baselines_hepg2/grnboost2_scores.rds, scored (68 s) 
+[20:04:42] pidc: built, checked, saved results/baselines_hepg2/pidc_scores.rds, scored (63 s) 
+[20:04:45] GATE PASSED: 7 checks 
+[20:04:45] done: 312 s, peak RSS 8.44 GB 

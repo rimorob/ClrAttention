@@ -1,0 +1,2 @@
+"dataset","check","recomputed","expected","abs_diff","tol","pass"
+"yeast","genie3 matrix vs sym-max of the DREAM5 cache (max abs diff)",0,0,0,0,TRUE

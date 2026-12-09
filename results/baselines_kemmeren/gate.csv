@@ -1,0 +1,4 @@
+"dataset","check","recomputed","expected","abs_diff","tol","pass"
+"kemmeren","genie3 matrix vs packed results/tcaclr_confirm/armB/scores/GENIE3.scores (max abs diff)",0,0,0,0,TRUE
+"kemmeren","grnboost2 matrix vs packed results/tcaclr_confirm/armB/scores/GRNBoost2.scores (max abs diff)",0,0,0,0,TRUE
+"kemmeren","pidc matrix vs packed results/tcaclr_confirm/armB/scores/PIDC.scores (max abs diff)",0,0,0,0,TRUE

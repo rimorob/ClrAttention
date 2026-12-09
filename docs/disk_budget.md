@@ -92,3 +92,4 @@ Step 3.10 (E17, E18), 3 Nov 2026. The fine-tuned state dicts (14 scPRINT at 74 M
 | `data/jurkat_perturbseq/GSE264667_jurkat_raw_singlecell_01.h5ad` (21 Nov 2026) | DELETED the same day (was 9.37 GB; sha256 ffbe15f2c8f7ffcfd7b0ba9e6937d4ebc2d03b0179fa8234648a59bcb82c04a3) | scGPT extension, Jurkat control cells; deletion approved by the PI after extraction; extracted controls (`results/scfm_jurkat`) kept; re-download from GEO GSE264667 if needed |
 - results/symlog_arm/cache (300 MB score vectors, 7 Dec; deletable)
 - results/nested_cv_width/{m3d,ecomac}/pair_scores.rds (about 1.2 GB, 8 Dec; deletable)
+- results/baselines_{hepg2,yeast,kemmeren}/*_scores.rds (about 2.9 GB, 8 Dec; rebuildable from stored arm outputs)

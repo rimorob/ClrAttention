@@ -1,0 +1,8 @@
+"dataset","check","recomputed","expected","abs_diff","tol","pass"
+"hepg2","genie3 matrix vs packed results/tcaclr_confirm/armA/scores/GENIE3.scores (max abs diff)",0,0,0,0,TRUE
+"hepg2","grnboost2 matrix vs packed results/tcaclr_confirm/armA/scores/GRNBoost2.scores (max abs diff)",0,0,0,0,TRUE
+"hepg2","pidc matrix vs packed results/tcaclr_confirm/armA/scores/PIDC.scores (max abs diff)",0,0,0,0,TRUE
+"hepg2","CLR DoRothEA A-B TF-to-gene: v2_tf_edge cache vs points_hepg2.csv",1.26735137369328,1.26735137369328,2.44249065417534e-15,1e-09,TRUE
+"hepg2","local DoRothEA A-B TF-to-gene: v2_tf_edge cache vs points_hepg2.csv",1.31075041497301,1.31075041497301,3.5527136788005e-15,1e-09,TRUE
+"hepg2","abs_r DoRothEA A-B TF-to-gene vs points_hepg2.csv",1.27360533126905,1.27360533126905,4.66293670342566e-15,1e-09,TRUE
+"hepg2","abs_r DoRothEA A-B co-membership vs points_hepg2.csv",1.12607305035681,1.12607305035681,3.33066907387547e-15,1e-09,TRUE

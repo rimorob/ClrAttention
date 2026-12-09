@@ -1,0 +1,9 @@
+[19:53:40] yeast: 5950 genes x 536 profiles (ladder matrix, wl_load) 
+[19:53:47] stored method outputs: same genes, same order as the ladder matrix (and identical expression values) 
+[19:53:47] tf_DREAM5_net4: 220761 pairs, 3935 positive (base 0.01782) 
+[19:53:47] co_complexes_main: 1282352 pairs, 13438 positive (base 0.01048) 
+[19:54:24] genie3: built, checked, saved results/baselines_yeast/genie3_scores.rds, scored (19 s) 
+[19:55:13] grnboost2: built, checked, saved results/baselines_yeast/grnboost2_scores.rds, scored (50 s) 
+[19:57:36] pidc: built, checked, saved results/baselines_yeast/pidc_scores.rds, scored (142 s) 
+[19:57:36] GATE PASSED: 1 checks 
+[19:57:36] done: 245 s, peak RSS 4.69 GB 
