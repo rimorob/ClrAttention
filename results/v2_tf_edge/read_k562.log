@@ -1,0 +1,7 @@
+[18:41:51] DoRothEA_AB primary: CLR 1.200, local 1.413, V2 1.362; V2/local 0.964 [0.872, 1.051]; removal of KLF6 -> 0.966 (7 s) 
+[18:42:11] DoRothEA_AB broad: CLR 1.270, local 1.628, V2 1.560; V2/local 0.958 [0.844, 1.076]; removal of CEBPB -> 0.948 (20 s) 
+[18:42:26] DoRothEA_AC primary: CLR 1.224, local 1.372, V2 1.325; V2/local 0.966 [0.906, 1.024]; removal of XBP1 -> 0.958 (15 s) 
+[18:43:05] DoRothEA_AC broad: CLR 1.245, local 1.425, V2 1.375; V2/local 0.965 [0.900, 1.028]; removal of XBP1 -> 0.956 (39 s) 
+[18:44:00] CollecTRI primary: CLR 1.134, local 1.369, V2 1.302; V2/local 0.951 [0.889, 1.021]; removal of TRIB3 -> 0.953 (55 s) 
+[18:46:24] CollecTRI broad: CLR 1.195, local 1.559, V2 1.460; V2/local 0.937 [0.863, 1.028]; removal of TRIB3 -> 0.941 (144 s) 
+[18:46:24] done: 281 s, peak RSS 0.94 GB 

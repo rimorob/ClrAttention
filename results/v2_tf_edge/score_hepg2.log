@@ -1,0 +1,8 @@
+[18:38:51] hepg2: 9622 genes x 739 experiments 
+[18:39:44] fit 91 s 
+[18:41:33] scores built 
+[18:41:35] GATE PASSED: 4 checks, max abs diff 4.44e-15 
+[18:41:42] DoRothEA_AB: 179 regulators, 2703 known genes; broad universe 1706228 pairs (6377 positive), primary universe 467727 pairs (6377 positive) 
+[18:41:42] DoRothEA_AC: 222 regulators, 4622 known genes; broad universe 2111331 pairs (13948 positive), primary universe 1001331 pairs (13948 positive) 
+[18:41:42] CollecTRI: 540 regulators, 3129 known genes; broad universe 5049810 pairs (16044 positive), primary universe 1543590 pairs (16044 positive) 
+[18:42:18] done: 244 s, peak RSS 9.01 GB 

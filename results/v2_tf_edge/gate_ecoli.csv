@@ -1,0 +1,9 @@
+"dataset","check","recomputed","expected","abs_diff","pass"
+"m3d","CLR TF-to-gene AUPR/base, strong/confirmed (lead value, 3 decimals)",6.75224880911245,6.752,0.000248809112449955,TRUE
+"m3d","local TF-to-gene AUPR/base, strong/confirmed (lead value, 3 decimals)",5.83966841041718,5.84,0.000331589582821756,TRUE
+"m3d","V2 TF-to-gene AUPR/base, strong/confirmed (lead value, 3 decimals)",7.81766697417573,7.818,0.000333025824265754,TRUE
+"m3d","V2 tau = recipe_ladder variant_info tau_global",0.541248243651482,0.541248243651482,2.22044604925031e-16,TRUE
+"ecomac","CLR TF-to-gene AUPR/base, strong/confirmed (lead value, 3 decimals)",5.1678546973298,5.168,0.000145302670196301,TRUE
+"ecomac","local TF-to-gene AUPR/base, strong/confirmed (lead value, 3 decimals)",5.55783470470523,5.558,0.00016529529476994,TRUE
+"ecomac","V2 TF-to-gene AUPR/base, strong/confirmed (lead value, 3 decimals)",6.6573809604983,6.657,0.000380960498301164,TRUE
+"ecomac","V2 tau = recipe_ladder variant_info tau_global",0.618837254863558,0.618837254863558,2.22044604925031e-16,TRUE

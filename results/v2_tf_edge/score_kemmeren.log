@@ -1,0 +1,6 @@
+[18:38:31] kemmeren: 6169 genes x 1283 experiments 
+[18:39:16] fit 58 s 
+[18:39:59] scores built 
+[18:40:00] GATE PASSED: 4 checks, max abs diff 4.97e-14 
+[18:40:00] DREAM5_net4: 114 regulators, 1937 known genes; broad universe 696711 pairs (3791 positive), primary universe 214263 pairs (3791 positive) 
+[18:40:05] done: 108 s, peak RSS 3.69 GB 

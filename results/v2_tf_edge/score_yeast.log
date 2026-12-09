@@ -1,0 +1,6 @@
+[18:38:24] yeast: 5950 genes x 536 experiments 
+[18:38:44] fit 28 s 
+[18:39:26] scores built 
+[18:39:27] GATE PASSED: 4 checks, max abs diff 3.91e-14 
+[18:39:28] DREAM5_net4: 114 regulators, 1994 known genes; broad universe 671745 pairs (3935 positive), primary universe 220761 pairs (3935 positive) 
+[18:39:32] done: 76 s, peak RSS 3.56 GB 

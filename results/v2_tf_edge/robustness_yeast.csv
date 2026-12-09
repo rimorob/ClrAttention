@@ -1,0 +1,3 @@
+"dataset","truth","universe","removed_tf","share_top100_V2","share_top100_local","n_tied_at_max","tied_tfs","pairs_dropped","pos_dropped","V2_after","local_after","CLR_after","V2_over_local_before","V2_over_local_after","V2_over_local_after_block_only"
+"yeast","DREAM5_net4","primary","YML027W",0.19,0.36,1,"YML027W",1993,11,1.34588586700481,1.47784355855612,1.26490278190387,0.920194602111817,0.910709296131292,0.910780466149792
+"yeast","DREAM5_net4","broad","YML027W",0.11,0.39,1,"YML027W",5949,11,1.54631249552549,1.74000661513721,1.37122081888161,0.912741718723859,0.88868196366228,0.88919027996392

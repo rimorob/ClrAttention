@@ -1,0 +1,5 @@
+"check","truth","scope","recomputed","expected","abs_diff","tol","pass","dataset"
+"V2 tau = global_temp_ladder tau_table.csv","-","-",0.505181609739874,0.505181609739874,2.22044604925031e-16,1e-09,TRUE,"kemmeren"
+"pooled co-membership cell, surface_all column CLR","complexes_main","raw",10.2859310161981,10.2859310161981,3.19744231092045e-14,1e-09,TRUE,"kemmeren"
+"pooled co-membership cell, surface_all column tcaCLR","complexes_main","raw",17.6368066563079,17.6368066563079,4.9737991503207e-14,1e-09,TRUE,"kemmeren"
+"pooled co-membership cell, surface_all column V2","complexes_main","raw",13.7611372513894,13.7611372513894,3.01980662698043e-14,1e-09,TRUE,"kemmeren"

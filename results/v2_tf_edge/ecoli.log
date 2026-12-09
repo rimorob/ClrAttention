@@ -1,0 +1,6 @@
+[18:38:38] m3d SC: universe 835203 pairs -> 2007-style 391035 pairs (2065 known genes); same-operon pairs in it 169 
+[18:38:40] m3d all: universe 982065 pairs -> 2007-style 583975 pairs (2603 known genes); same-operon pairs in it 225 
+[18:39:25] ecomac SC: universe 805730 pairs -> 2007-style 376861 pairs (2012 known genes); same-operon pairs in it 165 
+[18:39:27] ecomac all: universe 940863 pairs -> 2007-style 556017 pairs (2523 known genes); same-operon pairs in it 220 
+[18:39:28] E. COLI GATE PASSED 
+[18:39:28] done: 78 s, peak RSS 2.78 GB 

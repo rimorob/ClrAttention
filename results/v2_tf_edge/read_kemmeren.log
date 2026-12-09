@@ -1,0 +1,3 @@
+[18:40:16] DREAM5_net4 primary: CLR 1.500, local 1.803, V2 1.659; V2/local 0.920 [0.840, 1.008]; removal of YDR253C -> 0.931 (6 s) 
+[18:40:37] DREAM5_net4 broad: CLR 1.584, local 2.066, V2 1.829; V2/local 0.885 [0.791, 1.032]; removal of YBR083W -> 0.862 (22 s) 
+[18:40:37] done: 28 s, peak RSS 0.42 GB 
