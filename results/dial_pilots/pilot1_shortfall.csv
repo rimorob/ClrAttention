@@ -1,0 +1,13 @@
+"dataset","method_id","method_label","family","q_tf_gene","q_comembership","in_primary_set","shortfall_ladder_pct","best_ladder_point","shortfall_unit_temperature_pct"
+"m3d","symlog","tcaCLR symmetrised-log","tcaCLR",4.50909202841672,1.73265897501348,TRUE,3.87736452353628,"G_T+1.00",6.83921266012881
+"m3d","tcaCLR2","tcaCLR2 (walk depth from spectral edge)","tcaCLR",3.25419039552799,1.78341527768127,TRUE,5.60971217248873,"G_T+2.00",9.49058454090576
+"m3d","V2","tcaCLR V2 (one global temperature)","tcaCLR",5.07842032510249,1.5613541788417,TRUE,0.313917485135462,"G_T-0.50",2.59443836097499
+"ecomac","GRNBoost2","GRNBoost2 (gradient boosting)","external baseline",4.51920336379772,1.36352049071322,TRUE,1.28149858527372,"G_T+0.00",1.28149858527372
+"ecomac","symlog","tcaCLR symmetrised-log","tcaCLR",4.30347673342513,1.74246956762212,TRUE,6.56671694337931,"G_T+1.00",8.89953225423616
+"ecomac","tcaCLR2","tcaCLR2 (walk depth from spectral edge)","tcaCLR",3.58433323777426,1.76694550050742,TRUE,6.18823385565823,"G_T+2.00",10.1614664416372
+"ecomac","L_W8","Local width ladder, effective partners 8","local width ladder",4.04209179190377,1.7438627040621,FALSE,5.62022164130301,"G_T+1.50",8.9723105647191
+"k562","symlog","tcaCLR symmetrised-log","tcaCLR",1.41054902104561,1.14387369869053,TRUE,3.41645067718556,"G_T-0.50",3.49513940754892
+"k562","L_W8","Local width ladder, effective partners 8","local width ladder",1.43311024402253,1.11513922327423,FALSE,0.927723201985875,"G_T-0.50",1.0084395530633
+"hepg2","symlog","tcaCLR symmetrised-log","tcaCLR",1.30204407051027,1.17306003755466,TRUE,3.17738589790066,"G_T+2.00",3.74720103553966
+"hepg2","L_W24","Local width ladder, effective partners 24","local width ladder",1.35651493110605,1.15717460514596,FALSE,1.90893253789766,"G_T+1.50",2.42586428540826
+"hepg2","L_W32","Local width ladder, effective partners 32","local width ladder",1.35523627240383,1.16057948440805,FALSE,2.136182087796,"G_T+2.00",2.71212486098653

@@ -29,3 +29,4 @@ results/nested_cv_width/*/pair_scores.rds
 results/baselines_hepg2/*.rds
 results/baselines_yeast/*.rds
 results/baselines_kemmeren/*.rds
+results/dial_pilots/cache/
