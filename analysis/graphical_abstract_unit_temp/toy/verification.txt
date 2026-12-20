@@ -1,0 +1,7 @@
+CLR: max abs difference 4.44e-16
+attention_P: max abs difference 5.55e-17
+P1: max abs difference 5.55e-17
+P3: max abs difference 1.11e-16
+P9: max abs difference 1.11e-16
+final_score: max abs difference 5.55e-16
+final_packed_vector: max abs difference 5.55e-16
