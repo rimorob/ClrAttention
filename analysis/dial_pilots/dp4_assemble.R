@@ -14,11 +14,11 @@ for (n in DP4$ns) for (s in DP4$seeds) { z <- d[d$n == n & d$seed == s, ]; r <- 
   r$separates_primary <- r$octaves_direct_below_comembership >= 1
   r$separates_strict <- (r$best_log2_tau_cliques - r$best_log2_tau_direct_edge >= 1) & (r$best_log2_tau_modules - r$best_log2_tau_direct_edge >= 1)
   r$unit_within_10pct_both <- r$unit_over_best_direct_edge >= 0.9 & r$unit_over_best_comembership >= 0.9; tab[[length(tab) + 1L]] <- r }
-T <- do.call(rbind, tab); dp_wcsv(T, file.path(DP4$out, "pilot4_seed_table.csv"))
+T <- do.call(rbind, tab); gl_wcsv(T, file.path(DP4$out, "pilot4_seed_table.csv"))
 S <- do.call(rbind, lapply(DP4$ns, function(n) { z <- T[T$n == n, ]; data.frame(n = n, seeds = nrow(z), seeds_direct_edge_at_least_one_octave_below_comembership = sum(z$separates_primary), seeds_strict_reading = sum(z$separates_strict),
   median_best_log2_tau_direct_edge = median(z$best_log2_tau_direct_edge), median_best_log2_tau_comembership = median(z$best_log2_tau_comembership), median_best_log2_tau_cliques = median(z$best_log2_tau_cliques), median_best_log2_tau_modules = median(z$best_log2_tau_modules),
   seeds_unit_within_10pct_both = sum(z$unit_within_10pct_both), seeds_unit_within_10pct_direct_edge = sum(z$unit_over_best_direct_edge >= 0.9), seeds_unit_within_10pct_comembership = sum(z$unit_over_best_comembership >= 0.9),
   median_unit_over_best_direct_edge = median(z$unit_over_best_direct_edge), median_unit_over_best_comembership = median(z$unit_over_best_comembership), median_CLR_over_best_direct_edge = median(z$CLR_over_best_direct_edge),
   median_CLR_over_best_comembership = median(z$CLR_over_best_comembership), median_local_over_best_direct_edge = median(z$local_over_best_direct_edge), median_local_over_best_comembership = median(z$local_over_best_comembership),
   pass_primary = sum(z$separates_primary) >= 8, stringsAsFactors = FALSE) }))
-S$fail_rule_both_n_needed <- !all(S$pass_primary); dp_wcsv(S, file.path(DP4$out, "pilot4_summary.csv")); print(t(S), digits = 4)
+S$fail_rule_both_n_needed <- !all(S$pass_primary); gl_wcsv(S, file.path(DP4$out, "pilot4_summary.csv")); print(t(S), digits = 4)

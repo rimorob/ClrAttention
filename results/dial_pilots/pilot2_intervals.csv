@@ -1,0 +1,5 @@
+"dataset","quantity","unresampled","stored_gate_value","replicates","replicates_used","replicates_without_depth_rule","q05","median","q95","width_octaves","min","max","fail_over_2_octaves"
+"m3d","(a) mean effective partners per gene at unit temperature",22.2816393411162,22.2816393411162,50,50,0,20.8442827824283,23.4854809400798,27.6765046615435,0.409010020502624,20.0207691679995,29.6834551390416,FALSE
+"m3d","(b) walk depth t2 of the registered edge rule",25,25,50,50,0,18.45,21,23,0.318013044883979,18,25,FALSE
+"ecomac","(a) mean effective partners per gene at unit temperature",19.1429998436467,19.1429998436467,50,50,0,17.2873779847405,21.9359480981533,28.3150750633767,0.711851285629676,16.4972545655976,31.6838044669282,FALSE
+"ecomac","(b) walk depth t2 of the registered edge rule",18,18,50,50,0,18,18,18,0,17,18,FALSE
