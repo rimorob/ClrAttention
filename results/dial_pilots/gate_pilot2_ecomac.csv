@@ -1,0 +1,4 @@
+"dataset","check","recomputed","stored","tol","abs_diff","pass"
+"ecomac","effective partners at tau 1",19.1429998436467,19.1429998436467,1e-06,3.5527136788005e-15,TRUE
+"ecomac","edge (mean of 10 permutations)",0.846357738333162,0.846357738333162,1e-06,1.11022302462516e-16,TRUE
+"ecomac","t2",18,18,0,0,TRUE

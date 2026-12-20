@@ -1,0 +1,4 @@
+"dataset","check","recomputed","stored","tol","abs_diff","pass"
+"m3d","effective partners at tau 1",22.2816393411162,22.2816393411162,1e-06,2.48689957516035e-14,TRUE
+"m3d","edge (mean of 10 permutations)",0.885918457996817,0.885918457996817,1e-06,4.44089209850063e-16,TRUE
+"m3d","t2",25,25,0,0,TRUE
