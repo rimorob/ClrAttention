@@ -1,0 +1,3 @@
+"check","recomputed","stored","tol","abs_diff","pass"
+"CLR aupr_T1",0.59443942032176,0.59443942032176,1e-09,0,TRUE
+"tcaCLR (t = 9) aupr_T1",0.803234322581825,0.803234322581825,1e-09,0,TRUE
