@@ -1,0 +1,51 @@
+[12:27:44] m3d perm 0: 4297 genes, rho_hat 0.643690, 24 workers 
+[12:27:47] rows built in 4 s; peak RSS of the parent 1.01 GB 
+[12:27:48] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 41 of 300 rows 
+[12:27:48] done: 7 s, peak RSS 1.01 GB 
+[12:31:51] m3d perm 0: 4297 genes, rho_hat 0.643690, 24 workers 
+[12:33:14] rows built in 83 s; peak RSS of the parent 1.01 GB 
+[12:33:17] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 537 of 4297 rows 
+[12:33:19] capped candidate sets identical to gt_topmat: TRUE 
+[12:33:19] higher-criticism k* identical to part 4 per_gene file: TRUE 
+[12:33:20] done: 91 s, peak RSS 1.72 GB 
+[12:33:25] m3d perm 1: 4297 genes, rho_hat 0.643690, 24 workers 
+[12:34:53] rows built in 89 s; peak RSS of the parent 1.13 GB 
+[12:34:56] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 1 of 4297 rows 
+[12:34:57] done: 95 s, peak RSS 1.68 GB 
+[12:35:01] m3d perm 2: 4297 genes, rho_hat 0.643690, 24 workers 
+[12:36:08] rows built in 67 s; peak RSS of the parent 1.13 GB 
+[12:36:11] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4297 rows 
+[12:36:11] done: 73 s, peak RSS 1.67 GB 
+[12:36:15] m3d perm 3: 4297 genes, rho_hat 0.643690, 24 workers 
+[12:37:23] rows built in 68 s; peak RSS of the parent 1.13 GB 
+[12:37:26] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4297 rows 
+[12:37:26] done: 74 s, peak RSS 1.67 GB 
+[12:37:31] m3d perm 4: 4297 genes, rho_hat 0.643690, 24 workers 
+[12:38:42] rows built in 71 s; peak RSS of the parent 1.13 GB 
+[12:38:45] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4297 rows 
+[12:38:45] done: 77 s, peak RSS 1.64 GB 
+[12:38:50] m3d perm 5: 4297 genes, rho_hat 0.643690, 24 workers 
+[12:40:13] rows built in 83 s; peak RSS of the parent 1.13 GB 
+[12:40:16] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 3 of 4297 rows 
+[12:40:17] done: 90 s, peak RSS 1.67 GB 
+[12:40:21] m3d perm 6: 4297 genes, rho_hat 0.643690, 24 workers 
+[12:41:46] rows built in 85 s; peak RSS of the parent 1.13 GB 
+[12:41:49] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4297 rows 
+[12:41:50] done: 91 s, peak RSS 1.67 GB 
+[12:41:54] m3d perm 7: 4297 genes, rho_hat 0.643690, 24 workers 
+[12:43:21] rows built in 87 s; peak RSS of the parent 1.13 GB 
+[12:43:24] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4297 rows 
+[12:43:24] done: 93 s, peak RSS 1.67 GB 
+[12:43:29] m3d perm 8: 4297 genes, rho_hat 0.643690, 24 workers 
+[12:44:53] rows built in 84 s; peak RSS of the parent 1.13 GB 
+[12:44:56] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4297 rows 
+[12:44:56] done: 90 s, peak RSS 1.67 GB 
+[12:45:01] m3d perm 9: 4297 genes, rho_hat 0.643690, 24 workers 
+[12:46:25] rows built in 84 s; peak RSS of the parent 1.13 GB 
+[12:46:28] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 1 of 4297 rows 
+[12:46:28] done: 90 s, peak RSS 1.67 GB 
+[12:46:33] m3d perm 10: 4297 genes, rho_hat 0.643690, 24 workers 
+[12:48:03] rows built in 90 s; peak RSS of the parent 1.13 GB 
+[12:48:07] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4297 rows 
+[12:48:08] permutation 10: higher-criticism k* identical to part 4 per_gene file: TRUE 
+[12:48:08] done: 98 s, peak RSS 1.67 GB 

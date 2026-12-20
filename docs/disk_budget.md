@@ -93,3 +93,5 @@ Step 3.10 (E17, E18), 3 Nov 2026. The fine-tuned state dicts (14 scPRINT at 74 M
 - results/symlog_arm/cache (300 MB score vectors, 7 Dec; deletable)
 - results/nested_cv_width/{m3d,ecomac}/pair_scores.rds (about 1.2 GB, 8 Dec; deletable)
 - results/baselines_{hepg2,yeast,kemmeren}/*_scores.rds (about 2.9 GB, 8 Dec; rebuildable from stored arm outputs)
+
+| `results/sparse_attention_arms/cache` (20 Dec 2026) | 4.1 GB (observed fits of M3D, EcoMAC, K562, HepG2: 0.3 + 0.3 + 0.5 + 1.5 GB; attention-weight triplets of all arms: 0.2 + 0.2 + 0.3 + 1.1 GB); the 10 permuted fits of each E. coli set (about 5.6 GB) were deleted after Stage 1 | sparse attention, empirical Bayes and Berk-Jones study (`docs/plans/sparse_attention_eb_bj_plan.md`); gitignored | **Yes**, rebuildable by `analysis/sparse_attention_arms/` jobs (about 1 hour); the committed tables are the record |

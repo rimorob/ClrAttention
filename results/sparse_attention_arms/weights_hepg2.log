@@ -1,0 +1,5 @@
+[12:52:05] hepg2 perm 0: 9622 genes, rho_hat 0.636490, 32 workers 
+[12:56:50] rows built in 285 s; peak RSS of the parent 4.32 GB 
+[12:57:00] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 114 of 9622 rows 
+[12:57:12] capped candidate sets identical to gt_topmat: TRUE 
+[12:57:14] done: 319 s, peak RSS 6.73 GB 

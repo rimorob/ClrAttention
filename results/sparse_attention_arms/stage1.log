@@ -1,0 +1,4 @@
+[12:53:25] Stage 1 (truth-free): reading per-gene tables only 
+[12:53:31] Stage 1 written: EN_c, EN_u, BJ_c, BJ_u pass the gate among the arms; failing arms: SM_c, SM_u, ASH_c, ASH_u, LF_c, LF_u 
+[12:55:58] Stage 1 (truth-free): reading per-gene tables only 
+[12:56:03] Stage 1 written: EN_c, EN_u, BJ_c, BJ_u pass the gate among the arms; failing arms: SM_c, SM_u, ASH_c, ASH_u, LF_c, LF_u 

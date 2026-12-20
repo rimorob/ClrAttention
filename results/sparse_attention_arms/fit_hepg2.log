@@ -1,0 +1,4 @@
+[12:30:03] hepg2: 9622 genes x 739 experiments; perms 0 
+[12:31:33] rho_hat = 0.636490; max |recomputed clipped s - clr_scores| = 4.97e-14 
+[12:31:38] perm 0 fitted and cached (96 s); peak RSS 5.88 GB 
+[12:31:39] done: 134 s 

@@ -1,0 +1,14 @@
+[13:18:20] UT scored (13 s); peak RSS 4.07 GB 
+[13:18:57] GATES PASSED: 19 checks, max abs diff 7.11e-14 (98 s) 
+[13:18:57] scoring: SM_c, EN_c, EN_u, BJ_c, BJ_u, HCU, SM_c_t2, SM_c_t4, EN_c_t2, EN_c_t4; not scored (failed the Stage 1 gate): SM_u, ASH_c, ASH_u, LF_c, LF_u 
+[13:19:07] SM_c     TF-to-gene 1.0007, co-membership 1.0033, complexes 1.0645 (10 s, peak RSS 4.9 GB) 
+[13:19:18] EN_c     TF-to-gene 1.1533, co-membership 1.0400, complexes 1.4116 (11 s, peak RSS 4.9 GB) 
+[13:19:29] EN_u     TF-to-gene 1.1533, co-membership 1.0400, complexes 1.4116 (11 s, peak RSS 4.9 GB) 
+[13:19:40] BJ_c     TF-to-gene 1.3074, co-membership 1.0971, complexes 8.6783 (12 s, peak RSS 4.9 GB) 
+[13:19:58] BJ_u     TF-to-gene 1.3504, co-membership 1.0887, complexes 5.8577 (18 s, peak RSS 4.9 GB) 
+[13:20:12] HCU      TF-to-gene 1.2551, co-membership 1.0994, complexes 9.0535 (14 s, peak RSS 4.9 GB) 
+[13:20:25] SM_c_t2  TF-to-gene 1.0446, co-membership 1.0171, complexes 1.1025 (14 s, peak RSS 4.9 GB) 
+[13:20:39] SM_c_t4  TF-to-gene 1.2411, co-membership 1.0718, complexes 1.5790 (14 s, peak RSS 4.9 GB) 
+[13:21:01] EN_c_t2  TF-to-gene 1.3495, co-membership 1.1024, complexes 5.1468 (22 s, peak RSS 4.9 GB) 
+[13:21:21] EN_c_t4  TF-to-gene 1.3635, co-membership 1.1073, complexes 8.0453 (20 s, peak RSS 4.9 GB) 
+[13:21:21] done: 14 points, 243 s, peak RSS 4.87 GB 

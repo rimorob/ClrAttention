@@ -1,0 +1,7 @@
+"check","value","tol","pass","n_random_vectors"
+"sparsemax vs bisection (max abs diff)",7.105427357601e-15,1e-09,TRUE,3000
+"sparsemax sum - 1 (max abs)",2.62012633811537e-14,1e-09,TRUE,3000
+"sparsemax min weight",0,0,TRUE,3000
+"1.5-entmax vs bisection (max abs diff)",7.105427357601e-15,1e-09,TRUE,3000
+"1.5-entmax sum - 1 (max abs)",4.77395900588817e-15,1e-09,TRUE,3000
+"1.5-entmax min weight",0,0,TRUE,3000

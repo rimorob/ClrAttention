@@ -1,0 +1,15 @@
+"dataset","id","arm","version","tau","role","label","n_constants","constants","tf_gene_aupr_over_base","comembership_aupr_over_base","complexes_aupr_over_base","unreachable_share_P9","n_pairs_tf_gene","n_pos_tf_gene","n_pairs_comembership","n_pos_comembership","n_pairs_complexes","n_pos_complexes"
+"ecomac","UT_c","UT","capped",1,"reference","Softmax at unit temperature, top 50 candidates (UT)",1,"cap 50",4.46128983662501,1.58739792643134,NA,0.00095488183337312,376861,3879,1673101,157159,NA,NA
+"ecomac","CLR","CLR (2007 reference)","recomputed",NA,"recomputed reference","CLR (2007 reference)",NA,"",3.71391235859684,1.38684643826121,NA,NA,376861,3879,1673101,157159,NA,NA
+"ecomac","local","tcaCLR local (registered), recomputed","recomputed",NA,"recomputed reference","tcaCLR local (registered)",NA,"",4.06391995367161,1.71829071404973,NA,0.00095488183337312,376861,3879,1673101,157159,NA,NA
+"ecomac","FLAT50","Flat attention over top 50 candidates, recomputed","recomputed",NA,"recomputed reference","Flat attention over top 50 candidates",NA,"",2.45822593598115,1.5497559316202,NA,0.00095488183337312,376861,3879,1673101,157159,NA,NA
+"ecomac","SM_c","SPARSEMAX","capped",1,"arm","Sparsemax attention, top 50 candidates",1,"cap 50",1.16094984939634,1.0072398463305,NA,0.995204614441379,376861,3879,1673101,157159,NA,NA
+"ecomac","EN_c","ENTMAX15","capped",1,"arm","1.5-entmax attention, top 50 candidates",2,"cap 50, order 1.5",1.18632027949079,1.0027004199215,NA,0.692566468371363,376861,3879,1673101,157159,NA,NA
+"ecomac","EN_u","ENTMAX15","uncapped",1,"arm","1.5-entmax attention, all positive candidates",1,"order 1.5",1.18632027949079,1.0027004199215,NA,0.692566468371363,376861,3879,1673101,157159,NA,NA
+"ecomac","BJ_c","BERKJONES","capped",NA,"arm","Berk-Jones sets, top 50",2,"cap 50, row fraction 0.1",2.88066686703354,1.53384111099796,NA,0.0963075166391808,376861,3879,1673101,157159,NA,NA
+"ecomac","BJ_u","BERKJONES","uncapped",NA,"arm","Berk-Jones sets, uncapped",1,"row fraction 0.1",2.912614790427,1.52937001149662,NA,0.0912408060132931,376861,3879,1673101,157159,NA,NA
+"ecomac","HCU","HCU","capped (as stored)",NA,"comparator","Higher-criticism partners, uniform weights (as stored)",2,"cap 50, row fraction 0.1",2.84827805721368,1.67911190758775,NA,0.0059678974564529,376861,3879,1673101,157159,NA,NA
+"ecomac","SM_c_t2","SPARSEMAX","capped",2,"ladder","Sparsemax attention, logits s/2, top 50",2,"cap 50, temperature",1.14229068076146,1.00527558736045,NA,0.949319384488825,376861,3879,1673101,157159,NA,NA
+"ecomac","SM_c_t4","SPARSEMAX","capped",4,"ladder","Sparsemax attention, logits s/4, top 50",2,"cap 50, temperature",1.34411024862625,1.03262390768527,NA,0.579532274344756,376861,3879,1673101,157159,NA,NA
+"ecomac","EN_c_t2","ENTMAX15","capped",2,"ladder","1.5-entmax attention, logits s/2, top 50",3,"cap 50, order 1.5, temperature",1.39940120129378,1.10846069483217,NA,0.271969977311296,376861,3879,1673101,157159,NA,NA
+"ecomac","EN_c_t4","ENTMAX15","capped",4,"ladder","1.5-entmax attention, logits s/4, top 50",3,"cap 50, order 1.5, temperature",2.08003827154815,1.35036299314518,NA,0.100951393368223,376861,3879,1673101,157159,NA,NA

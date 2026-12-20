@@ -1,0 +1,34 @@
+[12:54:40] ecomac: restricted TF-to-gene 376861 pairs (3879 positive); co-membership 1673101 pairs (157159 positive) 
+[12:54:49] UT scored (9 s); peak RSS 2.80 GB 
+[12:56:48] ecomac: restricted TF-to-gene 376861 pairs (3879 positive); co-membership 1673101 pairs (157159 positive) 
+[12:56:54] UT scored (5 s); peak RSS 3.10 GB 
+[12:57:14] GATES PASSED: 15 checks, max abs diff 3.55e-14 (52 s) 
+[12:57:14] scoring: SM_c, EN_c, EN_u, BJ_c, BJ_u, HCU, SM_c_t2, SM_c_t4, EN_c_t2, EN_c_t4; not scored (failed the Stage 1 gate): SM_u, ASH_c, ASH_u, LF_c, LF_u 
+[12:57:19] SM_c     TF-to-gene 1.1609, co-membership 1.0072 (5 s, peak RSS 3.5 GB) 
+[12:57:25] EN_c     TF-to-gene 1.1863, co-membership 1.0027 (5 s, peak RSS 3.5 GB) 
+[12:57:31] EN_u     TF-to-gene 1.1863, co-membership 1.0027 (7 s, peak RSS 3.5 GB) 
+[12:57:37] BJ_c     TF-to-gene 2.8807, co-membership 1.5338 (6 s, peak RSS 3.5 GB) 
+[12:57:44] BJ_u     TF-to-gene 2.9126, co-membership 1.5294 (6 s, peak RSS 3.5 GB) 
+[12:57:51] HCU      TF-to-gene 2.8483, co-membership 1.6791 (7 s, peak RSS 3.5 GB) 
+[12:57:57] SM_c_t2  TF-to-gene 1.1423, co-membership 1.0053 (7 s, peak RSS 3.5 GB) 
+[12:58:05] SM_c_t4  TF-to-gene 1.3441, co-membership 1.0326 (8 s, peak RSS 3.5 GB) 
+[12:58:12] EN_c_t2  TF-to-gene 1.3994, co-membership 1.1085 (6 s, peak RSS 3.5 GB) 
+[12:58:18] EN_c_t4  TF-to-gene 2.0800, co-membership 1.3504 (7 s, peak RSS 3.5 GB) 
+[12:58:18] check: HCU recomputed vs stored point: diff TF-to-gene 3.55e-15, co-membership 4.22e-15 
+[12:58:18] done: 14 points, 117 s, peak RSS 3.49 GB 
+[13:15:47] ecomac: restricted TF-to-gene 376861 pairs (3879 positive); co-membership 1673101 pairs (157159 positive) 
+[13:16:00] UT scored (13 s); peak RSS 2.99 GB 
+[13:16:25] GATES PASSED: 15 checks, max abs diff 3.55e-14 (77 s) 
+[13:16:25] scoring: SM_c, EN_c, EN_u, BJ_c, BJ_u, HCU, SM_c_t2, SM_c_t4, EN_c_t2, EN_c_t4; not scored (failed the Stage 1 gate): SM_u, ASH_c, ASH_u, LF_c, LF_u 
+[13:16:31] SM_c     TF-to-gene 1.1609, co-membership 1.0072 (6 s, peak RSS 3.4 GB) 
+[13:16:39] EN_c     TF-to-gene 1.1863, co-membership 1.0027 (7 s, peak RSS 3.4 GB) 
+[13:16:45] EN_u     TF-to-gene 1.1863, co-membership 1.0027 (7 s, peak RSS 3.4 GB) 
+[13:16:52] BJ_c     TF-to-gene 2.8807, co-membership 1.5338 (7 s, peak RSS 3.4 GB) 
+[13:17:00] BJ_u     TF-to-gene 2.9126, co-membership 1.5294 (8 s, peak RSS 3.4 GB) 
+[13:17:08] HCU      TF-to-gene 2.8483, co-membership 1.6791 (8 s, peak RSS 3.4 GB) 
+[13:17:15] SM_c_t2  TF-to-gene 1.1423, co-membership 1.0053 (7 s, peak RSS 3.4 GB) 
+[13:17:22] SM_c_t4  TF-to-gene 1.3441, co-membership 1.0326 (7 s, peak RSS 3.4 GB) 
+[13:17:31] EN_c_t2  TF-to-gene 1.3994, co-membership 1.1085 (8 s, peak RSS 3.4 GB) 
+[13:17:39] EN_c_t4  TF-to-gene 2.0800, co-membership 1.3504 (8 s, peak RSS 3.4 GB) 
+[13:17:39] check: HCU recomputed vs stored point: diff TF-to-gene 3.55e-15, co-membership 4.22e-15 
+[13:17:39] done: 14 points, 152 s, peak RSS 3.35 GB 

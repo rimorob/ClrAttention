@@ -1,0 +1,47 @@
+[12:38:39] ecomac perm 0: 4189 genes, rho_hat 0.676377, 24 workers 
+[12:39:58] rows built in 79 s; peak RSS of the parent 0.97 GB 
+[12:40:01] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 455 of 4189 rows 
+[12:40:03] capped candidate sets identical to gt_topmat: TRUE 
+[12:40:03] higher-criticism k* identical to part 4 per_gene file: TRUE 
+[12:40:03] done: 86 s, peak RSS 1.64 GB 
+[12:40:08] ecomac perm 1: 4189 genes, rho_hat 0.676377, 24 workers 
+[12:41:24] rows built in 76 s; peak RSS of the parent 1.08 GB 
+[12:41:27] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4189 rows 
+[12:41:27] done: 82 s, peak RSS 1.65 GB 
+[12:41:32] ecomac perm 2: 4189 genes, rho_hat 0.676377, 24 workers 
+[12:42:46] rows built in 75 s; peak RSS of the parent 1.08 GB 
+[12:42:49] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4189 rows 
+[12:42:49] done: 81 s, peak RSS 1.66 GB 
+[12:42:54] ecomac perm 3: 4189 genes, rho_hat 0.676377, 24 workers 
+[12:44:10] rows built in 76 s; peak RSS of the parent 1.08 GB 
+[12:44:13] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4189 rows 
+[12:44:13] done: 82 s, peak RSS 1.65 GB 
+[12:44:18] ecomac perm 4: 4189 genes, rho_hat 0.676377, 24 workers 
+[12:45:35] rows built in 77 s; peak RSS of the parent 1.08 GB 
+[12:45:38] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4189 rows 
+[12:45:38] done: 83 s, peak RSS 1.66 GB 
+[12:45:43] ecomac perm 5: 4189 genes, rho_hat 0.676377, 24 workers 
+[12:46:54] rows built in 71 s; peak RSS of the parent 1.08 GB 
+[12:46:57] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 1 of 4189 rows 
+[12:46:57] done: 77 s, peak RSS 1.66 GB 
+[12:47:02] ecomac perm 6: 4189 genes, rho_hat 0.676377, 24 workers 
+[12:48:19] rows built in 77 s; peak RSS of the parent 1.08 GB 
+[12:48:22] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4189 rows 
+[12:48:22] done: 83 s, peak RSS 1.64 GB 
+[12:48:28] ecomac perm 7: 4189 genes, rho_hat 0.676377, 24 workers 
+[12:49:44] rows built in 76 s; peak RSS of the parent 1.08 GB 
+[12:49:47] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4189 rows 
+[12:49:47] done: 83 s, peak RSS 1.67 GB 
+[12:49:51] ecomac perm 8: 4189 genes, rho_hat 0.676377, 24 workers 
+[12:50:42] rows built in 50 s; peak RSS of the parent 1.08 GB 
+[12:50:44] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4189 rows 
+[12:50:44] done: 56 s, peak RSS 1.66 GB 
+[12:50:49] ecomac perm 9: 4189 genes, rho_hat 0.676377, 24 workers 
+[12:51:40] rows built in 51 s; peak RSS of the parent 1.08 GB 
+[12:51:43] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4189 rows 
+[12:51:43] done: 57 s, peak RSS 1.67 GB 
+[12:51:47] ecomac perm 10: 4189 genes, rho_hat 0.676377, 24 workers 
+[12:53:11] rows built in 84 s; peak RSS of the parent 1.08 GB 
+[12:53:14] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 0 of 4189 rows 
+[12:53:14] permutation 10: higher-criticism k* identical to part 4 per_gene file: TRUE 
+[12:53:14] done: 90 s, peak RSS 1.65 GB 

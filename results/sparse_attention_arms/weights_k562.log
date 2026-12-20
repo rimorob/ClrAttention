@@ -1,0 +1,5 @@
+[12:32:09] k562 perm 0: 5671 genes, rho_hat 0.616391, 24 workers 
+[12:34:42] rows built in 153 s; peak RSS of the parent 1.62 GB 
+[12:34:47] empirical Bayes fit failures: adaptive shrinkage 0, local false discovery rate package 588 of 5671 rows 
+[12:34:51] capped candidate sets identical to gt_topmat: TRUE 
+[12:34:51] done: 165 s, peak RSS 2.34 GB 

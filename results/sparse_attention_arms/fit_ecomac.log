@@ -1,0 +1,16 @@
+[12:29:37] ecomac: 4189 genes x 2198 experiments; perms 0 
+[12:30:17] rho_hat = 0.676377; max |recomputed clipped s - clr_scores| = 5.68e-14 
+[12:30:18] perm 0 fitted and cached (40 s); peak RSS 1.79 GB 
+[12:30:18] done: 57 s 
+[12:30:48] ecomac: 4189 genes x 2198 experiments; perms 1:10 
+[12:31:25] perm 1 fitted and cached (37 s); peak RSS 1.49 GB 
+[12:32:03] perm 2 fitted and cached (38 s); peak RSS 1.49 GB 
+[12:33:06] perm 3 fitted and cached (62 s); peak RSS 1.49 GB 
+[12:34:06] perm 4 fitted and cached (59 s); peak RSS 1.49 GB 
+[12:34:57] perm 5 fitted and cached (51 s); peak RSS 1.49 GB 
+[12:35:42] perm 6 fitted and cached (45 s); peak RSS 1.49 GB 
+[12:36:21] perm 7 fitted and cached (38 s); peak RSS 1.49 GB 
+[12:37:11] perm 8 fitted and cached (50 s); peak RSS 1.49 GB 
+[12:37:53] perm 9 fitted and cached (41 s); peak RSS 1.49 GB 
+[12:38:34] perm 10 fitted and cached (41 s); peak RSS 1.49 GB 
+[12:38:35] done: 485 s 

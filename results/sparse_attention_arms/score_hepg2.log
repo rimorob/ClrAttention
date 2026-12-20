@@ -1,0 +1,16 @@
+[13:18:33] HepG2 DoRothEA A-B co-membership built: 125 regulons, 2961 genes in them 
+[13:18:33] restricted TF-to-gene 467727 pairs (6377 positive, 179 regulators, 2703 known genes); co-membership 4382280 pairs (823232 positive); complexes (complexes_main) 2079772 pairs (17417 positive) 
+[13:19:16] UT scored (42 s); peak RSS 8.84 GB 
+[13:21:41] GATES PASSED: 19 checks, max abs diff 6.39e-14 (225 s) 
+[13:21:41] scoring: SM_c, EN_c, EN_u, BJ_c, BJ_u, HCU, SM_c_t2, SM_c_t4, EN_c_t2, EN_c_t4; not scored (failed the Stage 1 gate): SM_u, ASH_c, ASH_u, LF_c, LF_u 
+[13:22:29] SM_c     TF-to-gene 1.0010, co-membership 1.0026, complexes 1.0989 (48 s, peak RSS 10.6 GB) 
+[13:23:27] EN_c     TF-to-gene 0.9176, co-membership 1.0358, complexes 2.0716 (58 s, peak RSS 11.2 GB) 
+[13:24:21] EN_u     TF-to-gene 0.9176, co-membership 1.0358, complexes 2.0716 (54 s, peak RSS 11.2 GB) 
+[13:25:25] BJ_c     TF-to-gene 1.3821, co-membership 1.1363, complexes 6.6047 (64 s, peak RSS 11.2 GB) 
+[13:26:50] BJ_u     TF-to-gene 1.3273, co-membership 1.1359, complexes 6.8365 (84 s, peak RSS 11.2 GB) 
+[13:27:51] HCU      TF-to-gene 1.3150, co-membership 1.1405, complexes 6.5871 (62 s, peak RSS 11.2 GB) 
+[13:28:47] SM_c_t2  TF-to-gene 0.9631, co-membership 1.0177, complexes 1.2168 (56 s, peak RSS 11.2 GB) 
+[13:29:39] SM_c_t4  TF-to-gene 0.9375, co-membership 1.0424, complexes 2.7443 (52 s, peak RSS 11.2 GB) 
+[13:30:39] EN_c_t2  TF-to-gene 1.1580, co-membership 1.0927, complexes 7.5336 (60 s, peak RSS 11.2 GB) 
+[13:31:41] EN_c_t4  TF-to-gene 1.2798, co-membership 1.1268, complexes 8.4586 (62 s, peak RSS 11.2 GB) 
+[13:31:41] done: 14 points, 826 s, peak RSS 11.24 GB 

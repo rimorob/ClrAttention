@@ -1,0 +1,20 @@
+[12:26:42] m3d: 4297 genes x 466 experiments; perms 0 
+[12:26:57] rho_hat = 0.643690; max |recomputed clipped s - clr_scores| = 7.11e-14 
+[12:26:58] perm 0 fitted and cached (16 s); peak RSS 1.42 GB 
+[12:26:58] done: 20 s 
+[12:29:23] m3d: 4297 genes x 466 experiments; perms 0 
+[12:29:38] rho_hat = 0.643690; max |recomputed clipped s - clr_scores| = 7.11e-14 
+[12:29:39] perm 0 fitted and cached (16 s); peak RSS 1.42 GB 
+[12:29:40] done: 21 s 
+[12:29:48] m3d: 4297 genes x 466 experiments; perms 1:10 
+[12:30:00] perm 1 fitted and cached (12 s); peak RSS 0.98 GB 
+[12:30:12] perm 2 fitted and cached (12 s); peak RSS 1.16 GB 
+[12:30:24] perm 3 fitted and cached (12 s); peak RSS 1.16 GB 
+[12:30:35] perm 4 fitted and cached (11 s); peak RSS 1.16 GB 
+[12:30:46] perm 5 fitted and cached (11 s); peak RSS 1.16 GB 
+[12:30:58] perm 6 fitted and cached (11 s); peak RSS 1.16 GB 
+[12:31:09] perm 7 fitted and cached (11 s); peak RSS 1.16 GB 
+[12:31:20] perm 8 fitted and cached (11 s); peak RSS 1.16 GB 
+[12:31:32] perm 9 fitted and cached (11 s); peak RSS 1.16 GB 
+[12:31:43] perm 10 fitted and cached (11 s); peak RSS 1.16 GB 
+[12:31:43] done: 121 s 
