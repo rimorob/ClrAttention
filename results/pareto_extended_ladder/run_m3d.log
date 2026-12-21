@@ -1,0 +1,9 @@
+[16:33:15] m3d: 4297 genes, log2 tau 2,3,4,5,6,8, 8 threads 
+[16:33:33] log2 tau +2: TF-to-gene 3.4358, co-membership 1.6834, effective partners 44.63 (6 s, peak RSS 2.2 GB) 
+[16:33:33] GATE PASSED: 4 checks, max abs diff 4.22e-15 
+[16:33:39] log2 tau +3: TF-to-gene 3.0496, co-membership 1.6530, effective partners 48.58 (6 s, peak RSS 2.2 GB) 
+[16:33:44] log2 tau +4: TF-to-gene 2.8476, co-membership 1.6232, effective partners 49.70 (6 s, peak RSS 2.3 GB) 
+[16:33:50] log2 tau +5: TF-to-gene 2.7761, co-membership 1.6090, effective partners 49.94 (6 s, peak RSS 2.3 GB) 
+[16:33:56] log2 tau +6: TF-to-gene 2.7483, co-membership 1.6023, effective partners 49.99 (6 s, peak RSS 2.3 GB) 
+[16:34:03] log2 tau +8: TF-to-gene 2.7255, co-membership 1.5975, effective partners 50.00 (7 s, peak RSS 2.3 GB) 
+[16:34:03] done: 64 s, peak RSS 2.35 GB 

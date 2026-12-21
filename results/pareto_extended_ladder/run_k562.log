@@ -1,0 +1,10 @@
+[16:33:46] restricted TF-to-gene 296325 pairs (4368 positive, 150 regulators, 2051 known genes); co-membership 2797795 pairs (512093 positive); complexes (CORUM) 2552670 pairs (33840 positive) 
+[16:33:46] k562: 5671 genes, log2 tau 2,3,4,5,6,8, 8 threads 
+[16:34:29] log2 tau +2: TF-to-gene 1.2754, co-membership 1.0941, effective partners 48.88 (13 s, peak RSS 3.6 GB) 
+[16:34:29] GATE PASSED: 4 checks, max abs diff 3.77e-15 
+[16:34:41] log2 tau +3: TF-to-gene 1.2529, co-membership 1.0925, effective partners 49.74 (12 s, peak RSS 4.1 GB) 
+[16:34:53] log2 tau +4: TF-to-gene 1.2384, co-membership 1.0914, effective partners 49.94 (12 s, peak RSS 4.1 GB) 
+[16:35:05] log2 tau +5: TF-to-gene 1.2324, co-membership 1.0909, effective partners 49.99 (12 s, peak RSS 4.1 GB) 
+[16:35:17] log2 tau +6: TF-to-gene 1.2344, co-membership 1.0906, effective partners 50.00 (12 s, peak RSS 4.1 GB) 
+[16:35:29] log2 tau +8: TF-to-gene 1.2342, co-membership 1.0904, effective partners 50.00 (12 s, peak RSS 4.1 GB) 
+[16:35:29] done: 146 s, peak RSS 4.12 GB 

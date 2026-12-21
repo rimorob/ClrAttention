@@ -1,0 +1,5 @@
+"check","recomputed","expected","tol","abs_diff","pass","dataset"
+"TF-to-gene CLR vs pareto_points.csv",4.70366460217888,4.70366460217888,1e-09,8.88178419700125e-16,TRUE,"m3d"
+"co-membership CLR vs pareto_points.csv",1.44127229041345,1.44127229041345,1e-09,4.21884749357559e-15,TRUE,"m3d"
+"TF-to-gene log2 tau +2 vs stored G_T+2.00",3.43579764920871,3.43579764920871,1e-09,2.22044604925031e-15,TRUE,"m3d"
+"co-membership log2 tau +2 vs stored G_T+2.00",1.68337081376316,1.68337081376316,1e-09,3.5527136788005e-15,TRUE,"m3d"

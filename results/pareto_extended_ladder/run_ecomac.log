@@ -1,0 +1,9 @@
+[16:33:28] ecomac: 4189 genes, log2 tau 2,3,4,5,6,8, 8 threads 
+[16:34:12] log2 tau +2: TF-to-gene 3.5150, co-membership 1.6576, effective partners 43.01 (6 s, peak RSS 2.5 GB) 
+[16:34:12] GATE PASSED: 4 checks, max abs diff 4.66e-15 
+[16:34:18] log2 tau +3: TF-to-gene 2.8659, co-membership 1.6317, effective partners 48.00 (6 s, peak RSS 2.5 GB) 
+[16:34:24] log2 tau +4: TF-to-gene 2.5949, co-membership 1.5881, effective partners 49.59 (6 s, peak RSS 2.5 GB) 
+[16:34:29] log2 tau +5: TF-to-gene 2.5121, co-membership 1.5678, effective partners 49.92 (6 s, peak RSS 2.5 GB) 
+[16:34:35] log2 tau +6: TF-to-gene 2.4827, co-membership 1.5585, effective partners 49.98 (6 s, peak RSS 2.5 GB) 
+[16:34:42] log2 tau +8: TF-to-gene 2.4634, co-membership 1.5519, effective partners 50.00 (6 s, peak RSS 2.5 GB) 
+[16:34:42] done: 101 s, peak RSS 2.51 GB 

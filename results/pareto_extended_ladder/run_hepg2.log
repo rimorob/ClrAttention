@@ -1,0 +1,11 @@
+[16:33:49] HepG2 DoRothEA A-B co-membership built: 125 regulons, 2961 genes in them 
+[16:33:49] restricted TF-to-gene 467727 pairs (6377 positive, 179 regulators, 2703 known genes); co-membership 4382280 pairs (823232 positive); complexes (complexes_main) 2079772 pairs (17417 positive) 
+[16:33:49] hepg2: 9622 genes, log2 tau 2,3,4,5,6,8, 8 threads 
+[16:35:53] log2 tau +2: TF-to-gene 1.3279, co-membership 1.1358, effective partners 48.80 (42 s, peak RSS 7.4 GB) 
+[16:35:53] GATE PASSED: 4 checks, max abs diff 4.88e-15 
+[16:36:34] log2 tau +3: TF-to-gene 1.3160, co-membership 1.1364, effective partners 49.71 (40 s, peak RSS 7.4 GB) 
+[16:37:14] log2 tau +4: TF-to-gene 1.3111, co-membership 1.1363, effective partners 49.93 (40 s, peak RSS 7.4 GB) 
+[16:37:54] log2 tau +5: TF-to-gene 1.3090, co-membership 1.1362, effective partners 49.98 (40 s, peak RSS 7.4 GB) 
+[16:38:33] log2 tau +6: TF-to-gene 1.3079, co-membership 1.1361, effective partners 50.00 (40 s, peak RSS 7.4 GB) 
+[16:39:13] log2 tau +8: TF-to-gene 1.3071, co-membership 1.1361, effective partners 50.00 (40 s, peak RSS 7.4 GB) 
+[16:39:13] done: 368 s, peak RSS 7.40 GB 
