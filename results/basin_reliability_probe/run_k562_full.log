@@ -1,0 +1,7 @@
+[19:14:19] k562 arm full: 5671 genes x 707 experiments, 4 threads 
+[19:15:05] fit done, peak RSS 1.76 GB 
+[19:15:10]   full: b present 5671, fewer than 5 candidates 0, flat 0, no elbow 0; median b 38.0 
+[19:15:17] unit-temperature operator built, peak RSS 1.76 GB 
+[19:15:25] pi unit: 16438 iterations, final change 9.99e-13, residual 9.99e-13, converged TRUE, 0 genes at or below 1e-12 
+[19:15:39] pi local: 11237 iterations, final change 1.00e-12, residual 1.00e-12, converged TRUE, 0 genes at or below 1e-12 
+[19:15:39] done: 94 s, peak RSS 1.76 GB 

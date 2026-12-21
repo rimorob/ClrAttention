@@ -1,0 +1,8 @@
+[19:14:34] hepg2 arm perm: 9622 genes x 739 experiments, 4 threads 
+[19:16:59]   permutation 1: b present 9622, fewer than 5 candidates 0, flat 0, no elbow 0; median b 40.0 
+[19:17:13]   peak RSS 4.54 GB 
+[19:19:21]   permutation 2: b present 9622, fewer than 5 candidates 0, flat 0, no elbow 0; median b 40.0 
+[19:19:35]   peak RSS 5.20 GB 
+[19:21:45]   permutation 3: b present 9622, fewer than 5 candidates 0, flat 0, no elbow 0; median b 41.0 
+[19:22:01]   peak RSS 5.22 GB 
+[19:22:01] done: 479 s, peak RSS 5.22 GB 

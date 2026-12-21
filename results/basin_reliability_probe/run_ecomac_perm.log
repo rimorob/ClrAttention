@@ -1,0 +1,8 @@
+[19:14:16] ecomac arm perm: 4189 genes x 2198 experiments, 4 threads 
+[19:15:39]   permutation 1: b present 4189, fewer than 5 candidates 0, flat 0, no elbow 0; median b 35.0 
+[19:15:42]   peak RSS 0.97 GB 
+[19:16:45]   permutation 2: b present 4189, fewer than 5 candidates 0, flat 0, no elbow 0; median b 35.0 
+[19:16:48]   peak RSS 1.23 GB 
+[19:17:51]   permutation 3: b present 4189, fewer than 5 candidates 0, flat 0, no elbow 0; median b 35.0 
+[19:17:54]   peak RSS 1.23 GB 
+[19:17:54] done: 218 s, peak RSS 1.23 GB 

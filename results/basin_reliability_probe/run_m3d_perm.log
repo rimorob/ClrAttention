@@ -1,0 +1,8 @@
+[19:14:22] m3d arm perm: 4297 genes x 466 experiments, 4 threads 
+[19:14:47]   permutation 1: b present 4297, fewer than 5 candidates 0, flat 0, no elbow 0; median b 37.0 
+[19:14:51]   peak RSS 0.94 GB 
+[19:15:17]   permutation 2: b present 4297, fewer than 5 candidates 0, flat 0, no elbow 0; median b 38.0 
+[19:15:20]   peak RSS 1.17 GB 
+[19:15:41]   permutation 3: b present 4297, fewer than 5 candidates 0, flat 0, no elbow 0; median b 37.0 
+[19:15:44]   peak RSS 1.18 GB 
+[19:15:44] done: 83 s, peak RSS 1.18 GB 

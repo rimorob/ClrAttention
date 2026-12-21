@@ -1,0 +1,3 @@
+"dataset","op","iters","final_change","residual","converged","n_at_or_below_floor","pi_sum"
+"k562","unit",16438,9.99212855062577e-13,9.99212855062577e-13,TRUE,0,1
+"k562","local",11237,9.99879073792405e-13,9.99879073792405e-13,TRUE,0,1

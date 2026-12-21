@@ -1,0 +1,3 @@
+"dataset","op","iters","final_change","residual","converged","n_at_or_below_floor","pi_sum"
+"hepg2","unit",16680,9.99895635457046e-13,9.99895635457046e-13,TRUE,0,1
+"hepg2","local",15653,9.99143490661024e-13,9.99143490661024e-13,TRUE,0,1

@@ -1,0 +1,8 @@
+[19:14:24] k562 arm perm: 5671 genes x 707 experiments, 4 threads 
+[19:15:25]   permutation 1: b present 5671, fewer than 5 candidates 0, flat 0, no elbow 0; median b 40.0 
+[19:15:30]   peak RSS 1.75 GB 
+[19:16:16]   permutation 2: b present 5671, fewer than 5 candidates 0, flat 0, no elbow 0; median b 40.0 
+[19:16:21]   peak RSS 1.94 GB 
+[19:17:06]   permutation 3: b present 5671, fewer than 5 candidates 0, flat 0, no elbow 0; median b 40.0 
+[19:17:11]   peak RSS 1.94 GB 
+[19:17:11] done: 182 s, peak RSS 1.94 GB 

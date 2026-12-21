@@ -1,0 +1,7 @@
+[19:14:35] hepg2 arm half: 9622 genes x 739 experiments, 4 threads 
+[19:14:35] halves (seed 1): 369 and 370 experiments 
+[19:16:07]   half 1: b present 9622, fewer than 5 candidates 0, flat 0, no elbow 0; median b 37.0 
+[19:16:07]   peak RSS 4.52 GB 
+[19:17:25]   half 2: b present 9622, fewer than 5 candidates 0, flat 0, no elbow 0; median b 36.0 
+[19:17:25]   peak RSS 6.55 GB 
+[19:17:25] done: 204 s, peak RSS 6.55 GB 

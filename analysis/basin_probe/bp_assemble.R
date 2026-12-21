@@ -20,7 +20,7 @@ for (ds in BP$dss) {
   sc <- readRDS(file.path(BP$cache, sprintf("sc200_%s.rds", ds))); tails <- lapply(BP$perm_seeds, function(s) readRDS(file.path(BP$cache, sprintf("tail_%s_p%d.rds", ds, s))))
   q99 <- bp_q_from_tails(tails, G); b2 <- rowSums(sc > q99, na.rm = TRUE); okb <- is.finite(F$b)
   fq <- qs(fb); pq <- qs(pv)
-  cnt <- function(cause) c(sum(cause == "fewer_than_5"), sum(cause == "flat"), sum(cause == "no_elbow"))
+  cnt <- function(cause) c(sum(cause %in% "fewer_than_5"), sum(cause %in% "flat"), sum(cause %in% "no_elbow"))
   c1 <- cnt(H$cause_h1); c2 <- cnt(H$cause_h2); cf <- cnt(F$cause); cp <- cnt(unlist(Pm[, c("cause_p1", "cause_p2", "cause_p3")]))
   gate_a <- is.finite(rsb) && rsb >= 0.5; gate_b <- share >= 0.4; gate_cu <- abs(cu["partial"]) >= 0.3; gate_cl <- abs(cl["partial"]) >= 0.3
   rows[[ds]] <- data.frame(dataset = ds, genes = G, n_experiments_full = NA_integer_,
@@ -34,8 +34,8 @@ for (ds in BP$dss) {
     b2_median = stats::median(b2), b2_p05 = qs(b2)[1], b2_p95 = qs(b2)[5], b2_share_zero = mean(b2 == 0), spearman_b_b2 = spear(F$b, b2),
     missing_full_few = cf[1], missing_full_flat = cf[2], missing_full_noelbow = cf[3], missing_half1_few = c1[1], missing_half1_flat = c1[2], missing_half1_noelbow = c1[3],
     missing_half2_few = c2[1], missing_half2_flat = c2[2], missing_half2_noelbow = c2[3], missing_perm_few = cp[1], missing_perm_flat = cp[2], missing_perm_noelbow = cp[3],
-    pi_unit_squarings = PI$iters[PI$op == "unit"], pi_unit_converged = PI$converged[PI$op == "unit"], pi_unit_residual = PI$residual[PI$op == "unit"], pi_unit_at_or_below_floor = PI$n_at_or_below_floor[PI$op == "unit"],
-    pi_local_squarings = PI$iters[PI$op == "local"], pi_local_converged = PI$converged[PI$op == "local"], pi_local_residual = PI$residual[PI$op == "local"], pi_local_at_or_below_floor = PI$n_at_or_below_floor[PI$op == "local"],
+    pi_unit_iterations = PI$iters[PI$op == "unit"], pi_unit_converged = PI$converged[PI$op == "unit"], pi_unit_residual = PI$residual[PI$op == "unit"], pi_unit_at_or_below_floor = PI$n_at_or_below_floor[PI$op == "unit"],
+    pi_local_iterations = PI$iters[PI$op == "local"], pi_local_converged = PI$converged[PI$op == "local"], pi_local_residual = PI$residual[PI$op == "local"], pi_local_at_or_below_floor = PI$n_at_or_below_floor[PI$op == "local"],
     stringsAsFactors = FALSE)
   # run records
   rr <- do.call(rbind, lapply(c("full", "half", "perm"), function(a) rd(sprintf("run_%s", a), ds)))
@@ -56,13 +56,13 @@ for (ds in BP$dss) { f <- fig[[ds]]; x <- f$H$b_h1; y <- f$H$b_h2; ok <- is.fini
   axis(1, ticks); axis(2, ticks, las = 1); box(col = "grey60"); abline(0, 1, col = okabe["grey"], lty = 2)
   legend("topleft", bty = "n", cex = 1, legend = sprintf("rank correlation %.2f, corrected %.2f", f$r, f$rsb)) }
 for (ds in BP$dss) { f <- fig[[ds]]; brk <- seq(log2(2), log2(200) + 0.25, by = 0.25); hf <- hist(log2(f$fb), breaks = brk, plot = FALSE); hp <- hist(log2(f$pv), breaks = brk, plot = FALSE)
-  plot(NA, xlim = range(brk), ylim = c(0, max(hf$counts / length(f$fb), hp$counts / length(f$pv)) * 1.12), axes = FALSE, xlab = "Neighbourhood size (number of top candidates before the elbow)", ylab = "Share of genes per bin")
+  plot(NA, xlim = range(brk), ylim = c(0, max(hf$counts / length(f$fb), hp$counts / length(f$pv)) * 1.12), axes = FALSE, xlab = "Neighbourhood size (elbow position)", ylab = "Share of genes per bin")
   rect(log2(f$band[1]), 0, log2(f$band[2]), 1, col = adjustcolor(okabe["orange"], 0.12), border = NA)
   lines(rep(hf$breaks, each = 2)[-c(1, 2 * length(hf$breaks))], rep(hf$counts / length(f$fb), each = 2), type = "l", col = okabe["blue"], lwd = 2.4)
   lines(rep(hp$breaks, each = 2)[-c(1, 2 * length(hp$breaks))], rep(hp$counts / length(f$pv), each = 2), type = "l", col = okabe["orange"], lwd = 2.4, lty = 5)
   axis(1, log2(ticks), ticks); axis(2, las = 1); box(col = "grey60")
-  legend("topright", bty = "n", cex = 0.95, lwd = 2.4, lty = c(1, 5), col = okabe[c("blue", "orange")], legend = c("real data", "gene-by-gene shuffled"))
-  mtext(sprintf("%.0f%% of real genes outside the shaded 5th to 95th band of shuffled data (chance: 10%%)", 100 * f$share), side = 3, line = 0.2, cex = 0.72) }
+  legend("topleft", bty = "n", cex = 0.95, lwd = 2.4, lty = c(1, 5), col = okabe[c("blue", "orange")], legend = c("real data", "gene-by-gene shuffled"))
+  mtext(sprintf("%.0f%% of real genes outside band (10%% expected)", 100 * f$share), side = 3, line = 0.4, cex = 0.75) }
 dev.off()
 cat("# Figure caption\n\nbasin_probe.png. Neighbourhood size (\"basin\") of a gene = the position of the elbow (largest drop below the straight line from the best to the last of up to 200 positive candidate scores) in its sorted first-CLR scores (CLR: context likelihood of relatedness). Top row: the size of every gene computed independently from two halves of the experiments (M3D: whole laboratories, balanced by experiment count; EcoMAC: random within each array platform; K562 and HepG2: random halves of the cells); both axes logarithmic, dashed line = equal sizes, rank correlation (Spearman) and its Spearman-Brown corrected value (2r/(1+r)) printed. Bottom row: histograms of the size from the full data (solid blue) and from three gene-by-gene shuffles of the same data (dashed orange; each gene's values shuffled across experiments, which destroys all relationships between genes); the shaded band is the 5th to 95th percentile of the shuffled sizes pooled over genes and shuffles; the title line gives the share of real genes outside it (about 10% expected if real and shuffled data look alike). Colours: Okabe-Ito blue and orange (colour-blind safe); line style also differs. No truth set is used.\n", file = file.path(OUT, "basin_probe_caption.md"))
 cat("assembled\n")

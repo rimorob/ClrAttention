@@ -1,0 +1,7 @@
+[19:14:12] ecomac arm full: 4189 genes x 2198 experiments, 4 threads 
+[19:15:27] fit done, peak RSS 0.92 GB 
+[19:15:29]   full: b present 4189, fewer than 5 candidates 0, flat 0, no elbow 0; median b 31.0 
+[19:15:32] unit-temperature operator built, peak RSS 0.97 GB 
+[19:15:38] pi unit: 16251 iterations, final change 9.99e-13, residual 9.99e-13, converged TRUE, 0 genes at or below 1e-12 
+[19:15:48] pi local: 15576 iterations, final change 1.00e-12, residual 1.00e-12, converged TRUE, 0 genes at or below 1e-12 
+[19:15:49] done: 97 s, peak RSS 0.97 GB 

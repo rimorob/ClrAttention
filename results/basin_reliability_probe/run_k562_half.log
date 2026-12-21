@@ -1,0 +1,7 @@
+[19:14:21] k562 arm half: 5671 genes x 707 experiments, 4 threads 
+[19:14:21] halves (seed 1): 353 and 354 experiments 
+[19:14:59]   half 1: b present 5671, fewer than 5 candidates 0, flat 0, no elbow 0; median b 37.0 
+[19:14:59]   peak RSS 1.75 GB 
+[19:15:30]   half 2: b present 5671, fewer than 5 candidates 0, flat 0, no elbow 0; median b 37.0 
+[19:15:30]   peak RSS 2.43 GB 
+[19:15:30] done: 83 s, peak RSS 2.43 GB 

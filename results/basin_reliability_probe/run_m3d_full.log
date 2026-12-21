@@ -1,0 +1,7 @@
+[19:14:18] m3d arm full: 4297 genes x 466 experiments, 4 threads 
+[19:14:38] fit done, peak RSS 0.89 GB 
+[19:14:40]   full: b present 4297, fewer than 5 candidates 0, flat 0, no elbow 0; median b 32.0 
+[19:14:43] unit-temperature operator built, peak RSS 1.01 GB 
+[19:14:49] pi unit: 16431 iterations, final change 1.00e-12, residual 1.00e-12, converged TRUE, 0 genes at or below 1e-12 
+[19:15:01] pi local: 17106 iterations, final change 1.00e-12, residual 1.00e-12, converged TRUE, 0 genes at or below 1e-12 
+[19:15:02] done: 44 s, peak RSS 1.01 GB 

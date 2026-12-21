@@ -1,0 +1,3 @@
+"dataset","op","iters","final_change","residual","converged","n_at_or_below_floor","pi_sum"
+"ecomac","unit",16251,9.99050438612524e-13,9.99050438612524e-13,TRUE,0,1
+"ecomac","local",15576,9.99873625147093e-13,9.99873625147093e-13,TRUE,0,1

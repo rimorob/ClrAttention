@@ -1,0 +1,8 @@
+[19:14:20] m3d arm half: 4297 genes x 466 experiments, 4 threads 
+[19:14:20] halves (seed 1): 232 and 234 experiments 
+[19:14:20] laboratories: 39; split across halves: 0 
+[19:14:33]   half 1: b present 4297, fewer than 5 candidates 0, flat 0, no elbow 0; median b 32.0 
+[19:14:33]   peak RSS 0.92 GB 
+[19:14:48]   half 2: b present 4297, fewer than 5 candidates 0, flat 0, no elbow 0; median b 34.0 
+[19:14:48]   peak RSS 1.37 GB 
+[19:14:49] done: 29 s, peak RSS 1.37 GB 

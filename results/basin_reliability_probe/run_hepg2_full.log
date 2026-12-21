@@ -1,0 +1,7 @@
+[19:14:30] hepg2 arm full: 9622 genes x 739 experiments, 4 threads 
+[19:16:37] fit done, peak RSS 4.49 GB 
+[19:16:47]   full: b present 9622, fewer than 5 candidates 0, flat 0, no elbow 0; median b 37.0 
+[19:16:59] unit-temperature operator built, peak RSS 4.56 GB 
+[19:17:15] pi unit: 16680 iterations, final change 1.00e-12, residual 1.00e-12, converged TRUE, 0 genes at or below 1e-12 
+[19:17:47] pi local: 15653 iterations, final change 9.99e-13, residual 9.99e-13, converged TRUE, 0 genes at or below 1e-12 
+[19:17:48] done: 229 s, peak RSS 4.57 GB 

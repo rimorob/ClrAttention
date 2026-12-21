@@ -1,0 +1,8 @@
+[19:14:14] ecomac arm half: 4189 genes x 2198 experiments, 4 threads 
+[19:14:14] halves (seed 1): 1099 and 1099 experiments 
+[19:14:14] platform x half:  
+[19:14:58]   half 1: b present 4189, fewer than 5 candidates 0, flat 0, no elbow 0; median b 31.0 
+[19:14:58]   peak RSS 0.97 GB 
+[19:15:38]   half 2: b present 4189, fewer than 5 candidates 0, flat 0, no elbow 0; median b 31.0 
+[19:15:38]   peak RSS 1.46 GB 
+[19:15:39] done: 85 s, peak RSS 1.46 GB 
