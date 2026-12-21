@@ -1,0 +1,4 @@
+[17:01:11] m3d: 4297 genes, mode full, 8 threads 
+[17:01:37] local done (peak RSS 2.6 GB) 
+[17:01:47] GATE PASSED: 6 checks, max abs diff 3.55e-15 
+[17:01:47] done: 52 s, peak RSS 2.62 GB 

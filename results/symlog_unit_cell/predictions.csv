@@ -1,0 +1,17 @@
+"dataset","clause","new","comparison","held"
+"m3d","(i) co-membership of new cell >= unit temperature registered",1.36348905002231,1.6141587430375,FALSE
+"m3d","(ii) TF-to-gene of new cell < unit temperature registered",4.88865698919108,4.94666384005648,TRUE
+"m3d","(iii) complexes of new cell < unit temperature registered (human only)",NA,NA,NA
+"m3d","(iv) regret <= 5 percent",0.165199731842381,0.05,FALSE
+"ecomac","(i) co-membership of new cell >= unit temperature registered",1.29377984699809,1.58739792643134,FALSE
+"ecomac","(ii) TF-to-gene of new cell < unit temperature registered",3.87001627391645,4.46128983662501,TRUE
+"ecomac","(iii) complexes of new cell < unit temperature registered (human only)",NA,NA,NA
+"ecomac","(iv) regret <= 5 percent",0.332289029048912,0.05,FALSE
+"k562","(i) co-membership of new cell >= unit temperature registered",1.14172445026564,1.10389371827501,TRUE
+"k562","(ii) TF-to-gene of new cell < unit temperature registered",1.42723765492155,1.43647854760571,TRUE
+"k562","(iii) complexes of new cell < unit temperature registered (human only)",8.18679290196327,8.12260424733466,FALSE
+"k562","(iv) regret <= 5 percent",0,0.05,TRUE
+"hepg2","(i) co-membership of new cell >= unit temperature registered",1.17527277830836,1.12910311967991,TRUE
+"hepg2","(ii) TF-to-gene of new cell < unit temperature registered",1.29618869768804,1.39539940021715,TRUE
+"hepg2","(iii) complexes of new cell < unit temperature registered (human only)",8.31970581486009,8.40746123235737,TRUE
+"hepg2","(iv) regret <= 5 percent",0.0331151217889828,0.05,TRUE

@@ -1,0 +1,17 @@
+"dataset","cell","method_id","tf_gene_aupr_over_base","comembership_aupr_over_base","complexes_aupr_over_base"
+"m3d","Registered local attention, registered read-out","local",4.16469553518129,1.72077799557486,NA
+"m3d","Unit temperature attention, registered read-out","G_T+0.00",4.94666384005648,1.6141587430375,NA
+"m3d","Registered local attention, symmetrised-log read-out","symlog",4.50909202841672,1.73265897501348,NA
+"m3d","Unit temperature attention, symmetrised-log read-out","G_T+0.00_symlog",4.88865698919108,1.36348905002231,NA
+"ecomac","Registered local attention, registered read-out","local",4.06391995367161,1.71829071404973,NA
+"ecomac","Unit temperature attention, registered read-out","G_T+0.00",4.46128983662501,1.58739792643134,NA
+"ecomac","Registered local attention, symmetrised-log read-out","symlog",4.30347673342513,1.74246956762212,NA
+"ecomac","Unit temperature attention, symmetrised-log read-out","G_T+0.00_symlog",3.87001627391645,1.29377984699809,NA
+"k562","Registered local attention, registered read-out","local",1.41279726031538,1.11240804381221,7.95333842207289
+"k562","Unit temperature attention, registered read-out","G_T+0.00",1.43647854760571,1.10389371827501,8.12260424733466
+"k562","Registered local attention, symmetrised-log read-out","symlog",1.41054902104561,1.14387369869053,7.3770339657665
+"k562","Unit temperature attention, symmetrised-log read-out","G_T+0.00_symlog",1.42723765492155,1.14172445026564,8.18679290196327
+"hepg2","Registered local attention, registered read-out","local",1.31075041497301,1.14209606581391,7.98846556319054
+"hepg2","Unit temperature attention, registered read-out","G_T+0.00",1.39539940021715,1.12910311967991,8.40746123235737
+"hepg2","Registered local attention, symmetrised-log read-out","symlog",1.30204407051027,1.17306003755466,7.38882390625368
+"hepg2","Unit temperature attention, symmetrised-log read-out","G_T+0.00_symlog",1.29618869768804,1.17527277830836,8.31970581486009

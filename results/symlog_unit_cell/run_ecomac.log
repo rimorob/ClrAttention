@@ -1,0 +1,4 @@
+[17:01:25] ecomac: 4189 genes, mode full, 8 threads 
+[17:02:17] local done (peak RSS 2.8 GB) 
+[17:02:28] GATE PASSED: 6 checks, max abs diff 3.77e-15 
+[17:02:28] done: 91 s, peak RSS 2.90 GB 

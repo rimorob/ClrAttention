@@ -1,0 +1,5 @@
+[17:01:42] restricted TF-to-gene 296325 pairs (4368 positive, 150 regulators, 2051 known genes); co-membership 2797795 pairs (512093 positive); complexes (CORUM) 2552670 pairs (33840 positive) 
+[17:01:42] k562: 5671 genes, mode full, 8 threads 
+[17:02:35] local done (peak RSS 4.2 GB) 
+[17:02:54] GATE PASSED: 9 checks, max abs diff 4.22e-15 
+[17:02:54] done: 115 s, peak RSS 4.59 GB 

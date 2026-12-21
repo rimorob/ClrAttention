@@ -1,0 +1,6 @@
+[17:01:46] HepG2 DoRothEA A-B co-membership built: 125 regulons, 2961 genes in them 
+[17:01:46] restricted TF-to-gene 467727 pairs (6377 positive, 179 regulators, 2703 known genes); co-membership 4382280 pairs (823232 positive); complexes (complexes_main) 2079772 pairs (17417 positive) 
+[17:01:46] hepg2: 9622 genes, mode full, 8 threads 
+[17:04:20] local done (peak RSS 9.4 GB) 
+[17:05:19] GATE PASSED: 9 checks, max abs diff 4.88e-15 
+[17:05:19] done: 258 s, peak RSS 9.40 GB 

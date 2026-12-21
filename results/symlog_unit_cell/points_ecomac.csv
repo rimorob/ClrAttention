@@ -1,0 +1,2 @@
+"dataset","method_id","method_label","tf_gene_aupr_over_base","comembership_aupr_over_base","complexes_aupr_over_base","source_file"
+"ecomac","G_T+0.00_symlog","Unit temperature attention with symmetrised-log read-out",3.87001627391645,1.29377984699809,NA,"analysis/symlog_unit_cell/su_run.R"

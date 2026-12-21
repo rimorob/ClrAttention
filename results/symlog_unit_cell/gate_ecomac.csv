@@ -1,0 +1,7 @@
+"check","recomputed","expected","tol","abs_diff","pass","dataset"
+"(a) global tau 1 + registered read-out vs stored G_T+0.00 - TF-to-gene",4.46128983662501,4.46128983662501,1e-09,3.5527136788005e-15,TRUE,"ecomac"
+"(a) global tau 1 + registered read-out vs stored G_T+0.00 - co-membership",1.58739792643134,1.58739792643134,1e-09,1.33226762955019e-15,TRUE,"ecomac"
+"(b) local + symmetrised-log vs stored symlog - TF-to-gene",4.30347673342513,4.30347673342513,1e-09,1.77635683940025e-15,TRUE,"ecomac"
+"(b) local + symmetrised-log vs stored symlog - co-membership",1.74246956762212,1.74246956762212,1e-09,2.22044604925031e-16,TRUE,"ecomac"
+"(b) local + registered read-out vs stored local - TF-to-gene",4.06391995367161,4.06391995367161,1e-09,2.66453525910038e-15,TRUE,"ecomac"
+"(b) local + registered read-out vs stored local - co-membership",1.71829071404973,1.71829071404973,1e-09,3.77475828372553e-15,TRUE,"ecomac"
