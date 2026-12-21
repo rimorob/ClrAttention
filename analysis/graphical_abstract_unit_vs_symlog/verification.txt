@@ -1,0 +1,55 @@
+Verification of the toy against the production code (written by toy_compute.R; the script stops if any difference exceeds 1e-9).
+Production calls: ClrAttention MI and CLR; gl_make_P (per-gene temperature operator, parameter keff), gt_topmat / gt_make_P (global temperature 1), gl_walk, gl_zmat, wl_tca_vec (registered read-out).
+The symmetrised-log read-out is NOT a function in the project: it is a block of lines in analysis/symlog_arm/sl_run.R (also in analysis/pareto/pa_human_ext.R). Those lines are copied verbatim into symlog_prod() in toy_compute.R and run on the toy walk matrix; they were not called from the project file.
+Independent re-implementation: written in toy_compute.R from the formulas only (nothing from the project except the mutual-information matrix) and compared with the production result:
+
+first_CLR: max abs difference 4.44e-16
+attention_unit: max abs difference 1.11e-16
+attention_local: max abs difference 2.78e-16
+attention_local_keff10: max abs difference 0.00e+00
+walk9_unit: max abs difference 1.11e-16
+walk9_local: max abs difference 1.11e-16
+walk9_local_keff10: max abs difference 5.55e-17
+final_unit_temperature: max abs difference 5.55e-16
+final_registered_local: max abs difference 8.05e-16
+final_symmetrised_log: max abs difference 2.00e-15
+final_unit_with_symlog_readout: max abs difference 2.89e-15
+symlog_log_matrix_offdiag: max abs difference 8.88e-16
+packed_vs_matrix_readout: max abs difference 0.00e+00
+toy parameters: seed 11, 11 genes, 80 samples, walk depth 9, cap 50, effective-partner target of the per-gene rule on the toy KT = 3 (production value on real data: 10; the toy has at most 10 partners per gene so 10 would give uniform weights; checked: keff 10 on the toy gives max effective partners 7.00)
+unreachable off-diagonal share of P^9 on the toy: unit 0, local 0 (so the 'minimum - 1' fill of the symmetrised-log read-out is not exercised on the toy)
+toy correlation of log(P9_ij/P9_ji) with log(q_j/q_i) (stationary mass q of the lazy walk, local operator): 0.973
+
+Real-data numbers on page 2 (read from results/pareto/pareto_points.csv, results/sparse_attention_arms/regret_summary.csv and stage2_scores.csv, results/global_temp_ladder/effective_partners.csv, results/symlog_unit_cell/):
+  m3d     CLR     transcription factor to gene 4.704 co-membership 1.441  matches brief to 3 decimals: True
+  m3d     local   transcription factor to gene 4.165 co-membership 1.721  matches brief to 3 decimals: True
+  m3d     unit    transcription factor to gene 4.947 co-membership 1.614  matches brief to 3 decimals: True
+  m3d     symlog  transcription factor to gene 4.509 co-membership 1.733  matches brief to 3 decimals: True
+  ecomac  CLR     transcription factor to gene 3.714 co-membership 1.387  matches brief to 3 decimals: True
+  ecomac  local   transcription factor to gene 4.064 co-membership 1.718  matches brief to 3 decimals: True
+  ecomac  unit    transcription factor to gene 4.461 co-membership 1.587  matches brief to 3 decimals: True
+  ecomac  symlog  transcription factor to gene 4.303 co-membership 1.742  matches brief to 3 decimals: True
+  k562    CLR     transcription factor to gene 1.200 co-membership 1.060  matches brief to 3 decimals: True
+  k562    local   transcription factor to gene 1.413 co-membership 1.112  matches brief to 3 decimals: True
+  k562    unit    transcription factor to gene 1.436 co-membership 1.104  matches brief to 3 decimals: True
+  k562    symlog  transcription factor to gene 1.411 co-membership 1.144  matches brief to 3 decimals: True
+  hepg2   CLR     transcription factor to gene 1.267 co-membership 1.142  matches brief to 3 decimals: True
+  hepg2   local   transcription factor to gene 1.311 co-membership 1.142  matches brief to 3 decimals: True
+  hepg2   unit    transcription factor to gene 1.395 co-membership 1.129  matches brief to 3 decimals: True
+  hepg2   symlog  transcription factor to gene 1.302 co-membership 1.173  matches brief to 3 decimals: True
+  k562    CLR     complexes 6.390  matches brief to 2 decimals: True
+  k562    local   complexes 7.953  matches brief to 2 decimals: True
+  k562    unit    complexes 8.123  matches brief to 2 decimals: True
+  k562    symlog  complexes 7.377  matches brief to 2 decimals: True
+  hepg2   CLR     complexes 6.947  matches brief to 2 decimals: True
+  hepg2   local   complexes 7.988  matches brief to 2 decimals: True
+  hepg2   unit    complexes 8.407  matches brief to 2 decimals: True
+  hepg2   symlog  complexes 7.389  matches brief to 2 decimals: True
+  mean effective partners at temperature 1: m3d 22.28, ecomac 19.14, k562 35.65, hepg2 33.77 (brief: 22.3, 19.1, 35.6, 33.8: match)
+  regret unit: computed from stage2_scores.csv (1 - Q / Q_best) and equal to regret_summary.csv to 1e-9: -0.00, 5.56, 1.72, 0.00 percent; brief gave (0.0, 5.5, 1.7, 0.0)
+  regret symlog: computed from stage2_scores.csv (1 - Q / Q_best) and equal to regret_summary.csv to 1e-9: 2.15, 0.00, 0.00, 3.06 percent; brief gave (2.1, 0.0, 0.0, 3.0)
+DIFFERENCES FROM THE BRIEF: (1) unit temperature regret on EcoMAC is 5.56 percent (printed 5.6, brief said 5.5); symmetrised-log regret on the E. coli compendium is 2.15 (printed 2.2, brief 2.1) and on HepG2 3.06 (printed 3.1, brief 3.0); the brief truncated instead of rounding.
+  (2) symmetrised-log complexes are 9.2 and 12.1 percent below unit temperature (K562, HepG2), not 7 to 9; and 7.2 and 7.5 percent below the registered local version (brief: 7).
+  (3) the per-gene rule (clr:::.softmax_rows) gives equal weights to a gene with 10 or fewer positive candidates, so 'exactly 10 effective partners' holds only for genes with more than 10 candidates.
+  (4) the symmetrised-log row z-score is over all off-diagonal entries after the 'minimum - 1' fill, so filled entries are included in the mean and spread (they do not occur on the toy).
+Fourth cell (results/symlog_unit_cell/points.csv), equal to four_cells.csv for the four cells and regret equal to regret.csv (asserted in data.py): m3d regret 16.5 percent; ecomac regret 33.2 percent; k562 regret 0.0 percent; hepg2 regret 3.3 percent; K562 raw product is above the fixed reference best, regret floored at 0 as in regret.csv.

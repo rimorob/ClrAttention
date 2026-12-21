@@ -1,0 +1,22 @@
+"quantity","value"
+"CLR z, row i",1.90058885750762
+"CLR z, row j",0.348744993230606
+"first CLR score",1.59051921900945
+"P9_ij unit",0.269157967382712
+"P9_ji unit",0.0831896254677729
+"P9_ij local",0.296679554814032
+"P9_ji local",0.0895611839297171
+"z_ij registered unit",1.73011023429727
+"z_ji registered unit",0.611318819765572
+"final registered unit",1.65564036179504
+"z_ij registered local",1.62048275556288
+"z_ji registered local",0.780118183967071
+"final registered local",1.69748120326443
+"L_ij symlog",-1.81396796530523
+"z_ij symlog",1.38419948597684
+"z_ji symlog",0.768263433372203
+"final symlog",1.5220211265243
+"L_ij symlog on unit",-1.89954473261189
+"z_ij symlog on unit",1.39016122424496
+"z_ji symlog on unit",0.74064669120335
+"final symlog on unit",1.50670872641947
