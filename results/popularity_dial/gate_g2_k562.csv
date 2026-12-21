@@ -1,0 +1,11 @@
+"dataset","attention","pair_set","n_pairs","pearson","spearman","criterion_met"
+"k562","local","tf_gene",296325,0.958617798684964,0.956090107285712,NA
+"k562","local","comembership",2797795,0.963998515321435,0.959160324269061,NA
+"k562","local","complexes",2552670,0.960501772971667,0.952333945622267,NA
+"k562","local","union",5095142,0.961717122022835,0.955348942903598,FALSE
+"k562","local","all_pairs",16077285,0.962604732115239,NA,NA
+"k562","unit temperature","tf_gene",296325,0.966169914537768,0.966029792807183,NA
+"k562","unit temperature","comembership",2797795,0.973358704636679,0.971204896619372,NA
+"k562","unit temperature","complexes",2552670,0.97024044149011,0.96639311779854,NA
+"k562","unit temperature","union",5095142,0.971321513912288,0.968327103626019,FALSE
+"k562","unit temperature","all_pairs",16077285,0.972855970122076,NA,NA

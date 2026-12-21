@@ -1,0 +1,9 @@
+"dataset","attention","pair_set","n_pairs","pearson","spearman","criterion_met"
+"ecomac","local","tf_gene",376861,0.985086829863717,0.985259396984631,NA
+"ecomac","local","comembership",1673101,0.983345348392043,0.983368157057701,NA
+"ecomac","local","union",1835027,0.983630240295643,0.983670727647192,FALSE
+"ecomac","local","all_pairs",8771766,0.986993250738391,NA,NA
+"ecomac","unit temperature","tf_gene",376861,0.994391196647653,0.995365773921731,NA
+"ecomac","unit temperature","comembership",1673101,0.993228996211798,0.994440190619604,NA
+"ecomac","unit temperature","union",1835027,0.993413431748477,0.994602179303104,TRUE
+"ecomac","unit temperature","all_pairs",8771766,0.99500574269259,NA,NA

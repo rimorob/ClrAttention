@@ -1,0 +1,15 @@
+[19:21:28] HepG2 DoRothEA A-B co-membership built: 125 regulons, 2961 genes in them 
+[19:21:28] restricted TF-to-gene 467727 pairs (6377 positive, 179 regulators, 2703 known genes); co-membership 4382280 pairs (823232 positive); complexes (complexes_main) 2079772 pairs (17417 positive) 
+[19:21:33] hepg2: 9622 genes, mode full, 8 threads 
+[19:34:03] pi local: direct sparse solve, residual 1.12e-14, closed classes 1 (largest 9543), transient 79, pi = 0 for 79 genes, eigs diff 2.37e-12; power iteration (cap 300000): 148557 iterations, converged TRUE, final change 1.00e-12, rate 0.9997724, max abs diff to direct 7.02e-10 
+[19:46:50] pi unit: direct sparse solve, residual 2.54e-15, closed classes 1 (largest 9543), transient 79, pi = 0 for 79 genes, eigs diff 2.20e-05; power iteration (cap 300000): 300000 iterations, converged FALSE, final change 6.39e-07, rate 0.9999904, max abs diff to direct 2.66e-01 
+[19:47:35] local alpha 0.0 done (peak RSS 7.2 GB) 
+[19:47:48] local alpha 0.5 done (peak RSS 7.4 GB) 
+[19:48:02] local alpha 1.0 done (peak RSS 7.4 GB) 
+[19:51:09] local done (peak RSS 8.8 GB) 
+[19:51:53] unit alpha 0.0 done (peak RSS 8.8 GB) 
+[19:52:07] unit alpha 0.5 done (peak RSS 8.8 GB) 
+[19:52:20] unit alpha 1.0 done (peak RSS 8.8 GB) 
+[19:55:27] unit done (peak RSS 8.9 GB) 
+[19:55:27] GATE G1 PASSED: 12 checks, max abs diff 4.88e-15 
+[19:55:27] done: 2082 s, peak RSS 8.93 GB 

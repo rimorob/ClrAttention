@@ -1,0 +1,79 @@
+[19:21:04] k562: 5671 genes x 707 profiles (quick = 0) 
+mapping: 0 duplicated symbols in compendium; 185/367 regulator genes unmapped (AHR,AR,ASCL1,ATF3,ATOH1,BACH2,BATF,BCL6,BMAL1,BMAL2,CDX1,CDX2,CEBPA,CEBPE,CREB3L1,E2F7,EBF1,EGR2,EGR3,EHF,ELF3,EN1,ERG,ESR1,ESR2,...); 8185/15267 target rows unmapped
+[19:21:31] restricted TF-to-gene 296325 pairs (4368 positive, 150 regulators, 2051 known genes); co-membership 2797795 pairs (512093 positive); complexes (CORUM) 2552670 pairs (33840 positive) 
+[19:21:36] k562: 5671 genes, mode full, 8 threads 
+[19:24:02] pi local: direct sparse solve, residual 1.98e-15, closed classes 1 (largest 5655), transient 16, pi = 0 for 16 genes, eigs diff 1.02e-13; power iteration (cap 300000): 25130 iterations, converged TRUE, final change 9.99e-13, rate 0.9991997, max abs diff to direct 1.08e-10 
+[19:27:51] pi unit: direct sparse solve, residual 1.56e-14, closed classes 1 (largest 5655), transient 16, pi = 0 for 16 genes, eigs diff 3.47e-09; power iteration (cap 300000): 300000 iterations, converged FALSE, final change 5.30e-07, rate 0.9999957, max abs diff to direct 8.64e-02 
+[19:28:05] local alpha 0.0 done (peak RSS 4.4 GB) 
+[19:28:10] local alpha 0.5 done (peak RSS 4.5 GB) 
+[19:28:16] local alpha 1.0 done (peak RSS 5.1 GB) 
+[19:29:13] local done (peak RSS 5.4 GB) 
+[19:29:26] unit alpha 0.0 done (peak RSS 5.4 GB) 
+[19:29:31] unit alpha 0.5 done (peak RSS 5.4 GB) 
+[19:29:36] unit alpha 1.0 done (peak RSS 5.4 GB) 
+[19:30:32] unit done (peak RSS 5.4 GB) 
+                                                                                    check
+                                G1a alpha 0, clip yes, local vs stored local - TF-to-gene
+                             G1a alpha 0, clip yes, local vs stored local - co-membership
+                                 G1a alpha 0, clip yes, local vs stored local - complexes
+                  G1b alpha 0, clip yes, unit temperature vs stored G_T+0.00 - TF-to-gene
+               G1b alpha 0, clip yes, unit temperature vs stored G_T+0.00 - co-membership
+                   G1b alpha 0, clip yes, unit temperature vs stored G_T+0.00 - complexes
+                        G1c symmetrised-log read-out, local vs stored symlog - TF-to-gene
+                     G1c symmetrised-log read-out, local vs stored symlog - co-membership
+                         G1c symmetrised-log read-out, local vs stored symlog - complexes
+    G1c symmetrised-log read-out, unit temperature vs stored G_T+0.00_symlog - TF-to-gene
+ G1c symmetrised-log read-out, unit temperature vs stored G_T+0.00_symlog - co-membership
+     G1c symmetrised-log read-out, unit temperature vs stored G_T+0.00_symlog - complexes
+    recomputed      expected   tol          abs_diff pass dataset
+ 1.41279726032 1.41279726032 1e-09 4.21884749358e-15 TRUE    k562
+ 1.11240804381 1.11240804381 1e-09 8.88178419700e-16 TRUE    k562
+ 7.95333842207 7.95333842207 1e-09 8.88178419700e-16 TRUE    k562
+ 1.43647854761 1.43647854761 1e-09 3.99680288865e-15 TRUE    k562
+ 1.10389371828 1.10389371828 1e-09 3.99680288865e-15 TRUE    k562
+ 8.12260424733 8.12260424733 1e-09 1.77635683940e-15 TRUE    k562
+ 1.41054902105 1.41054902105 1e-09 2.88657986403e-15 TRUE    k562
+ 1.14387369869 1.14387369869 1e-09 2.66453525910e-15 TRUE    k562
+ 7.37703396577 7.37703396577 1e-09 0.00000000000e+00 TRUE    k562
+ 1.42723765492 1.42723765492 1e-09 1.77635683940e-15 TRUE    k562
+ 1.14172445027 1.14172445027 1e-09 3.99680288865e-15 TRUE    k562
+ 8.18679290196 8.18679290196 1e-09 1.77635683940e-15 TRUE    k562
+ dataset        attention     pair_set  n_pairs  pearson spearman criterion_met
+    k562            local      tf_gene   296325 0.958618 0.956090            NA
+    k562            local comembership  2797795 0.963999 0.959160            NA
+    k562            local    complexes  2552670 0.960502 0.952334            NA
+    k562            local        union  5095142 0.961717 0.955349         FALSE
+    k562            local    all_pairs 16077285 0.962605       NA            NA
+    k562 unit temperature      tf_gene   296325 0.966170 0.966030            NA
+    k562 unit temperature comembership  2797795 0.973359 0.971205            NA
+    k562 unit temperature    complexes  2552670 0.970240 0.966393            NA
+    k562 unit temperature        union  5095142 0.971322 0.968327         FALSE
+    k562 unit temperature    all_pairs 16077285 0.972856       NA            NA
+[19:30:32] GATE G1 PASSED: 12 checks, max abs diff 4.22e-15 
+ dataset        attention alpha clip  tf_gene comembership complexes
+    k562            local   0.0  yes 1.412797     1.112408  7.953338
+    k562            local   0.0   no 1.425199     1.130990  7.977845
+    k562            local   0.5  yes 1.367507     1.116644  6.268001
+    k562            local   0.5   no 1.369495     1.132697  6.289802
+    k562            local   1.0  yes 1.204393     1.082024  5.262263
+    k562            local   1.0   no 1.207204     1.093824  5.292758
+    k562 unit temperature   0.0  yes 1.436479     1.103894  8.122604
+    k562 unit temperature   0.0   no 1.463030     1.122849  8.162634
+    k562 unit temperature   0.5  yes 1.394828     1.115038  7.577864
+    k562 unit temperature   0.5   no 1.394677     1.129970  7.598566
+    k562 unit temperature   1.0  yes 1.178732     1.076169  6.131530
+    k562 unit temperature   1.0   no 1.171341     1.082900  6.145407
+ unreachable_share n_genes_pi_zero
+       0.000000000              16
+       0.000000000              16
+       0.002821372              16
+       0.002821372              16
+       0.002821372              16
+       0.002821372              16
+       0.000000000              16
+       0.000000000              16
+       0.002821372              16
+       0.002821372              16
+       0.002821372              16
+       0.002821372              16
+[19:30:32] done: 585 s, peak RSS 5.45 GB 

@@ -1,0 +1,13 @@
+[19:21:08] m3d: 4297 genes, mode full, 8 threads 
+[19:23:38] pi local: direct sparse solve, residual 3.59e-16, closed classes 1 (largest 4294), transient 3, pi = 0 for 3 genes, eigs diff 9.60e-12; power iteration (cap 300000): 300000 iterations, converged FALSE, final change 2.14e-08, rate 0.9999748, max abs diff to direct 2.57e-05 
+[19:26:16] pi unit: direct sparse solve, residual 8.01e-17, closed classes 1 (largest 4294), transient 3, pi = 0 for 3 genes, eigs diff NA; power iteration (cap 300000): 300000 iterations, converged FALSE, final change 1.03e-06, rate 0.9999974, max abs diff to direct 4.95e-01 
+[19:26:23] local alpha 0.0 done (peak RSS 2.2 GB) 
+[19:26:26] local alpha 0.5 done (peak RSS 2.4 GB) 
+[19:26:28] local alpha 1.0 done (peak RSS 2.4 GB) 
+[19:26:53] local done (peak RSS 3.0 GB) 
+[19:26:59] unit alpha 0.0 done (peak RSS 3.0 GB) 
+[19:27:02] unit alpha 0.5 done (peak RSS 3.0 GB) 
+[19:27:04] unit alpha 1.0 done (peak RSS 3.0 GB) 
+[19:27:27] unit done (peak RSS 3.0 GB) 
+[19:27:27] GATE G1 PASSED: 8 checks, max abs diff 3.55e-15 
+[19:27:27] done: 397 s, peak RSS 2.95 GB 

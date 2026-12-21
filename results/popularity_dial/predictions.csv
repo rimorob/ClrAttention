@@ -1,0 +1,29 @@
+"prediction","clause","dataset","clip","detail","held"
+"P1","unit temperature co-membership strictly decreases alpha 0 -> 0.5 -> 1","m3d","yes","1.6142, 1.3916, 1.2072",TRUE
+"P1","unit temperature co-membership strictly decreases alpha 0 -> 0.5 -> 1","m3d","no","1.6299, 1.3580, 1.1528",TRUE
+"P1","unit temperature co-membership strictly decreases alpha 0 -> 0.5 -> 1","ecomac","yes","1.5874, 1.3371, 1.1455",TRUE
+"P1","unit temperature co-membership strictly decreases alpha 0 -> 0.5 -> 1","ecomac","no","1.6126, 1.2905, 1.0872",TRUE
+"P2","unit temperature alpha 0.5 vs 0: TF-to-gene within 5 percent","k562","yes","1.3948 vs 1.4365 (-2.90%)",TRUE
+"P2","unit temperature alpha 0.5 vs 0: complexes within 5 percent","k562","yes","7.5779 vs 8.1226 (-6.71%)",FALSE
+"P2","unit temperature alpha 0.5 vs 0: co-membership at least as high","k562","yes","1.1150 vs 1.1039 (+1.01%)",TRUE
+"P2","unit temperature alpha 0.5 vs 0: TF-to-gene within 5 percent","k562","no","1.3947 vs 1.4630 (-4.67%)",TRUE
+"P2","unit temperature alpha 0.5 vs 0: complexes within 5 percent","k562","no","7.5986 vs 8.1626 (-6.91%)",FALSE
+"P2","unit temperature alpha 0.5 vs 0: co-membership at least as high","k562","no","1.1300 vs 1.1228 (+0.63%)",TRUE
+"P2","unit temperature alpha 0.5 vs 0: TF-to-gene within 5 percent","hepg2","yes","1.3241 vs 1.3954 (-5.11%)",FALSE
+"P2","unit temperature alpha 0.5 vs 0: complexes within 5 percent","hepg2","yes","8.4105 vs 8.4075 (+0.04%)",TRUE
+"P2","unit temperature alpha 0.5 vs 0: co-membership at least as high","hepg2","yes","1.1542 vs 1.1291 (+2.23%)",TRUE
+"P2","unit temperature alpha 0.5 vs 0: TF-to-gene within 5 percent","hepg2","no","1.2967 vs 1.3848 (-6.36%)",FALSE
+"P2","unit temperature alpha 0.5 vs 0: complexes within 5 percent","hepg2","no","8.4340 vs 8.4408 (-0.08%)",TRUE
+"P2","unit temperature alpha 0.5 vs 0: co-membership at least as high","hepg2","no","1.1642 vs 1.1320 (+2.84%)",TRUE
+"P3","clip yes vs no changes every score by under 3 percent in at least 80 percent of 48 cells","all","both","42 of 48 cells (87.5%)",TRUE
+"P4","sd of log pi (unit temperature): EcoMAC >= M3D","ecomac,m3d",NA,"5.0641 vs 4.3005",TRUE
+"P4","sd of log pi (unit temperature): M3D > K562","m3d,k562",NA,"4.3005 vs 2.9448",TRUE
+"P4","sd of log pi (unit temperature): M3D > HepG2","m3d,hepg2",NA,"4.3005 vs 3.2060",TRUE
+"P5","local TF-to-gene alpha 0.5 above alpha 0","m3d","yes","4.5559 vs 4.1647 (+9.39%)",TRUE
+"P5","local TF-to-gene alpha 0.5 above alpha 0","m3d","no","4.5629 vs 4.1751 (+9.29%)",TRUE
+"P5","local TF-to-gene alpha 0.5 above alpha 0","ecomac","yes","4.1154 vs 4.0639 (+1.27%)",TRUE
+"P5","local TF-to-gene alpha 0.5 above alpha 0","ecomac","no","4.1410 vs 4.0736 (+1.65%)",TRUE
+"P5","local TF-to-gene alpha 0.5 within 5 percent of alpha 0","k562","yes","1.3675 vs 1.4128 (-3.21%)",TRUE
+"P5","local TF-to-gene alpha 0.5 within 5 percent of alpha 0","k562","no","1.3695 vs 1.4252 (-3.91%)",TRUE
+"P5","local TF-to-gene alpha 0.5 within 5 percent of alpha 0","hepg2","yes","1.3239 vs 1.3108 (+1.01%)",TRUE
+"P5","local TF-to-gene alpha 0.5 within 5 percent of alpha 0","hepg2","no","1.2926 vs 1.3027 (-0.77%)",TRUE

@@ -6,6 +6,7 @@ wcsv <- function(x, f) utils::write.csv(x, file.path(OUT, f), row.names = FALSE)
 rd <- function(stem) do.call(rbind, lapply(DSN, function(d) utils::read.csv(file.path(OUT, sprintf("%s_%s.csv", stem, d)), stringsAsFactors = FALSE)))
 CE <- rd("cells"); DG <- rd("diagnostics"); CV <- rd("pi_convergence"); G1 <- rd("gate_g1"); G2 <- rd("gate_g2")
 o <- order(match(CE$dataset, DSN), match(CE$attention, c("local", "unit temperature")), CE$alpha, match(CE$clip, c("yes", "no"))); CE <- CE[o, ]; rownames(CE) <- NULL; stopifnot(nrow(CE) == 48L)
+G2$criterion_met <- ifelse(G2$pair_set == "union" & G2$attention == "unit temperature", G2$pearson >= 0.99 & G2$spearman >= 0.99, NA)   # the criterion applies to unit temperature; local is descriptive
 wcsv(CE, "cells.csv"); wcsv(DG, "diagnostics.csv"); wcsv(CV, "pi_convergence.csv"); wcsv(G1, "gate_g1.csv"); wcsv(G2, "gate_g2.csv")
 ## ---- regret ------------------------------------------------------------------------------------------------------------------------------------------
 pp <- utils::read.csv("results/pareto/pareto_points.csv", stringsAsFactors = FALSE); rg <- utils::read.csv("results/sparse_attention_arms/regret_summary.csv", stringsAsFactors = FALSE)

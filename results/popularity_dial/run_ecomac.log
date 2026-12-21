@@ -1,0 +1,13 @@
+[19:21:22] ecomac: 4189 genes, mode full, 8 threads 
+[19:23:20] pi local: direct sparse solve, residual 1.09e-15, closed classes 1 (largest 4185), transient 4, pi = 0 for 4 genes, eigs diff 7.29e-13; power iteration (cap 300000): 120278 iterations, converged TRUE, final change 1.00e-12, rate 0.9998488, max abs diff to direct 1.80e-10 
+[19:26:07] pi unit: direct sparse solve, residual 1.50e-16, closed classes 1 (largest 4185), transient 4, pi = 0 for 4 genes, eigs diff NA; power iteration (cap 300000): 300000 iterations, converged FALSE, final change 9.80e-07, rate 0.9999969, max abs diff to direct 4.41e-01 
+[19:26:14] local alpha 0.0 done (peak RSS 2.6 GB) 
+[19:26:17] local alpha 0.5 done (peak RSS 2.7 GB) 
+[19:26:20] local alpha 1.0 done (peak RSS 2.9 GB) 
+[19:26:51] local done (peak RSS 3.1 GB) 
+[19:26:57] unit alpha 0.0 done (peak RSS 3.1 GB) 
+[19:26:59] unit alpha 0.5 done (peak RSS 3.1 GB) 
+[19:27:02] unit alpha 1.0 done (peak RSS 3.1 GB) 
+[19:27:31] unit done (peak RSS 3.2 GB) 
+[19:27:31] GATE G1 PASSED: 8 checks, max abs diff 3.77e-15 
+[19:27:31] done: 400 s, peak RSS 3.25 GB 

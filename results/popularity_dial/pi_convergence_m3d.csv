@@ -1,0 +1,3 @@
+"dataset","attention","method","residual_L1","n_closed_classes","largest_closed_class","n_transient_genes","n_genes_pi_zero","eigs_max_abs_diff_largest_class","seconds_direct","power_iterations","power_converged_1e12","power_final_change_L1","power_contraction_rate","power_error_bound","power_vs_direct_max_abs_diff","power_vs_direct_L1"
+"m3d","local","direct sparse solve",3.59231092453164e-16,1,4294,3,3,9.60417162465532e-12,30.3272149562836,300000,FALSE,2.14379622647744e-08,0.999974752122748,0.000849078153686873,2.57265412575702e-05,0.000849194070946967
+"m3d","unit temperature","direct sparse solve",8.0117930182302e-17,1,4294,3,3,NA,42.9436118602753,300000,FALSE,1.02925645387582e-06,0.999997405105108,0.396645654676955,0.494651923127653,1.97860768931625
