@@ -3,7 +3,7 @@
 # gl_make_P (analysis/tcaclr_depth/grid_lib.R), dp_matrix / dp_blocks (analysis/dial_pilots/dp_lib.R). New: the elbow rule, halves, power iteration for pi, the pooled permuted tail.
 suppressPackageStartupMessages(source("analysis/dial_pilots/dp_lib.R"))
 BP <- list(out = "results/basin_reliability_probe", cap = 200L, cap_att = 50L, min_n = 5L, split_seed = 1L, fit_seed = 20261220L, perm_seeds = 1:3,
-           pi_tol = 1e-12, pi_floor = 1e-12, pi_maxit = 500000L, q = 0.99, dss = c("m3d", "ecomac", "k562", "hepg2"))
+           pi_tol = 1e-12, pi_floor = 1e-12, pi_maxit = 200000L, pi_eps = 1e-3, q = 0.99, dss = c("m3d", "ecomac", "k562", "hepg2"))
 BP$cache <- file.path(BP$out, "cache")
 bp_wcsv <- function(x, path) { dir.create(dirname(path), recursive = TRUE, showWarnings = FALSE); gl_wcsv(x, path) }
 bp_matrix <- function(ds) if (ds %in% c("m3d", "ecomac")) dp_matrix(ds) else wl_matrix(ds)
@@ -29,14 +29,13 @@ bp_halves <- function(ds, X) {
   set.seed(BP$split_seed); h <- rep(2L, n); h[sample.int(n)[seq_len(n %/% 2L)]] <- 1L; h }
 
 ## ---- stationary distribution of a lazy operator -------------------------------------------------------------------------------------
-# pi = the limit of u P^t (u uniform), the left Perron vector reached by power iteration from the uniform start. The plain sparse iteration did not converge to 1e-12 in 500 000 steps on the
-# M3D smoke run (final one-step change 6.8e-7 unit, 1.4e-10 local: slow mixing), so the same limit is reached by repeated squaring: Q <- Q %*% Q gives P^(2^k) (rows renormalised after each product),
-# pi_k = colMeans(Q) = u P^(2^k). Stop when the L1 change between successive pi_k is below tol AND the fixed-point residual ||pi P - pi||_1 (sparse product) is below tol. No teleport.
-bp_pi <- function(P, tol = BP$pi_tol, kmax = 60L) {
-  tP <- methods::as(Matrix::t(P), "CsparseMatrix"); G <- nrow(P); Q <- as.matrix(P); prev <- rep(1 / G, G); k <- 0L; d <- Inf; res <- Inf
-  repeat { Q <- Q %*% Q; Q <- Q / rowSums(Q); k <- k + 1L; p <- colMeans(Q); p <- p / sum(p); d <- sum(abs(p - prev)); res <- sum(abs(as.numeric(tP %*% p) - p)); prev <- p
-    if ((d < tol && res < tol) || k >= kmax) break }
-  list(pi = prev, iters = k, change = d, residual = res, converged = d < tol && res < tol, n_below_floor = sum(prev <= BP$pi_floor)) }
+# The pure left Perron vector of P is not usable: P is reducible with slow leakage (M3D unit-temperature operator, checked by repeated squaring: the limit from the uniform start moves mass
+# onto a few closed classes and 3961 of 4297 genes fall below 1e-12 after 2^45 steps; the plain iteration did not reach 1e-12 in 500 000 steps). The stationary distribution is therefore that of the
+# project (rz_stationary, gl_stationary): teleport eps = 1e-3, q <- (1 - eps) q P + eps / G, sparse power iteration from the uniform start, stop when the L1 change of one step is below tol.
+bp_pi <- function(P, tol = BP$pi_tol, maxit = BP$pi_maxit, eps = BP$pi_eps) {
+  tP <- methods::as(Matrix::t(P), "CsparseMatrix"); G <- nrow(P); p <- rep(1 / G, G); d <- Inf; it <- 0L
+  while (it < maxit) { q <- (1 - eps) * as.numeric(tP %*% p) + eps / G; q <- q / sum(q); d <- sum(abs(q - p)); p <- q; it <- it + 1L; if (d < tol) break }
+  list(pi = p, iters = it, change = d, residual = d, converged = d < tol, n_below_floor = sum(p <= BP$pi_floor)) }
 
 ## ---- pooled permuted tail, for q99 ---------------------------------------------------------------------------------------------------
 # tail: the K largest values of each gene's row (self excluded), sorted descending, G x K. K must be >= ceil(0.03 G) + 5.

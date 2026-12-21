@@ -17,9 +17,9 @@ if (arm == "full") {
   rowmax <- Tm$rowmax; rowmax[!is.finite(rowmax)] <- NA_real_
   w <- gt_w(Tm50, 1); eff <- rep(NA_real_, G); has <- rowSums(w) > 0; eff[has] <- gt_effv(Tm50, 1); rm(w)
   Pu <- gt_make_P(Tm50, 1); say(sprintf("unit-temperature operator built, peak RSS %.2f GB", gl_vmhwm_gb())); pu <- bp_pi(Pu); rm(Pu); invisible(gc(verbose = FALSE))
-  say(sprintf("pi unit: %d squarings (2^k steps), final change %.2e, residual %.2e, converged %s, %d genes at or below %.0e", pu$iters, pu$change, pu$residual, pu$converged, pu$n_below_floor, BP$pi_floor))
+  say(sprintf("pi unit: %d iterations, final change %.2e, residual %.2e, converged %s, %d genes at or below %.0e", pu$iters, pu$change, pu$residual, pu$converged, pu$n_below_floor, BP$pi_floor))
   Pl <- gl_make_P(C, 10, BP$cap_att); rm(C); invisible(gc(verbose = FALSE)); pl <- bp_pi(Pl); rm(Pl)
-  say(sprintf("pi local: %d squarings (2^k steps), final change %.2e, residual %.2e, converged %s, %d genes at or below %.0e", pl$iters, pl$change, pl$residual, pl$converged, pl$n_below_floor, BP$pi_floor))
+  say(sprintf("pi local: %d iterations, final change %.2e, residual %.2e, converged %s, %d genes at or below %.0e", pl$iters, pl$change, pl$residual, pl$converged, pl$n_below_floor, BP$pi_floor))
   bp_wcsv(data.frame(gene = genes, b = K$b[, "b"], n_cand = K$b[, "n_cand"], cause = bp_cause(K$b[, "cause"]), rowmax = rowmax, eff_unit = eff, pi_unit = pu$pi, pi_local = pl$pi), paste0(f_out("b_full"), ".csv"))
   bp_wcsv(data.frame(dataset = ds, op = c("unit", "local"), iters = c(pu$iters, pl$iters), final_change = c(pu$change, pl$change), residual = c(pu$residual, pl$residual), converged = c(pu$converged, pl$converged), n_at_or_below_floor = c(pu$n_below_floor, pl$n_below_floor), pi_sum = c(sum(pu$pi), sum(pl$pi))), paste0(f_out("pi_info"), ".csv"))
   saveRDS(Tm$sc, paste0(file.path(BP$cache, sprintf("sc200_%s%s", ds, O$tag)), ".rds"))
