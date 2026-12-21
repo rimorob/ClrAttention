@@ -48,6 +48,12 @@ Predictions are scored clause by clause in the report; no number is used to chan
 
 `bp_lib.R` (rule, splits, power iteration, band), `bp_run.R --ds --arm full|half|perm` (one scheduler job per dataset x arm: 12 jobs, low priority, declared memory from a HepG2 smoke run of the full arm, `# cpus` 4), `bp_assemble.R` (read-outs, summary csv, figure, caption; a job `# after:` all twelve). Per-gene b_j csvs per arm; the permuted arm also saves the largest ceil(0.03 G) + 5 values of every gene's permuted row to the cache so q99_j can be formed exactly from the pool (checked against a direct computation on a small synthetic matrix before use). Outputs: `results/basin_reliability_probe/` (b_<ds>_<arm>.csv, summary.csv, basin_probe.png, basin_probe_caption.md).
 
+## Implementation notes (added after the code smoke runs, before any real result; no read-out had been computed)
+
+- Stationary distribution: the plain sparse power iteration did not reach 1e-12 within 500 000 steps in the M3D code smoke run (one-step change 6.8e-7 for the unit-temperature operator, 1.4e-10 for the local one: slow mixing, and the chain is not guaranteed irreducible, so the limit is defined as the limit from the uniform start). The same limit (u P^t, u uniform, t to infinity) is reached by repeated squaring of the dense P (Q <- Q %*% Q, rows renormalised; pi_k = column means of Q = u P^(2^k)); stop when the L1 change between successive pi_k and the fixed-point residual ||pi P - pi||_1 are both below 1e-12 (at most 60 squarings). Convergence, squarings and residual are recorded in `pi_info_<ds>.csv`. Unit tests in `analysis/basin_probe/bp_test.R` (against the eigenvector of an irreducible chain and against long iteration for a reducible one).
+- "Strictly below the chord" uses a floating-point tolerance of 1e-12 on gap (an exactly linear curve has gaps of order 1e-16).
+- The smoke runs wrote logs tagged `_smoke`; they are not results and no rule was changed after seeing them.
+
 ## Not done
 
 No truth is read, no AUPR or any score of a truth; no selection of any rule, cap or threshold; b2 is not used for any decision; B. subtilis sealed; no registration.
