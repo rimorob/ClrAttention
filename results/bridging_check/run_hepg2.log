@@ -1,0 +1,19 @@
+[21:10:54] HepG2 DoRothEA A-B co-membership built: 125 regulons, 2961 genes in them 
+[21:10:54] restricted TF-to-gene 467727 pairs (6377 positive, 179 regulators, 2703 known genes); co-membership 4382280 pairs (823232 positive); complexes (complexes_main) 2079772 pairs (17417 positive) 
+[21:10:58] hepg2: 9622 genes, mode full; TF-to-gene (DoRothEA A-B) 467727 pairs, 6377 positive, 179 regulator blocks; co-membership (DoRothEA A-B regulons) 4382280 pairs, 823232 positive, 125 groups; rebuilt group pair table = stored table 
+[21:14:10] A3           TF-to-gene 1.267351 co-membership 1.142036 complexes 6.947155 
+[21:16:26] A4           TF-to-gene 1.310750 co-membership 1.142096 complexes 7.988466 
+[21:16:51] A5           TF-to-gene 1.302044 co-membership 1.173060 complexes 7.388824 
+[21:16:51] local done (peak RSS 8.8 GB) 
+[21:17:38] FLAT50       TF-to-gene 1.306898 co-membership 1.136051 complexes 6.599183 
+[21:17:39] flat-50 done (peak RSS 8.8 GB) 
+[21:18:29] A1           TF-to-gene 1.384806 co-membership 1.131985 complexes 8.440850 
+[21:18:31] A2           TF-to-gene 1.395399 co-membership 1.129103 complexes 8.407461 
+[21:18:52] UNIT_SYMLOG  TF-to-gene 1.296189 co-membership 1.175273 complexes 8.319706 
+[21:18:53] unit temperature done (peak RSS 9.3 GB) 
+[21:19:41] SCALE_M1     TF-to-gene 1.298175 co-membership 1.126993 complexes 8.453016 
+[21:19:45] SCALE_M1 done (peak RSS 9.3 GB) 
+[21:20:26] SCALE_P1     TF-to-gene 1.394940 co-membership 1.136052 complexes 7.869597 
+[21:20:30] SCALE_P1 done (peak RSS 9.3 GB) 
+[21:20:30] GATE PASSED: 27 checks, max abs diff 4.88e-15 
+[21:20:44] done: 645 s, peak RSS 9.27 GB 

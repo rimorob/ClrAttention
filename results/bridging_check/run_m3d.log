@@ -1,0 +1,17 @@
+[21:09:15] m3d: 4297 genes, mode full; TF-to-gene (RegulonDB strong and confirmed) 391035 pairs, 3971 positive, 199 regulator blocks; co-membership (RegulonDB regulons (strong, confirmed), same-operon pairs removed) 1762067 pairs, 166112 positive, 155 groups; rebuilt group pair table = stored table 
+[21:09:52] A3           TF-to-gene 4.703665 co-membership 1.441272 
+[21:10:05] A4           TF-to-gene 4.164696 co-membership 1.720778 
+[21:10:09] A5           TF-to-gene 4.509092 co-membership 1.732659 
+[21:10:09] local done (peak RSS 2.6 GB) 
+[21:10:15] FLAT50       TF-to-gene 2.718994 co-membership 1.595844 
+[21:10:16] flat-50 done (peak RSS 2.6 GB) 
+[21:10:23] A1           TF-to-gene 4.937447 co-membership 1.629871 
+[21:10:24] A2           TF-to-gene 4.946664 co-membership 1.614159 
+[21:10:30] UNIT_SYMLOG  TF-to-gene 4.888657 co-membership 1.363489 
+[21:10:30] unit temperature done (peak RSS 2.6 GB) 
+[21:10:38] SCALE_M1     TF-to-gene 5.047045 co-membership 1.563338 
+[21:10:38] SCALE_M1 done (peak RSS 2.6 GB) 
+[21:10:44] SCALE_P1     TF-to-gene 4.338875 co-membership 1.687612 
+[21:10:45] SCALE_P1 done (peak RSS 2.7 GB) 
+[21:10:45] GATE PASSED: 18 checks, max abs diff 4.44e-15 
+[21:10:51] done: 123 s, peak RSS 2.71 GB 

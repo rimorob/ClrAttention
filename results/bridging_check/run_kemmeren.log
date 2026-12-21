@@ -1,0 +1,17 @@
+[21:09:02] kemmeren: 6169 genes, mode full; TF-to-gene (DREAM5 network 4 gold standard) 214263 pairs, 3791 positive, 114 regulator blocks; co-membership (CYC2008 complexes) 875781 pairs, 10308 positive, 213 groups; rebuilt group pair table = stored table 
+[21:10:06] A3           TF-to-gene 1.499842 co-membership 10.285931 
+[21:10:37] A4           TF-to-gene 1.802823 co-membership 17.636807 
+[21:10:44] A5           TF-to-gene 1.827468 co-membership 19.978413 
+[21:10:45] local done (peak RSS 3.9 GB) 
+[21:10:57] FLAT50       TF-to-gene 1.627569 co-membership 18.613174 
+[21:10:58] flat-50 done (peak RSS 4.0 GB) 
+[21:11:11] A1           TF-to-gene 1.694701 co-membership 15.992741 
+[21:11:12] A2           TF-to-gene 1.701431 co-membership 15.996384 
+[21:11:20] UNIT_SYMLOG  TF-to-gene 1.745326 co-membership 10.285000 
+[21:11:20] unit temperature done (peak RSS 4.0 GB) 
+[21:11:34] SCALE_M1     TF-to-gene 1.653368 co-membership 13.712112 
+[21:11:35] SCALE_M1 done (peak RSS 4.0 GB) 
+[21:11:49] SCALE_P1     TF-to-gene 1.701386 co-membership 18.071313 
+[21:11:50] SCALE_P1 done (peak RSS 4.0 GB) 
+[21:11:50] GATE PASSED: 5 checks, max abs diff 4.97e-14 
+[21:11:54] done: 187 s, peak RSS 4.01 GB 

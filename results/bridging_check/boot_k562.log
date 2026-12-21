@@ -1,0 +1,5 @@
+[21:13:04] k562: 9 arms, 150 regulator blocks (146 with a known target), 105 groups, 296325 TF-to-gene pairs, 2797795 co-membership pairs, B = 1000, cores 8 
+[21:13:18] BOOTSTRAP GATE PASSED: 19 checks, max abs diff 0 
+[21:14:36] k562: 9 arms, 150 regulator blocks (146 with a known target), 105 groups, 296325 TF-to-gene pairs, 2797795 co-membership pairs, B = 1000, cores 8 
+[21:14:48] BOOTSTRAP GATE PASSED: 19 checks, max abs diff 0 
+[21:19:56] done: 323 s 

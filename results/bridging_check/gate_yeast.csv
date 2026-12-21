@@ -1,0 +1,6 @@
+"check","recomputed","expected","tol","abs_diff","pass","dataset"
+"A3 (CLR) vs v2_tf_edge arm_values - TF-to-gene",1.25167696816155,1.25167696816155,1e-09,4.44089209850063e-16,TRUE,"yeast"
+"A4 vs v2_tf_edge arm_values local - TF-to-gene",1.43529980052553,1.43529980052553,1e-09,1.77635683940025e-15,TRUE,"yeast"
+"A3 (CLR) vs surface_all CLR - co-membership",18.0628549995749,18.0628549995749,1e-09,3.5527136788005e-15,TRUE,"yeast"
+"A4 vs surface_all tcaCLR - co-membership",21.73932600063,21.73932600063,1e-09,3.90798504668055e-14,TRUE,"yeast"
+"A2 vs surface_all T+0.00 - co-membership",22.4165743555575,22.4165743555575,1e-09,3.5527136788005e-14,TRUE,"yeast"

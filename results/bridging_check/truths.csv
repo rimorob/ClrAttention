@@ -1,0 +1,7 @@
+"dataset","genes","tf_truth","tf_n_regulator_blocks","tf_n_regulators_with_known_target","tf_n_pairs","tf_n_pos","comembership_truth","co_n_groups","co_n_pairs","co_n_pos","co_max_groups_per_positive_pair","co_max_groups_per_gene","complexes_truth","cx_n_pairs","cx_n_pos"
+"yeast",5950,"DREAM5 network 4 gold standard",114,114,220761,3935,"Complex Portal yeast complexes (merged)",262,1282352,13438,5,5,NA,NA,NA
+"kemmeren",6169,"DREAM5 network 4 gold standard",114,114,214263,3791,"CYC2008 complexes",213,875781,10308,4,5,NA,NA,NA
+"m3d",4297,"RegulonDB strong and confirmed",199,198,391035,3971,"RegulonDB regulons (strong, confirmed), same-operon pairs removed",155,1762067,166112,9,19,NA,NA,NA
+"ecomac",4189,"RegulonDB strong and confirmed",197,194,376861,3879,"RegulonDB regulons (strong, confirmed), same-operon pairs removed",149,1673101,157159,9,19,NA,NA,NA
+"k562",5671,"DoRothEA A-B",150,146,296325,4368,"DoRothEA A-B regulons",105,2797795,512093,19,41,"CORUM complexes",2552670,33840
+"hepg2",9622,"DoRothEA A-B",179,177,467727,6377,"DoRothEA A-B regulons",125,4382280,823232,24,42,"Human complexes (armA_cp_human main set, as the global-temperature ladder)",2079772,17417

@@ -1,0 +1,6 @@
+"check","recomputed","expected","tol","abs_diff","pass","dataset"
+"A3 (CLR) vs v2_tf_edge arm_values - TF-to-gene",1.49984213277288,1.49984213277288,1e-09,1.99840144432528e-15,TRUE,"kemmeren"
+"A4 vs v2_tf_edge arm_values local - TF-to-gene",1.8028225782032,1.8028225782032,1e-09,2.88657986402541e-15,TRUE,"kemmeren"
+"A3 (CLR) vs surface_all CLR - co-membership",10.2859310161981,10.2859310161981,1e-09,3.19744231092045e-14,TRUE,"kemmeren"
+"A4 vs surface_all tcaCLR - co-membership",17.6368066563079,17.6368066563079,1e-09,4.9737991503207e-14,TRUE,"kemmeren"
+"A2 vs surface_all T+0.00 - co-membership",15.9963835863848,15.9963835863848,1e-09,1.59872115546023e-14,TRUE,"kemmeren"

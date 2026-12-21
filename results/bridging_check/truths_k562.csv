@@ -1,0 +1,2 @@
+"dataset","genes","tf_truth","tf_n_regulator_blocks","tf_n_regulators_with_known_target","tf_n_pairs","tf_n_pos","comembership_truth","co_n_groups","co_n_pairs","co_n_pos","co_max_groups_per_positive_pair","co_max_groups_per_gene","complexes_truth","cx_n_pairs","cx_n_pos"
+"k562",5671,"DoRothEA A-B",150,146,296325,4368,"DoRothEA A-B regulons",105,2797795,512093,19,41,"CORUM complexes",2552670,33840

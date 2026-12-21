@@ -1,0 +1,2 @@
+"dataset","genes","tf_truth","tf_n_regulator_blocks","tf_n_regulators_with_known_target","tf_n_pairs","tf_n_pos","comembership_truth","co_n_groups","co_n_pairs","co_n_pos","co_max_groups_per_positive_pair","co_max_groups_per_gene"
+"kemmeren",6169,"DREAM5 network 4 gold standard",114,114,214263,3791,"CYC2008 complexes",213,875781,10308,4,5

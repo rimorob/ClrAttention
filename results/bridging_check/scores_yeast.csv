@@ -1,0 +1,10 @@
+"dataset","arm","arm_label","tf_gene_aupr_over_base","comembership_aupr_over_base","complexes_aupr_over_base","Q"
+"yeast","A1","Primary: unit temperature, unclipped read-out",1.40986381370448,22.4015356097884,NA,31.583114427653
+"yeast","A2","Unit temperature, clipped read-out",1.40476945035854,22.4165743555575,NA,31.4901188363779
+"yeast","A3","CLR (2007 reference)",1.25167696816155,18.0628549995749,NA,22.6088595822096
+"yeast","A4","Registered local attention",1.43529980052553,21.73932600063,NA,31.2024502722636
+"yeast","A5","Local attention, symmetrised-log read-out",1.40486555973362,20.211480389061,NA,28.3944127098234
+"yeast","FLAT50","Flat attention over the top 50 partners",1.39581331441279,23.4063930068704,NA,32.6709550013681
+"yeast","UNIT_SYMLOG","Unit temperature, symmetrised-log read-out",1.45585686600507,21.533345333501,NA,31.3494686518356
+"yeast","SCALE_M1","Scale check: log2 temperature -1, unclipped",1.35181000661227,20.1821385156745,NA,27.2824168003238
+"yeast","SCALE_P1","Scale check: log2 temperature +1, unclipped",1.44116767691097,23.3076748893115,NA,33.5902676744252

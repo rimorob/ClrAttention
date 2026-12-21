@@ -1,0 +1,9 @@
+[21:05:24] HepG2 DoRothEA A-B co-membership built: 125 regulons, 2961 genes in them 
+[21:05:24] restricted TF-to-gene 467727 pairs (6377 positive, 179 regulators, 2703 known genes); co-membership 4382280 pairs (823232 positive); complexes (complexes_main) 2079772 pairs (17417 positive) 
+[21:05:28] hepg2: 9622 genes, mode smoke; TF-to-gene (DoRothEA A-B) 467727 pairs, 6377 positive, 179 regulator blocks; co-membership (DoRothEA A-B regulons) 4382280 pairs, 823232 positive, 125 groups; rebuilt group pair table = stored table 
+[21:08:33] A1           TF-to-gene 1.384806 co-membership 1.131985 complexes 8.440850 
+[21:08:35] A2           TF-to-gene 1.395399 co-membership 1.129103 complexes 8.407461 
+[21:08:53] UNIT_SYMLOG  TF-to-gene 1.296189 co-membership 1.175273 complexes 8.319706 
+[21:08:54] unit temperature done (peak RSS 8.1 GB) 
+[21:08:54] GATE PASSED: 9 checks, max abs diff 4.88e-15 
+[21:08:54] smoke done: 253 s, peak RSS 8.14 GB 

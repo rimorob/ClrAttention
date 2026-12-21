@@ -1,0 +1,7 @@
+[21:02:47] yeast: 5950 genes, mode smoke; TF-to-gene (DREAM5 network 4 gold standard) 220761 pairs, 3935 positive, 114 regulator blocks; co-membership (Complex Portal yeast complexes (merged)) 1282352 pairs, 13438 positive, 262 groups; rebuilt group pair table = stored table 
+[21:03:42] A1           TF-to-gene 1.409864 co-membership 22.401536 
+[21:03:42] A2           TF-to-gene 1.404769 co-membership 22.416574 
+[21:03:49] UNIT_SYMLOG  TF-to-gene 1.455857 co-membership 21.533345 
+[21:03:49] unit temperature done (peak RSS 3.5 GB) 
+[21:03:49] GATE PASSED: 1 checks, max abs diff 3.55e-14 
+[21:03:49] smoke done: 76 s, peak RSS 3.55 GB 

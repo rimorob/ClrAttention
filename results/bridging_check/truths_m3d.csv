@@ -1,0 +1,2 @@
+"dataset","genes","tf_truth","tf_n_regulator_blocks","tf_n_regulators_with_known_target","tf_n_pairs","tf_n_pos","comembership_truth","co_n_groups","co_n_pairs","co_n_pos","co_max_groups_per_positive_pair","co_max_groups_per_gene"
+"m3d",4297,"RegulonDB strong and confirmed",199,198,391035,3971,"RegulonDB regulons (strong, confirmed), same-operon pairs removed",155,1762067,166112,9,19

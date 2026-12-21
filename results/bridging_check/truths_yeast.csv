@@ -1,0 +1,2 @@
+"dataset","genes","tf_truth","tf_n_regulator_blocks","tf_n_regulators_with_known_target","tf_n_pairs","tf_n_pos","comembership_truth","co_n_groups","co_n_pairs","co_n_pos","co_max_groups_per_positive_pair","co_max_groups_per_gene"
+"yeast",5950,"DREAM5 network 4 gold standard",114,114,220761,3935,"Complex Portal yeast complexes (merged)",262,1282352,13438,5,5

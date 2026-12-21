@@ -99,3 +99,7 @@ Step 3.10 (E17, E18), 3 Nov 2026. The fine-tuned state dicts (14 scPRINT at 74 M
 ## Resolution-dial pilots (20 Dec 2026)
 
 `results/dial_pilots/cache/` 76 MB (per-replicate and per-control caches of the pilots; git-ignored; deletable once `pilot2_replicates.csv`, `pilot3_null.csv` and the pilot 4 tables are archived).
+
+## Bridging check (20 Dec 2026)
+
+`results/bridging_check/cache_*.rds` 854 MB in total (pair scores of the nine arms on the pairs of the two evaluation axes, plus the truth-group structure, per dataset; git-ignored; deletable once `bootstrap_summary.csv`, `tests.csv`, `mdd.csv`, `boot_*.rds` and the figure are archived; rebuildable by `analysis/bridging_check/bc_run.R`). `boot_*.rds` (per-replicate ratios, small) are kept.

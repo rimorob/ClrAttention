@@ -1,0 +1,3 @@
+"set","smallest_mdd_log","median_halfwidth_log","median_expected_halfwidth_log_N25","median_expected_halfwidth_log_N50","median_expected_halfwidth_log_N100","median_expected_halfwidth_log_N200"
+"bridge (yeast, Kemmeren)",0.0221866605166773,0.147815128959419,0.315646739746764,0.223195950134362,0.157823369873382,0.111597975067181
+"all six",0.0153027063400564,0.0641726756417454,0.175382115167954,0.1240138829341,0.087691057583977,0.0620069414670501

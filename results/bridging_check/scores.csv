@@ -1,0 +1,55 @@
+"dataset","arm","arm_label","tf_gene_aupr_over_base","comembership_aupr_over_base","complexes_aupr_over_base","Q"
+"yeast","A1","Primary: unit temperature, unclipped read-out",1.40986381370448,22.4015356097884,NA,31.583114427653
+"yeast","A2","Unit temperature, clipped read-out",1.40476945035854,22.4165743555575,NA,31.4901188363779
+"yeast","A3","CLR (2007 reference)",1.25167696816155,18.0628549995749,NA,22.6088595822096
+"yeast","A4","Registered local attention",1.43529980052553,21.73932600063,NA,31.2024502722636
+"yeast","A5","Local attention, symmetrised-log read-out",1.40486555973362,20.211480389061,NA,28.3944127098234
+"yeast","FLAT50","Flat attention over the top 50 partners",1.39581331441279,23.4063930068704,NA,32.6709550013681
+"yeast","UNIT_SYMLOG","Unit temperature, symmetrised-log read-out",1.45585686600507,21.533345333501,NA,31.3494686518356
+"yeast","SCALE_M1","Scale check: log2 temperature -1, unclipped",1.35181000661227,20.1821385156745,NA,27.2824168003238
+"yeast","SCALE_P1","Scale check: log2 temperature +1, unclipped",1.44116767691097,23.3076748893115,NA,33.5902676744252
+"kemmeren","A1","Primary: unit temperature, unclipped read-out",1.69470070578202,15.9927410147618,NA,27.1029094851059
+"kemmeren","A2","Unit temperature, clipped read-out",1.70143139122453,15.9963835863848,NA,27.2167491799439
+"kemmeren","A3","CLR (2007 reference)",1.49984213277288,10.2859310161981,NA,15.4272727128892
+"kemmeren","A4","Registered local attention",1.8028225782032,17.6368066563079,NA,31.7960332473963
+"kemmeren","A5","Local attention, symmetrised-log read-out",1.82746771870753,19.978413098193,NA,36.5099050079514
+"kemmeren","FLAT50","Flat attention over the top 50 partners",1.62756936870456,18.6131736682658,NA,30.2942313168477
+"kemmeren","UNIT_SYMLOG","Unit temperature, symmetrised-log read-out",1.74532623022785,10.2849998900917,NA,17.9506800860676
+"kemmeren","SCALE_M1","Scale check: log2 temperature -1, unclipped",1.65336830438298,13.7121122580758,NA,22.6711717936439
+"kemmeren","SCALE_P1","Scale check: log2 temperature +1, unclipped",1.7013861380711,18.0713128500092,NA,30.7462811797519
+"m3d","A1","Primary: unit temperature, unclipped read-out",4.93744698246739,1.62987050210978,NA,8.04739919245456
+"m3d","A2","Unit temperature, clipped read-out",4.94666384005648,1.6141587430375,NA,7.98470068629461
+"m3d","A3","CLR (2007 reference)",4.70366460217888,1.44127229041345,NA,6.77926145451901
+"m3d","A4","Registered local attention",4.16469553518129,1.72077799557486,NA,7.16651643520884
+"m3d","A5","Local attention, symmetrised-log read-out",4.50909202841672,1.73265897501348,NA,7.81271877219795
+"m3d","FLAT50","Flat attention over the top 50 partners",2.71899407283351,1.59584367415325,NA,4.33908949119154
+"m3d","UNIT_SYMLOG","Unit temperature, symmetrised-log read-out",4.88865698919108,1.36348905002231,NA,6.66563027407708
+"m3d","SCALE_M1","Scale check: log2 temperature -1, unclipped",5.0470445586127,1.56333799930363,NA,7.89023654265785
+"m3d","SCALE_P1","Scale check: log2 temperature +1, unclipped",4.33887543197966,1.68761177679547,NA,7.32233727705741
+"ecomac","A1","Primary: unit temperature, unclipped read-out",4.47722292624454,1.61256524033738,NA,7.21981406410356
+"ecomac","A2","Unit temperature, clipped read-out",4.46128983662501,1.58739792643134,NA,7.08184223586775
+"ecomac","A3","CLR (2007 reference)",3.71391235859684,1.38684643826121,NA,5.1506261265343
+"ecomac","A4","Registered local attention",4.06391995367161,1.71829071404973,NA,6.98299591903536
+"ecomac","A5","Local attention, symmetrised-log read-out",4.30347673342513,1.74246956762212,NA,7.49867724296314
+"ecomac","FLAT50","Flat attention over the top 50 partners",2.45822593598115,1.5497559316202,NA,3.80965022554941
+"ecomac","UNIT_SYMLOG","Unit temperature, symmetrised-log read-out",3.87001627391645,1.29377984699809,NA,5.00694906274773
+"ecomac","SCALE_M1","Scale check: log2 temperature -1, unclipped",4.39862502970276,1.55681453193017,NA,6.84784336675301
+"ecomac","SCALE_P1","Scale check: log2 temperature +1, unclipped",4.30815840888814,1.65882904360147,NA,7.14649829309955
+"k562","A1","Primary: unit temperature, unclipped read-out",1.46302989549269,1.12284874547251,8.16263413041116,1.64276128274274
+"k562","A2","Unit temperature, clipped read-out",1.43647854760571,1.10389371827501,8.12260424733466,1.58571964513876
+"k562","A3","CLR (2007 reference)",1.20016616104616,1.05963556980624,6.39023752150927,1.27173875392232
+"k562","A4","Registered local attention",1.41279726031538,1.11240804381221,7.95333842207289,1.57160703665068
+"k562","A5","Local attention, symmetrised-log read-out",1.41054902104561,1.14387369869053,7.3770339657665,1.61348992588776
+"k562","FLAT50","Flat attention over the top 50 partners",1.23334401201725,1.090309753747,9.16685194447068,1.34472700602787
+"k562","UNIT_SYMLOG","Unit temperature, symmetrised-log read-out",1.42723765492155,1.14172445026564,8.18679290196327,1.62951212696372
+"k562","SCALE_M1","Scale check: log2 temperature -1, unclipped",1.41815219500739,1.11796811072159,7.79937181532675,1.58544893016808
+"k562","SCALE_P1","Scale check: log2 temperature +1, unclipped",1.3722400196684,1.11810389632617,8.5583381525598,1.53430691268594
+"hepg2","A1","Primary: unit temperature, unclipped read-out",1.38480593328586,1.131985396666,8.44084972247969,1.56758009369602
+"hepg2","A2","Unit temperature, clipped read-out",1.39539940021715,1.12910311967991,8.40746123235737,1.57554981598465
+"hepg2","A3","CLR (2007 reference)",1.26735137369328,1.14203602382766,6.94715529071137,1.4473609236052
+"hepg2","A4","Registered local attention",1.31075041497301,1.14209606581391,7.98846556319054,1.49700289220463
+"hepg2","A5","Local attention, symmetrised-log read-out",1.30204407051027,1.17306003755466,7.38882390625368,1.52737586625059
+"hepg2","FLAT50","Flat attention over the top 50 partners",1.30689816077529,1.13605081724384,6.59918337086787,1.48470272360325
+"hepg2","UNIT_SYMLOG","Unit temperature, symmetrised-log read-out",1.29618869768804,1.17527277830836,8.31970581486009,1.52337529194371
+"hepg2","SCALE_M1","Scale check: log2 temperature -1, unclipped",1.29817509277152,1.12699268032366,8.45301615868036,1.463033827332
+"hepg2","SCALE_P1","Scale check: log2 temperature +1, unclipped",1.39493981868319,1.13605211985268,7.86959650765944,1.58472433808194

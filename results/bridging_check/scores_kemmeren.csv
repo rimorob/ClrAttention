@@ -1,0 +1,10 @@
+"dataset","arm","arm_label","tf_gene_aupr_over_base","comembership_aupr_over_base","complexes_aupr_over_base","Q"
+"kemmeren","A1","Primary: unit temperature, unclipped read-out",1.69470070578202,15.9927410147618,NA,27.1029094851059
+"kemmeren","A2","Unit temperature, clipped read-out",1.70143139122453,15.9963835863848,NA,27.2167491799439
+"kemmeren","A3","CLR (2007 reference)",1.49984213277288,10.2859310161981,NA,15.4272727128892
+"kemmeren","A4","Registered local attention",1.8028225782032,17.6368066563079,NA,31.7960332473963
+"kemmeren","A5","Local attention, symmetrised-log read-out",1.82746771870753,19.978413098193,NA,36.5099050079514
+"kemmeren","FLAT50","Flat attention over the top 50 partners",1.62756936870456,18.6131736682658,NA,30.2942313168477
+"kemmeren","UNIT_SYMLOG","Unit temperature, symmetrised-log read-out",1.74532623022785,10.2849998900917,NA,17.9506800860676
+"kemmeren","SCALE_M1","Scale check: log2 temperature -1, unclipped",1.65336830438298,13.7121122580758,NA,22.6711717936439
+"kemmeren","SCALE_P1","Scale check: log2 temperature +1, unclipped",1.7013861380711,18.0713128500092,NA,30.7462811797519

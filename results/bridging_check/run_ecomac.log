@@ -1,0 +1,17 @@
+[21:09:35] ecomac: 4189 genes, mode full; TF-to-gene (RegulonDB strong and confirmed) 376861 pairs, 3879 positive, 197 regulator blocks; co-membership (RegulonDB regulons (strong, confirmed), same-operon pairs removed) 1673101 pairs, 157159 positive, 149 groups; rebuilt group pair table = stored table 
+[21:10:38] A3           TF-to-gene 3.713912 co-membership 1.386846 
+[21:10:53] A4           TF-to-gene 4.063920 co-membership 1.718291 
+[21:10:57] A5           TF-to-gene 4.303477 co-membership 1.742470 
+[21:10:58] local done (peak RSS 2.9 GB) 
+[21:11:03] FLAT50       TF-to-gene 2.458226 co-membership 1.549756 
+[21:11:04] flat-50 done (peak RSS 2.9 GB) 
+[21:11:10] A1           TF-to-gene 4.477223 co-membership 1.612565 
+[21:11:11] A2           TF-to-gene 4.461290 co-membership 1.587398 
+[21:11:17] UNIT_SYMLOG  TF-to-gene 3.870016 co-membership 1.293780 
+[21:11:18] unit temperature done (peak RSS 2.9 GB) 
+[21:11:24] SCALE_M1     TF-to-gene 4.398625 co-membership 1.556815 
+[21:11:26] SCALE_M1 done (peak RSS 2.9 GB) 
+[21:11:32] SCALE_P1     TF-to-gene 4.308158 co-membership 1.658829 
+[21:11:34] SCALE_P1 done (peak RSS 2.9 GB) 
+[21:11:34] GATE PASSED: 18 checks, max abs diff 4.66e-15 
+[21:11:40] done: 170 s, peak RSS 2.91 GB 

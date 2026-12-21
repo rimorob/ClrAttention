@@ -1,0 +1,2 @@
+"dataset","genes","tf_truth","tf_n_regulator_blocks","tf_n_regulators_with_known_target","tf_n_pairs","tf_n_pos","comembership_truth","co_n_groups","co_n_pairs","co_n_pos","co_max_groups_per_positive_pair","co_max_groups_per_gene","complexes_truth","cx_n_pairs","cx_n_pos"
+"hepg2",9622,"DoRothEA A-B",179,177,467727,6377,"DoRothEA A-B regulons",125,4382280,823232,24,42,"Human complexes (armA_cp_human main set, as the global-temperature ladder)",2079772,17417
