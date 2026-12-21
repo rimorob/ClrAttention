@@ -1,0 +1,19 @@
+"dataset","kind","comparison","sizes","sign_of_median_by_size","sign_at_full_size","sign_changes_along_n","smallest_n_from_which_sign_equals_full_size_sign"
+"yeast","random","log(Q_A1 / Q_A3): primary vs CLR","50 72 104 150 269 400 536","+ + + + + + +","+",0,50
+"yeast","random","log(Q_A1 / Q_A5): primary vs symmetrised-log local","50 72 104 150 269 400 536","+ + + + + + +","+",0,50
+"yeast","blocked","log(Q_A1 / Q_A3): primary vs CLR","50 72 104 150 269 400 536","+ + + + + + +","+",0,50
+"yeast","blocked","log(Q_A1 / Q_A5): primary vs symmetrised-log local","50 72 104 150 269 400 536","+ + + + + + +","+",0,50
+"kemmeren","random","log(Q_A1 / Q_A3): primary vs CLR","50 72 104 150 269 400 800 1283","+ + + + + + + +","+",0,50
+"kemmeren","random","log(Q_A1 / Q_A5): primary vs symmetrised-log local","50 72 104 150 269 400 800 1283","+ - - - - - - -","-",1,72
+"m3d","random","log(Q_A1 / Q_A3): primary vs CLR","50 72 104 150 269 400 466","+ + + + + + +","+",0,50
+"m3d","random","log(Q_A1 / Q_A5): primary vs symmetrised-log local","50 72 104 150 269 400 466","- - - - + + +","+",1,269
+"m3d","blocked","log(Q_A1 / Q_A3): primary vs CLR","50 72 104 150 269 400 466","+ + + + + + +","+",0,50
+"m3d","blocked","log(Q_A1 / Q_A5): primary vs symmetrised-log local","50 72 104 150 269 400 466","+ + - - - + +","+",2,400
+"ecomac","random","log(Q_A1 / Q_A3): primary vs CLR","50 72 104 150 269 400 800 1500 2198","+ + + + + + + + +","+",0,50
+"ecomac","random","log(Q_A1 / Q_A5): primary vs symmetrised-log local","50 72 104 150 269 400 800 1500 2198","+ + + + - - - - -","-",1,269
+"ecomac","blocked","log(Q_A1 / Q_A3): primary vs CLR","50 72 104 150 269 400 800 1500 2198","+ + + + + + + + +","+",0,50
+"ecomac","blocked","log(Q_A1 / Q_A5): primary vs symmetrised-log local","50 72 104 150 269 400 800 1500 2198","+ + + + + - - - -","-",1,400
+"k562","random","log(Q_A1 / Q_A3): primary vs CLR","50 72 104 150 269 400 707","+ + + + + + +","+",0,50
+"k562","random","log(Q_A1 / Q_A5): primary vs symmetrised-log local","50 72 104 150 269 400 707","+ + + + + + +","+",0,50
+"hepg2","random","log(Q_A1 / Q_A3): primary vs CLR","50 72 104 150 269 400 739","+ + + + + + +","+",0,50
+"hepg2","random","log(Q_A1 / Q_A5): primary vs symmetrised-log local","50 72 104 150 269 400 739","+ + + + - - +","+",2,739

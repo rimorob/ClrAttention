@@ -1,0 +1,3 @@
+[09:45:47] m3d: 4297 genes x 466 profiles; TF-to-gene 391035 pairs (3971 positive); co-membership 1762067 pairs (166112 positive); kind full 
+[09:46:49] n=466 r=0 seed=NA: Q A1 8.047, A2 7.985, A3 6.779, A4 7.167, A5 7.813 (62 s, peak RSS 2.5 GB, const genes 0) 
+[09:46:49] done: 82 s, peak RSS 2.50 GB 

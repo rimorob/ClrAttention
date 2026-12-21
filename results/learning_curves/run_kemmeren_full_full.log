@@ -1,0 +1,3 @@
+[10:20:17] kemmeren: 6169 genes x 1283 profiles; TF-to-gene 214263 pairs (3791 positive); co-membership 875781 pairs (10308 positive); kind full 
+[10:21:59] n=1283 r=0 seed=NA: Q A1 27.103, A2 27.217, A3 15.427, A4 31.796, A5 36.510 (101 s, peak RSS 3.9 GB, const genes 0) 
+[10:21:59] done: 119 s, peak RSS 3.91 GB 

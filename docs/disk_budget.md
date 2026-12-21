@@ -103,3 +103,7 @@ Step 3.10 (E17, E18), 3 Nov 2026. The fine-tuned state dicts (14 scPRINT at 74 M
 ## Bridging check (20 Dec 2026)
 
 `results/bridging_check/cache_*.rds` 854 MB in total (pair scores of the nine arms on the pairs of the two evaluation axes, plus the truth-group structure, per dataset; git-ignored; deletable once `bootstrap_summary.csv`, `tests.csv`, `mdd.csv`, `boot_*.rds` and the figure are archived; rebuildable by `analysis/bridging_check/bc_run.R`). `boot_*.rds` (per-replicate ratios, small) are kept.
+
+## Learning curves (21 Dec 2026)
+
+No large cache. `results/learning_curves/subsets/` (596 small per-subset files, 3.6 MB with the tables and figures; git-ignored, `subset_scores.csv` force-added) and `results/learning_curves_smoke/` (32 KB, yeast smoke test; not part of the grid) are deletable once `subset_scores.csv` and the tables are archived; rebuildable by `analysis/learning_curves/lc_run.R` (about 12.8 compute hours).
