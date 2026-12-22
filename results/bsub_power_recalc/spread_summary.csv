@@ -1,0 +1,85 @@
+"contrast_label","dataset_type","kind","n_profiles","sd_profile_raw","sd_profile","effect_log"
+"local attention + symmetrised-log vs CLR 2007","growth/deletion","blocked",72,0.184753523023969,0.1878559445696,0.151780863668992
+"local attention + symmetrised-log vs local attention (registered)","growth/deletion","blocked",72,0.110747167595982,0.120441865948548,-0.0279325075234252
+"local attention + symmetrised-log vs unit temperature clipped","growth/deletion","blocked",72,0.154810196106518,0.166388369269946,-0.0541320571067543
+"unit temperature sign kept vs clipped","growth/deletion","blocked",72,0.0158762733770673,0.0172660667658695,0.00175031598866005
+"unit temperature vs CLR 2007","growth/deletion","blocked",72,0.154580688429425,0.15717644114078,0.195129984738443
+"unit temperature vs local attention (registered)","growth/deletion","blocked",72,0.0854468343885313,0.0929267664044946,0.032215185209842
+"unit temperature vs local attention + symmetrised-log","growth/deletion","blocked",72,0.152213829559123,0.163597821833711,0.0558823730954143
+"local attention + symmetrised-log vs CLR 2007","growth/deletion","random",72,0.226284287545864,0.232914033090951,0.474405107052075
+"local attention + symmetrised-log vs local attention (registered)","growth/deletion","random",72,0.131913885968225,0.135778738925175,0.0866666943884089
+"local attention + symmetrised-log vs unit temperature clipped","growth/deletion","random",72,0.157978341574199,0.162606838840318,0.126856258591207
+"unit temperature sign kept vs clipped","growth/deletion","random",72,0.011431979067062,0.0117669166498408,-0.00387649641333732
+"unit temperature vs CLR 2007","growth/deletion","random",72,0.212989088971115,0.219229307764353,0.343672352047531
+"unit temperature vs local attention (registered)","growth/deletion","random",72,0.0321515291824456,0.0330935144156091,-0.0440660606161354
+"unit temperature vs local attention + symmetrised-log","growth/deletion","random",72,0.153974914167191,0.158486117805439,-0.130732755004544
+"local attention + symmetrised-log vs CLR 2007","pseudobulk perturbation","random",72,0.0419677662006666,0.0442287068119152,0.0304009045405241
+"local attention + symmetrised-log vs local attention (registered)","pseudobulk perturbation","random",72,0.0400555777934592,0.0422227506560427,-0.0248342037191938
+"local attention + symmetrised-log vs unit temperature clipped","pseudobulk perturbation","random",72,0.0496966780270128,0.0523858504173753,-0.0223561051664314
+"unit temperature sign kept vs clipped","pseudobulk perturbation","random",72,0.0168859583265913,0.0177900236091859,0.00133628056865033
+"unit temperature vs CLR 2007","pseudobulk perturbation","random",72,0.0659251856824014,0.0694681062114397,0.0540932902756059
+"unit temperature vs local attention (registered)","pseudobulk perturbation","random",72,0.0273128217054696,0.0287804408953717,-0.00114181798411209
+"unit temperature vs local attention + symmetrised-log","pseudobulk perturbation","random",72,0.048844131737071,0.0514836164748141,0.0236923857350818
+"local attention + symmetrised-log vs CLR 2007","growth/deletion","blocked",104,0.130877615360216,0.1340882981561,0.220428489590123
+"local attention + symmetrised-log vs local attention (registered)","growth/deletion","blocked",104,0.105280040209511,0.107862764634313,0.00863802376466549
+"local attention + symmetrised-log vs unit temperature clipped","growth/deletion","blocked",104,0.101805854126128,0.104303350000143,-0.0573896324224099
+"unit temperature sign kept vs clipped","growth/deletion","blocked",104,0.0127547220886876,0.0142072990385989,0.00766457312972335
+"unit temperature vs CLR 2007","growth/deletion","blocked",104,0.0990555641212477,0.101485590025107,0.220968017001011
+"unit temperature vs local attention (registered)","growth/deletion","blocked",104,0.0479554156013335,0.0544097001081636,0.0736922293167988
+"unit temperature vs local attention + symmetrised-log","growth/deletion","blocked",104,0.102621325381874,0.105138826353966,0.0650542055521333
+"local attention + symmetrised-log vs CLR 2007","growth/deletion","random",104,0.153880649759925,0.16052417149164,0.40564383195943
+"local attention + symmetrised-log vs local attention (registered)","growth/deletion","random",104,0.118053964354883,0.123150733044971,0.0292919070153403
+"local attention + symmetrised-log vs unit temperature clipped","growth/deletion","random",104,0.105562189184691,0.110119647831961,0.032314238015859
+"unit temperature sign kept vs clipped","growth/deletion","random",104,0.0100363624307078,0.0104696644216979,0.00234365734863751
+"unit temperature vs CLR 2007","growth/deletion","random",104,0.121299412860976,0.126536297983593,0.375673251292208
+"unit temperature vs local attention (registered)","growth/deletion","random",104,0.0696312509647313,0.0726374556416186,-0.000678673651881123
+"unit temperature vs local attention + symmetrised-log","growth/deletion","random",104,0.109047873095569,0.113755819909143,-0.0299705806672215
+"local attention + symmetrised-log vs CLR 2007","pseudobulk perturbation","random",104,0.0412226704474898,0.0445459552511185,0.00400387145594595
+"local attention + symmetrised-log vs local attention (registered)","pseudobulk perturbation","random",104,0.0361025204052976,0.0389839331036906,-0.0237993611043361
+"local attention + symmetrised-log vs unit temperature clipped","pseudobulk perturbation","random",104,0.0367710928501554,0.0397235609713721,-0.026706202330001
+"unit temperature sign kept vs clipped","pseudobulk perturbation","random",104,0.0210930749928845,0.0227957602764965,0.00645227867622554
+"unit temperature vs CLR 2007","pseudobulk perturbation","random",104,0.0657366376972333,0.0710257767455578,0.0371623524621725
+"unit temperature vs local attention (registered)","pseudobulk perturbation","random",104,0.0280378819576435,0.0303027531933613,0.00935911990189044
+"unit temperature vs local attention + symmetrised-log","pseudobulk perturbation","random",104,0.0404069980927675,0.0436530553964163,0.0331584810062266
+"local attention + symmetrised-log vs CLR 2007","growth/deletion","blocked",150,0.0829772924227653,0.100764760406039,0.246678414153152
+"local attention + symmetrised-log vs local attention (registered)","growth/deletion","blocked",150,0.128911632563451,0.133549103293176,-0.0374389526393635
+"local attention + symmetrised-log vs unit temperature clipped","growth/deletion","blocked",150,0.105453415662364,0.124265162969289,-0.0777575139192201
+"unit temperature sign kept vs clipped","growth/deletion","blocked",150,0.0101589346732654,0.0119711785989902,0.00305800928172317
+"unit temperature vs CLR 2007","growth/deletion","blocked",150,0.113585687728058,0.133848144300018,0.252279864450463
+"unit temperature vs local attention (registered)","growth/deletion","blocked",150,0.0633680530613029,0.0656476572011918,0.0419620776012004
+"unit temperature vs local attention + symmetrised-log","growth/deletion","blocked",150,0.108555952294336,0.127921158536322,0.0794010302405639
+"local attention + symmetrised-log vs CLR 2007","growth/deletion","random",150,0.150412056042167,0.16005933975592,0.555791489817857
+"local attention + symmetrised-log vs local attention (registered)","growth/deletion","random",150,0.0961098305404949,0.102274222061378,0.0985487385840416
+"local attention + symmetrised-log vs unit temperature clipped","growth/deletion","random",150,0.103766699452415,0.110422195135398,0.0586163185244675
+"unit temperature sign kept vs clipped","growth/deletion","random",150,0.0118923562968872,0.0126551205209792,0.0109780647246986
+"unit temperature vs CLR 2007","growth/deletion","random",150,0.130570491546064,0.138945156514648,0.508153236018088
+"unit temperature vs local attention (registered)","growth/deletion","random",150,0.0653251886820043,0.0695150830658233,0.0509104847842727
+"unit temperature vs local attention + symmetrised-log","growth/deletion","random",150,0.10400700572986,0.110677914424923,-0.0476382537997688
+"local attention + symmetrised-log vs CLR 2007","pseudobulk perturbation","random",150,0.0453688101863906,0.0509177369364897,0.017766191649171
+"local attention + symmetrised-log vs local attention (registered)","pseudobulk perturbation","random",150,0.0376389886676868,0.0423360134289145,-0.00506993370697607
+"local attention + symmetrised-log vs unit temperature clipped","pseudobulk perturbation","random",150,0.0574490755828873,0.0646006005800182,-0.0183140952149698
+"unit temperature sign kept vs clipped","pseudobulk perturbation","random",150,0.0218418193321916,0.0245358518312398,0.00918637904222648
+"unit temperature vs CLR 2007","pseudobulk perturbation","random",150,0.0710933983022216,0.079869213377487,0.0452666659063672
+"unit temperature vs local attention (registered)","pseudobulk perturbation","random",150,0.0376620267776093,0.0422851825546337,0.0224305405502202
+"unit temperature vs local attention + symmetrised-log","pseudobulk perturbation","random",150,0.0514699325818356,0.0578648593260872,0.0275004742571962
+"local attention + symmetrised-log vs CLR 2007","growth/deletion","blocked",269,0.128003034028083,0.181362305484573,0.199632542483467
+"local attention + symmetrised-log vs local attention (registered)","growth/deletion","blocked",269,0.0655248834512075,0.0928395488400044,0.0832575481019766
+"local attention + symmetrised-log vs unit temperature clipped","growth/deletion","blocked",269,0.0682189628501224,0.0966566806342282,0.0363613564062184
+"unit temperature sign kept vs clipped","growth/deletion","blocked",269,0.010945611786301,0.0116838983769208,0.0114773171727744
+"unit temperature vs CLR 2007","growth/deletion","blocked",269,0.0784126722933049,0.108729196889414,0.296430310096589
+"unit temperature vs local attention (registered)","growth/deletion","blocked",269,0.0468804019677861,0.0664229394832615,0.057417263860718
+"unit temperature vs local attention + symmetrised-log","growth/deletion","blocked",269,0.0694589496490977,0.0984135676200731,-0.0243013843428037
+"local attention + symmetrised-log vs CLR 2007","growth/deletion","random",269,0.0921021068401444,0.103600992386883,0.708007210140426
+"local attention + symmetrised-log vs local attention (registered)","growth/deletion","random",269,0.0492611577734408,0.0554113798972386,0.162759316847374
+"local attention + symmetrised-log vs unit temperature clipped","growth/deletion","random",269,0.0461276993594265,0.0518867113263192,0.179138895377982
+"unit temperature sign kept vs clipped","growth/deletion","random",269,0.00950257057384551,0.0106889600623955,0.0139084883542688
+"unit temperature vs CLR 2007","growth/deletion","random",269,0.0785205874423056,0.0883238295074288,0.542776803116713
+"unit temperature vs local attention (registered)","growth/deletion","random",269,0.0331221805334883,0.0372574622993447,-0.00247109017633829
+"unit temperature vs local attention + symmetrised-log","growth/deletion","random",269,0.0405230216205686,0.045582293374598,-0.165230407023713
+"local attention + symmetrised-log vs CLR 2007","pseudobulk perturbation","random",269,0.0581624163368177,0.0732848955880721,0.0759167768023566
+"local attention + symmetrised-log vs local attention (registered)","pseudobulk perturbation","random",269,0.0258195705900838,0.032574855825658,0.0050793129700803
+"local attention + symmetrised-log vs unit temperature clipped","pseudobulk perturbation","random",269,0.0395208327984484,0.0499588816673596,0.0131500191154501
+"unit temperature sign kept vs clipped","pseudobulk perturbation","random",269,0.0166454988008788,0.0210295437325016,0.0133359280926154
+"unit temperature vs CLR 2007","pseudobulk perturbation","random",269,0.0571605909156565,0.0720050390159047,0.0761026857795219
+"unit temperature vs local attention (registered)","pseudobulk perturbation","random",269,0.0200262501915883,0.0253197045920061,0.0052652219472456
+"unit temperature vs local attention + symmetrised-log","pseudobulk perturbation","random",269,0.0337302634589142,0.0425957687825127,0.000185908977165306
