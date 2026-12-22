@@ -107,3 +107,7 @@ Step 3.10 (E17, E18), 3 Nov 2026. The fine-tuned state dicts (14 scPRINT at 74 M
 ## Learning curves (21 Dec 2026)
 
 No large cache. `results/learning_curves/subsets/` (596 small per-subset files, 3.6 MB with the tables and figures; git-ignored, `subset_scores.csv` force-added) and `results/learning_curves_smoke/` (32 KB, yeast smoke test; not part of the grid) are deletable once `subset_scores.csv` and the tables are archived; rebuildable by `analysis/learning_curves/lc_run.R` (about 12.8 compute hours).
+
+## Arabidopsis DAP-seq truth rule (22 Dec 2026)
+
+`data/arabidopsis/` 0.62 GB in total, gitignored, counted: `dapseq_raw/` 445 MB (Plant Cistrome peak and target-gene archives, 75 MB and 9.7 MB, plus their unpacked copy, 361 MB; SHA-256 in `SHA256SUMS`), `annotation_raw/` 31 MB (Ensembl Plants TAIR10 release 63 annotation; GEO GPL198 platform table), `geo_series_matrix/` 140 MB (31 AtGenExpress series-matrix files, used only for the duplicate-array check), `geo_meta/` 1.9 MB. **Yes**, all re-downloadable; the unpacked copy can go at once (rebuild with unzip). `results/arabidopsis_truth/` 0.4 MB (tables and the two edge lists, force-added). The 915 CEL files (size UNVERIFIED, about 4 to 8 GB) are not downloaded.

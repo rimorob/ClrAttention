@@ -1,0 +1,32 @@
+series,series_title,group,arrays,platform
+GSE39384,The AtGenExpress: Basic hormone treatment of seedlings in Arabidopsis,"hormone, chemical and genotype",72,GPL198
+GSE39385,The AtGenExpress: hormone inhibitor or other chemical treatment of seedlings in Arabidopsis,"hormone, chemical and genotype",60,GPL198
+GSE5615,"AtGenExpress: Response to bacterial-(LPS, HrpZ, Flg22) and oomycete-(NPP1) derived elicitors",pathogen and elicitor,42,GPL198
+GSE5616,AtGenExpress: Response to Phytophthora infestans,pathogen and elicitor,18,GPL198
+GSE5617,AtGenExpress: Light treatments,abiotic stress and light,48,GPL198
+GSE5620,AtGenExpress: Stress Treatments (Control plants),abiotic stress and light,36,GPL198
+GSE5621,AtGenExpress: Stress Treatments (Cold stress),abiotic stress and light,24,GPL198
+GSE5622,AtGenExpress: Stress Treatments (Osmotic stress),abiotic stress and light,24,GPL198
+GSE5623,AtGenExpress: Stress Treatments (Salt stress),abiotic stress and light,24,GPL198
+GSE5624,AtGenExpress: Stress Treatments (Drought stress),abiotic stress and light,28,GPL198
+GSE5625,AtGenExpress: Stress Treatments (Genotoxic stress),abiotic stress and light,24,GPL198
+GSE5626,AtGenExpress: Stress Treatments (UV-B stress),abiotic stress and light,28,GPL198
+GSE5627,AtGenExpress: Stress Treatments (Wounding stress),abiotic stress and light,28,GPL198
+GSE5628,AtGenExpress: Stress Treatments (Heat stress),abiotic stress and light,32,GPL198
+GSE5629,AtGenExpress: Developmental series (seedlings and whole plants),development / tissue atlas,24,GPL198
+GSE5630,AtGenExpress: Developmental series (leaves),development / tissue atlas,60,GPL198
+GSE5631,AtGenExpress: Developmental series (roots),development / tissue atlas,21,GPL198
+GSE5632,AtGenExpress: Developmental series (flowers and pollen),development / tissue atlas,66,GPL198
+GSE5633,AtGenExpress: Developmental series (shoots and stems),development / tissue atlas,42,GPL198
+GSE5634,AtGenExpress: Developmental series (siliques and seeds),development / tissue atlas,24,GPL198
+GSE5684,AtGenExpress: Pathogen Series: Response to Botrytis cinerea infection,pathogen and elicitor,12,GPL198
+GSE5685,AtGenExpress: Pathogen Series: Pseudomonas half leaf injection,pathogen and elicitor,32,GPL198
+GSE5686,AtGenExpress: Pathogen Series: Response to Erysiphe orontii infection,pathogen and elicitor,48,GPL198
+GSE5687,AtGenExpress: Different temperature treatment of seeds,abiotic stress and light,4,GPL198
+GSE5688,AtGenExpress: Response to sulfate limitation,abiotic stress and light,22,GPL198
+GSE5696,AtGenExpress: Effect of brassinosteroids in seedlings,"hormone, chemical and genotype",26,GPL198
+GSE5697,AtGenExpress: Comparison of plant hormone-related mutants,"hormone, chemical and genotype",8,GPL198
+GSE5698,AtGenExpress: Cytokinin treatment of seedlings,"hormone, chemical and genotype",12,GPL198
+GSE5699,AtGenExpress: ARR21C overexpression,"hormone, chemical and genotype",6,GPL198
+GSE5700,AtGenExpress: Effect of ABA during seed imbibition,"hormone, chemical and genotype",8,GPL198
+GSE5701,AtGenExpress: Basic hormone treatment of seeds,"hormone, chemical and genotype",12,GPL198

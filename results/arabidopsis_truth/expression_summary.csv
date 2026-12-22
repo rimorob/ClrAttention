@@ -1,0 +1,12 @@
+item,value
+series,31
+arrays (GEO samples),915
+distinct GEO samples,915
+platforms,GPL198
+probe sets in the matrix files (non-control),22746
+arrays whose deposited table has values above 1e6 or below 0 (left out of the correlation check),GSM967135
+arrays with a CEL file on GEO,915
+array pairs with identical deposited values,0
+array pairs with correlation of log2 signal above 0.999,0
+array pairs with correlation of log2 signal above 0.995,0
+highest correlation between two arrays,0.98263

@@ -1,0 +1,9 @@
+item,count
+probe sets on ATH1 (GPL198),22810
+control probe sets (AFFX),64
+probe sets with no gene,1209
+probe sets mapping to more than one gene (dropped),979
+probe sets mapping to exactly one gene,20558
+genes measured (at least one unique probe set),20349
+genes with two or more unique probe sets,205
+measured genes that are nuclear protein-coding in the annotation,20168

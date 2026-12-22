@@ -1,0 +1,50 @@
+rule,peaks,window,assignment,nonspecific_removed,regulators,known_genes,positives,pairs,base_rate,targets_median,targets_q25,targets_q75,regs_ge5,regs_ge10,regs_ge20,comembership_groups,comembership_median_size,comembership_families,meets_hard,meets_target
+published target-gene lists,published,published,published,False,345,20293,1408582,6941400,0.20292477021926414,3443.0,1756.0,5846.0,345,345,345,16,356.0,10,False,False
+top 500 | -1000 to 0 | any gene | none removed,500,-1000 to 0,any gene,False,345,10370,36827,3517965,0.010468267876456985,106.0,77.0,135.0,345,345,344,345,106.0,43,True,True
+top 500 | -1000 to 0 | any gene | shared regions removed,500,-1000 to 0,any gene,True,345,10368,36759,3517275,0.010450988336140905,106.0,77.0,135.0,345,345,344,345,106.0,43,True,True
+top 500 | -1000 to 0 | nearest gene | none removed,500,-1000 to 0,nearest gene,False,345,9767,33613,3309930,0.010155199656790325,98.0,71.0,123.0,345,345,344,345,98.0,43,True,True
+top 500 | -1000 to 0 | nearest gene | shared regions removed,500,-1000 to 0,nearest gene,True,345,9765,33546,3309240,0.010137070747361933,98.0,71.0,122.0,345,345,344,345,98.0,43,True,True
+top 500 | -2000 to +500 | any gene | none removed,500,-2000 to +500,any gene,False,345,16276,91363,5555535,0.016445400847983137,264.0,236.0,290.0,345,345,345,345,264.0,43,True,True
+top 500 | -2000 to +500 | any gene | shared regions removed,500,-2000 to +500,any gene,True,345,16275,91226,5555190,0.01642176055184431,264.0,236.0,289.0,345,345,345,345,264.0,43,True,True
+top 500 | -2000 to +500 | nearest gene | none removed,500,-2000 to +500,nearest gene,False,345,14562,72598,4964205,0.0146242953302694,213.0,192.0,227.0,345,345,345,345,213.0,43,True,True
+top 500 | -2000 to +500 | nearest gene | shared regions removed,500,-2000 to +500,nearest gene,True,345,14561,72474,4963860,0.014600331193869288,212.0,192.0,227.0,345,345,345,345,212.0,43,True,True
+top 500 | -500 to +100 | any gene | none removed,500,-500 to +100,any gene,False,345,8109,25648,2737920,0.009367695184665731,71.0,44.0,96.0,345,344,339,345,71.0,43,True,False
+top 500 | -500 to +100 | any gene | shared regions removed,500,-500 to +100,any gene,True,345,8108,25592,2737575,0.00934841967799969,71.0,44.0,96.0,345,344,339,345,71.0,43,True,False
+top 500 | -500 to +100 | nearest gene | none removed,500,-500 to +100,nearest gene,False,345,7684,23767,2591295,0.009171861945475139,67.0,41.0,90.0,345,344,338,345,67.0,43,True,False
+top 500 | -500 to +100 | nearest gene | shared regions removed,500,-500 to +100,nearest gene,True,345,7683,23713,2590950,0.009152241455836662,66.0,41.0,90.0,345,344,338,345,66.0,43,True,False
+top 1000 | -1000 to 0 | any gene | none removed,1000,-1000 to 0,any gene,False,345,14441,72404,4922460,0.014708905709746752,210.0,153.0,263.0,345,345,345,345,210.0,43,True,True
+top 1000 | -1000 to 0 | any gene | shared regions removed,1000,-1000 to 0,any gene,True,345,14440,72300,4922115,0.014688807555288733,210.0,153.0,263.0,345,345,345,345,210.0,43,True,True
+top 1000 | -1000 to 0 | nearest gene | none removed,1000,-1000 to 0,nearest gene,False,345,13804,66037,4702695,0.01404237357515212,193.0,140.0,241.0,345,345,345,345,193.0,43,True,True
+top 1000 | -1000 to 0 | nearest gene | shared regions removed,1000,-1000 to 0,nearest gene,True,345,13803,65933,4702350,0.014021287228726063,193.0,140.0,240.0,345,345,345,345,193.0,43,True,True
+top 1000 | -2000 to +500 | any gene | none removed,1000,-2000 to +500,any gene,False,345,18933,177829,6472200,0.027475819659466643,518.0,470.0,568.0,345,345,345,139,455.0,32,True,False
+top 1000 | -2000 to +500 | any gene | shared regions removed,1000,-2000 to +500,any gene,True,345,18932,177592,6471855,0.02744066422996189,518.0,470.0,566.0,345,345,345,139,455.0,32,True,False
+top 1000 | -2000 to +500 | nearest gene | none removed,1000,-2000 to +500,nearest gene,False,345,17859,141165,6101670,0.023135469469833667,415.0,377.0,450.0,345,345,345,324,410.0,41,True,True
+top 1000 | -2000 to +500 | nearest gene | shared regions removed,1000,-2000 to +500,nearest gene,True,345,17858,140947,6101325,0.023101047723240443,415.0,377.0,449.0,345,345,345,327,411.0,41,True,True
+top 1000 | -500 to +100 | any gene | none removed,1000,-500 to +100,any gene,False,345,12066,50541,4103085,0.012317804773725136,140.0,92.0,192.0,345,345,344,345,140.0,43,True,True
+top 1000 | -500 to +100 | any gene | shared regions removed,1000,-500 to +100,any gene,True,345,12065,50455,4102740,0.012297878978438799,139.0,92.0,192.0,345,345,344,345,139.0,43,True,True
+top 1000 | -500 to +100 | nearest gene | none removed,1000,-500 to +100,nearest gene,False,345,11534,46759,3919545,0.011929701023970894,130.0,87.0,177.0,345,345,344,345,130.0,43,True,True
+top 1000 | -500 to +100 | nearest gene | shared regions removed,1000,-500 to +100,nearest gene,True,345,11533,46675,3919200,0.011909318228209839,129.0,87.0,177.0,345,345,344,345,129.0,43,True,True
+top 2000 | -1000 to 0 | any gene | none removed,2000,-1000 to 0,any gene,False,345,17687,135554,6042330,0.0224340610327473,393.0,290.0,508.0,345,345,345,250,336.0,36,True,True
+top 2000 | -1000 to 0 | any gene | shared regions removed,2000,-1000 to 0,any gene,True,345,17686,135387,6041985,0.022407702104523596,391.0,289.0,507.0,345,345,345,250,335.0,36,True,True
+top 2000 | -1000 to 0 | nearest gene | none removed,2000,-1000 to 0,nearest gene,False,345,17206,123794,5876385,0.021066352868302538,358.0,265.0,463.0,345,345,345,290,326.0,37,True,True
+top 2000 | -1000 to 0 | nearest gene | shared regions removed,2000,-1000 to 0,nearest gene,True,345,17205,123632,5876040,0.021040020149624576,358.0,265.0,462.0,345,345,345,290,325.5,37,True,True
+top 2000 | -2000 to +500 | any gene | none removed,2000,-2000 to +500,any gene,False,345,19902,328430,6806505,0.04825237034278238,992.0,895.0,1095.0,345,345,345,32,393.5,16,True,False
+top 2000 | -2000 to +500 | any gene | shared regions removed,2000,-2000 to +500,any gene,True,345,19902,328081,6806505,0.0482010958634424,991.0,891.0,1095.0,345,345,345,32,393.5,16,True,False
+top 2000 | -2000 to +500 | nearest gene | none removed,2000,-2000 to +500,nearest gene,False,345,19520,261669,6674715,0.039203022151507595,805.0,727.0,875.0,345,345,345,43,335.0,20,True,False
+top 2000 | -2000 to +500 | nearest gene | shared regions removed,2000,-2000 to +500,nearest gene,True,345,19520,261358,6674715,0.03915642840181191,804.0,726.0,874.0,345,345,345,43,333.0,20,True,False
+top 2000 | -500 to +100 | any gene | none removed,2000,-500 to +100,any gene,False,345,15837,94195,5404080,0.017430348921555566,258.0,181.0,362.0,345,345,344,334,250.5,41,True,True
+top 2000 | -500 to +100 | any gene | shared regions removed,2000,-500 to +100,any gene,True,345,15836,94067,5403735,0.017407774437495548,258.0,181.0,361.0,345,345,344,334,250.0,41,True,True
+top 2000 | -500 to +100 | nearest gene | none removed,2000,-500 to +100,nearest gene,False,345,15368,87412,5242275,0.016674440009347088,239.0,168.0,334.0,345,345,344,337,238.0,42,True,True
+top 2000 | -500 to +100 | nearest gene | shared regions removed,2000,-500 to +100,nearest gene,True,345,15367,87292,5241930,0.016652645113536427,239.0,168.0,333.0,345,345,344,337,238.0,42,True,True
+top all | -1000 to 0 | any gene | none removed,all,-1000 to 0,any gene,False,345,20029,554936,6850320,0.0810087703932079,1160.0,550.0,2283.0,345,345,345,75,215.0,26,True,False
+top all | -1000 to 0 | any gene | shared regions removed,all,-1000 to 0,any gene,True,345,20028,554618,6849975,0.08096642688476965,1157.0,550.0,2281.0,345,345,345,75,215.0,26,True,False
+top all | -1000 to 0 | nearest gene | none removed,all,-1000 to 0,nearest gene,False,345,20008,510726,6843075,0.07463399129777183,1065.0,496.0,2083.0,345,345,345,87,222.0,28,True,False
+top all | -1000 to 0 | nearest gene | shared regions removed,all,-1000 to 0,nearest gene,True,345,20007,510421,6842730,0.07459318137643893,1065.0,494.0,2083.0,345,345,345,87,221.0,28,True,False
+top all | -2000 to +500 | any gene | none removed,all,-2000 to +500,any gene,False,345,20122,1171280,6882405,0.17018469561149047,2841.0,1369.0,4732.0,345,345,345,32,393.5,16,False,False
+top all | -2000 to +500 | any gene | shared regions removed,all,-2000 to +500,any gene,True,345,20122,1170790,6882405,0.17011349956882804,2839.0,1366.0,4732.0,345,345,345,32,393.5,16,False,False
+top all | -2000 to +500 | nearest gene | none removed,all,-2000 to +500,nearest gene,False,345,20111,959111,6878610,0.13943383910412133,2323.0,1100.0,3873.0,345,345,345,43,335.0,20,False,False
+top all | -2000 to +500 | nearest gene | shared regions removed,all,-2000 to +500,nearest gene,True,345,20111,958687,6878610,0.1393721987436415,2321.0,1100.0,3870.0,345,345,345,43,333.0,20,False,False
+top all | -500 to +100 | any gene | none removed,all,-500 to +100,any gene,False,345,19951,381880,6823410,0.055966151821449976,782.0,374.0,1516.0,345,345,344,119,261.0,28,True,False
+top all | -500 to +100 | any gene | shared regions removed,all,-500 to +100,any gene,True,345,19951,381663,6823410,0.05593434954077214,781.0,373.0,1513.0,345,345,344,119,259.0,28,True,False
+top all | -500 to +100 | nearest gene | none removed,all,-500 to +100,nearest gene,False,345,19893,357866,6803400,0.052601052414968985,735.0,345.0,1438.0,345,345,344,130,270.5,28,True,False
+top all | -500 to +100 | nearest gene | shared regions removed,all,-500 to +100,nearest gene,True,345,19893,357671,6803400,0.05257239027545051,734.0,345.0,1438.0,345,345,344,130,270.0,28,True,False
