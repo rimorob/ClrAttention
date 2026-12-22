@@ -1,14 +1,14 @@
 # Pre-registration for the held-out B. subtilis test: DRAFT (not frozen)
 
-Status: DRAFT. Not frozen. Nothing here is binding until the PI has decided the items in section 13 and the freeze entry (section 4, 12) has been completed and committed before any B. subtilis data are opened. Power numbers come from `docs/plans/bsub_power_audit.md`; fixed arms and noise levels come from `docs/plans/bridging_check_plan.md` and `results/bridging_check/`.
+Status: DRAFT. Not frozen. Nothing here is binding until the PI has decided the items in section 13 and the freeze entry (section 4, 12) has been completed and committed before any B. subtilis data are opened. Power numbers come from `docs/plans/bsub_power_audit_addendum.md` (which supersedes the power section of `docs/plans/bsub_power_audit.md`); fixed arms and noise levels come from `docs/plans/bridging_check_plan.md` and `results/bridging_check/`.
 
 ## 1. Purpose and claim
 
 Purpose: test, on one organism and one truth that were never used to choose or tune anything, whether two fixed arms of the attention method rank genes more accurately than the 2007 context likelihood of relatedness (CLR), and whether any other fixed arm beats them.
 
 Co-primary arms (both must be reported, neither is dropped after the result):
-- A1: unit temperature (global softmax temperature 1, top 50 partners cap, lazy walk of 9 steps), unclipped read-out.
-- A5: registered local attention (10 effective partners per gene, cap 50), symmetrised-log read-out.
+- Unit temperature, sign kept: global softmax temperature 1, top 50 partners cap, lazy walk of 9 steps, unclipped read-out.
+- Local attention + symmetrised-log: registered local attention (10 effective partners per gene, cap 50), symmetrised-log read-out.
 
 Claim to be tested for each primary: (a) it scores higher than CLR 2007, and (b) no fixed comparator scores significantly higher than it. The claim is about one organism. It is not a claim of "within 5 percent of the best arm", which one dataset of about 100 regulators cannot resolve (section 9).
 
@@ -36,11 +36,11 @@ Items marked **[PI]** are open. Each must be filled before freezing.
 
 | Arm | Attention | Read-out |
 |---|---|---|
-| A1 (primary) | unit temperature: global softmax temperature 1, top 50 cap, lazy walk 9 steps | unclipped: row z of log P^9, Stouffer (z_ij + z_ji) / sqrt(2) |
-| A5 (primary) | registered local attention: 10 effective partners per gene, cap 50 | symmetrised-log read-out |
-| A2 (comparator) | as A1 | clipped = the registered read-out |
-| A4 (comparator) | as A5 | registered read-out |
-| A3 (comparator) | CLR 2007 | as in the 2007 method (Euclidean-only in the paper) |
+| unit temperature (sign kept) (primary) | global softmax temperature 1, top 50 cap, lazy walk 9 steps | unclipped: row z of log P^9, Stouffer (z_ij + z_ji) / sqrt(2) |
+| local attention + symmetrised-log (primary) | registered local attention: 10 effective partners per gene, cap 50 | symmetrised-log read-out |
+| unit temperature, clipped (comparator) | as unit temperature, sign kept | clipped = the registered read-out |
+| local attention (registered) (comparator) | as local attention + symmetrised-log | registered read-out |
+| CLR 2007 (comparator) | none | as in the 2007 method (Euclidean-only in the paper) |
 
 Code commit hash for each arm and for the scoring and bootstrap code: **to be inserted at freeze** (analysis code `analysis/bridging_check/` is the starting point; any B. subtilis-specific data-loading code is committed before opening the data). The random seed for the bootstrap, B = 1000, is also entered at freeze. No constant of any arm is changed for B. subtilis (including the temperature, the cap, the number of partners, the walk length).
 
@@ -48,50 +48,62 @@ Code commit hash for each arm and for the scoring and bootstrap code: **to be in
 
 Q = (TF-to-gene area under the precision-recall curve divided by its value for a random ranking) times (co-membership area under the precision-recall curve divided by its value for a random ranking). The two factors are the two axes and are always reported separately as well. Random baselines are the positive rates in the evaluation universe of section 3.
 
-Q_best is the maximum of Q over A1 to A5, recomputed in every bootstrap replicate. Regret of arm X = 1 - Q_X / Q_best. Regret is reported as a continuous number with its 95 percent interval; it is not thresholded.
+Q_best is the maximum of Q over the five arms, recomputed in every bootstrap replicate. Regret of arm X = 1 - Q_X / Q_best. Regret is reported as a continuous number with its 95 percent interval; it is not thresholded.
 
 ## 6. Statistics and decision rules
 
-Resampling: paired regulator-block bootstrap, B = 1000, the same resample for every arm. Blocks are whole regulators for the TF-to-gene axis and whole truth groups (regulons) for the co-membership axis. Scores are computed once on the full gene set; the bootstrap resamples the evaluation blocks only (it measures how results depend on which regulators are labelled, not noise from the expression profiles; section 9).
+Noise and variance. Two sources of noise are measured and their variances added (independence assumed, `docs/plans/bsub_power_audit_addendum.md` section 2):
+- Regulator noise: paired regulator-block bootstrap, B = 1000, the same resample for every arm. Blocks are whole regulators for the TF-to-gene axis and whole truth groups (regulons) for the co-membership axis.
+- Profile noise: R = 100 random subsets containing half of the conditions (whole studies or laboratories where the metadata allow), all five arms recomputed with identical code against the same truth. The sample variance of each tested contrast across subsets is used as the profile variance of the full compendium (the variance of half-size subsets of a compendium equals that of the full compendium when variance scales as 1/n; the addendum's finite-pool correction is the same identity).
+The variance of a tested contrast is the sum of the two. Point estimates are computed once on the full gene set and all profiles. [Changed from the earlier text, which used the regulator bootstrap alone: with no true difference that rule declared a primary better than CLR in 9 to 19 percent of runs and some comparator better than a primary in 14 to 35 percent, because the observed difference also carries profile noise.]
 
-Tests (all one-sided, bootstrap p-values, as in the bridging check):
-- (a) each primary beats CLR: p for log(Q_primary / Q_CLR) <= 0.
-- (b) no comparator beats each primary: for each comparator X, p for log(Q_X / Q_primary) <= 0 (a small p means X is significantly better than the primary). Comparators for A1: A2, A4, A5. Comparators for A5: A1, A2, A4. CLR is covered by (a).
+Tests (all one-sided, normal tail of contrast divided by the combined standard error):
+- (a) each primary beats CLR 2007: log(Q_primary / Q_CLR) <= 0.
+- (b) no comparator beats each primary: for each comparator X, log(Q_X / Q_primary) <= 0 (a small p means X is significantly better than the primary). Comparators for unit temperature (sign kept): unit temperature, clipped, local attention (registered), local attention + symmetrised-log. Comparators for local attention + symmetrised-log: unit temperature (sign kept), unit temperature, clipped, local attention (registered). CLR 2007 is covered by (a).
 
-Multiplicity: Holm correction within each primary across its three comparator tests in (b). Across the two primaries, Holm over the two (a) tests, and Holm over the two per-primary smallest (b) adjusted p-values. All adjusted and unadjusted p-values are reported. Significance level 0.05. **[PI]** Because (b) is a test where non-rejection supports the claim, Holm adjustment favours the primaries; the PI should decide whether the decision rule uses the adjusted p-values (as proposed) or the unadjusted ones (stricter against the primaries).
+Multiplicity: Holm correction within each primary across its three comparator tests in (b). Across the two primaries, Holm over the two (a) tests, and Holm over the two per-primary smallest (b) adjusted p-values. All adjusted and unadjusted p-values are reported. Significance level 0.05. **[PI]** Because (b) is a test where non-rejection supports the claim, Holm adjustment favours the primaries; the PI should decide whether the decision rule uses the adjusted p-values (as proposed) or the unadjusted ones (stricter against the primaries). With the combined variance and no true difference, a comparator is declared significantly better than a primary in 1 to 2.5 percent of runs after Holm, so the adjusted rule is conservative for claims about the primaries.
 
 A non-significant (b) result means "no comparator was detectably better at the resolution of the minimum detectable difference", not "the arms are equal".
 
 ## 7. Descriptive read-outs (no decision attached)
 
-- Clipped versus unclipped read-out (A1 vs A2; A5 vs A4): pre-stated expectation, they differ by less than 3 percent per axis; no direction claimed.
+- Clipped versus unclipped read-out (unit temperature, sign kept vs clipped; local attention + symmetrised-log vs registered local attention): pre-stated expectation, they differ by less than 3 percent per axis; no direction claimed.
 - Scale check: score at log2 temperature -1 and +1 (and 0), to show where the optimum lies in this organism. Descriptive only; the temperature is not changed.
 - Human-style complex score, only if a usable complex truth exists (section 3, item 8).
 - Per-axis scores, regret and its interval, share of replicates in which each arm is best, per-regulator influence (symmetric analyses only: no regulator is removed to improve a score).
 
-## 8. Power statement (from the power audit)
+## 8. Power at the available sample size (from the power audit addendum; replaces the earlier power statement)
 
-Expected half-width of the 95 percent regret interval by number of regulator blocks N, median over datasets: all six datasets 0.175 (N = 25), 0.124 (50), 0.088 (100), 0.062 (200); yeast and Kemmeren 0.316, 0.223, 0.158, 0.112. Minimum detectable difference in log Q (80 percent power, one-sided alpha 0.05, 2.49 times the standard error): against CLR about 0.16 to 0.46 on a dataset with 114 to 198 regulators (0.31 to 0.70 at N = 50); against A4 or A5 about 0.12 to 0.24 at N near 100 to 200. The number of regulator blocks N will be entered at freeze. Verified public numbers: Nicolas compendium 269 arrays over 104 conditions, which is fewer expression profiles than every spent dataset; the sealed truth's regulator count could not be verified.
+Source: `docs/plans/bsub_power_audit_addendum.md`, computed from spent data only; B. subtilis is not the spent organisms, so effect sizes are borrowed. The number of regulator blocks N is entered at freeze; the number of profiles is about 104 (replicates averaged) or 269 arrays (replicate hybridizations of the same 104 conditions, so the true behaviour lies between the two).
+- Minimum detectable difference in log Q against CLR 2007 (80 percent power, one-sided alpha 0.05, Holm over the two primaries, combined variance), growth/deletion-type behaviour, n = 104: unit temperature (sign kept) 0.66, 0.52, 0.46, 0.43 and local attention + symmetrised-log 0.83, 0.71, 0.66, 0.62 for N = 50, 100, 150, 200 (n = 269: 0.56, 0.45, 0.41, 0.39 and 0.81, 0.69, 0.64, 0.61). These are 1.2 to 1.9 times the regulator-only values used earlier, and doubling N from 100 to 200 buys only 0.09 because profile noise does not shrink with N. A second compendium on the same regulators cannot go below the regulator-only floor (0.33 at N = 100 for unit temperature (sign kept)).
+- The spent advantage over CLR 2007 at comparable n is 0.27 to 0.35 for unit temperature (sign kept) and 0.22 to 0.29 for local attention + symmetrised-log on growth/deletion data, and 0.00 to 0.08 on pseudobulk perturbation data. Power to detect the growth/deletion advantage at N = 100: 0.27 to 0.54 for unit temperature (sign kept), 0.13 to 0.27 for local attention + symmetrised-log; at N = 200 and 269 arrays 0.63 and 0.29. On pseudobulk-type data neither primary can be shown better (power 0.04 to 0.09).
+- If the true effect equals the learning-curve value (n = 104, N = 100, growth/deletion): unit temperature (sign kept) passes with probability 0.37, is inconclusive 0.61, fails 0.01; local attention + symmetrised-log passes 0.26, inconclusive 0.72, fails 0.02 (rules of section 11; the earlier failure rule would have given 0.07 and 0.14); both pass 0.23, at least one passes 0.40. Pass probability for unit temperature (sign kept) over n = 72 to 269 and N = 50 to 200 is 0.23 to 0.64. The most likely outcome of this test is "inconclusive".
+- Regret: 95 percent interval half-width 0.13 (unit temperature (sign kept)) and 0.16 (local attention + symmetrised-log) at n = 104, N = 100 (0.12 and 0.14 at N = 200); the one-sided upper limit of the regret of unit temperature (sign kept) is about 0.2 even when its true regret is under 0.03. "Within 5 percent" and "within 10 percent of the best" are not resolvable at any n or N considered.
+- The order of unit temperature (sign kept) against local attention + symmetrised-log changes with n on three of six spent datasets, so no prior favours either.
+- A margin calibrated at full sample size (the bridging check) is not valid here: the standard error is 1.6 times larger at N = 100 and the effect depends on n.
 
 ## 9. What the test can and cannot resolve
 
-It can detect an advantage over CLR of roughly 0.2 to 0.5 in log Q, if N is near 100 or more, and a comparator that is ahead of a primary by more than about 0.1 to 0.3 in log Q. It cannot resolve "within 5 percent", differences between A1, A5 and A4 below the minimum detectable difference, or equivalence. The bootstrap does not include the sampling noise of the expression profiles, which is larger here than in the spent datasets because the compendium is smaller. If N is below 50 the result is reported as an estimate with its interval and no pass or fail is declared.
+It can detect an advantage of unit temperature (sign kept) over CLR 2007 larger than about 0.4 to 0.5 in log Q at N = 100 to 200 (growth/deletion-type behaviour; about 0.7 for local attention + symmetrised-log), and a comparator ahead of a primary by more than about 0.3 to 0.5 (n = 104). It cannot resolve "within 5 percent" or "within 10 percent", differences between unit temperature (sign kept), local attention + symmetrised-log and local attention (registered) below that, advantages of the size seen on pseudobulk perturbation data, or equivalence. At N around 100 the spent-data advantage is detected in about 4 in 10 runs. The combined variance includes the sampling noise of the expression profiles; the earlier text excluded it. If N is below 50 the result is reported as an estimate with its interval and no pass or fail is declared.
 
 ## 10. Disclosures (to be printed with the result)
 
-- The choice of A1 and A5 as co-primaries was informed by spent truths. A1 is the simpler primary. A5 was added because, over six spent datasets, it has the lowest worst-case regret (A5 maximum 10.1 percent, mean 3.0; A1 maximum 25.8 percent on Kemmeren, mean 5.0).
+- The choice of the two co-primaries was informed by spent truths. Unit temperature, sign kept, is the simpler primary. Local attention + symmetrised-log was added because, over six spent datasets, it has the lowest worst-case regret (maximum 10.1 percent, mean 3.0; unit temperature maximum 25.8 percent on Kemmeren, mean 5.0).
 - The best temperature differed by organism: E. coli about log2 temperature -0.5 to 0, human 0 to +0.5, yeast about +1. A fixed unit temperature is therefore not expected to be optimal everywhere.
-- Kemmeren is a known weak case for A1 (regret 25.8 percent; co-membership with CYC2008 complexes).
+- Kemmeren is a known weak case for unit temperature, sign kept (regret 25.8 percent; co-membership with CYC2008 complexes).
 - A dependence on the popularity of target genes was found on E. coli (stationary-probability correction hurts complexes and unit temperature); no such correction is part of any arm.
-- Success is not defined as "within 5 percent", because one dataset with about 100 regulators resolves only about plus or minus 9 to 16 percent.
+- Success is not defined as "within 5 percent", because one dataset with about 100 regulators and about 100 profiles resolves only about plus or minus 12 to 16 percent (upper limit of regret about 0.2).
 - The method's 2007 ancestor: the 2007 CLR software had both a Euclidean and a Stouffer combination; the paper used Euclidean only (statement from the PI; archived copies in the project show only Euclidean).
 
 ## 11. Outcomes
 
-- Pass (per primary): test (a) significant after Holm, and no comparator significantly better after Holm. Report both primaries; the project claim stands for those that pass.
-- Partial pass: (a) holds but a comparator is significantly better than a primary (for example A5 ahead of A1), or one primary passes and the other does not. Report all as they are; the surviving primary is named as such, and the other is reported as failed.
-- Inconclusive: the point estimate of log(Q_primary / Q_CLR) is positive but test (a) is not significant. Report the interval and the minimum detectable difference; no claim.
-- Fail: the point estimate of log(Q_primary / Q_CLR) is zero or negative, or a comparator is better by more than its minimum detectable difference. The failure is the headline held-out result. No substitute arms, no removal of top regulators, no new read-outs, no changed truth rules after unsealing. Cause analysis may be reported as clearly labelled post-hoc description.
+Per primary, with the combined-variance tests of section 6:
+- Pass: test (a) significant after Holm, and no comparator significantly better after Holm. Report both primaries; the project claim stands for those that pass.
+- Partial pass: (a) holds but a comparator is significantly better than a primary (for example local attention + symmetrised-log ahead of unit temperature (sign kept)), or one primary passes and the other does not. Report all as they are; the surviving primary is named as such, and the other is reported as failed or inconclusive according to its own result.
+- Fail: the primary is significantly worse than CLR 2007 (one-sided, Holm over the two primaries), or test (a) is not significant and a comparator is significantly better than the primary after Holm. The failure is the headline held-out result. No substitute arms, no removal of top regulators, no new read-outs, no changed truth rules after unsealing. Cause analysis may be reported as clearly labelled post-hoc description.
+- Inconclusive: everything else. A point estimate of log(Q_primary / Q_CLR) at or below zero that is not significantly below zero is reported as "no advantage observed", and is inconclusive, not a failure. Report the interval and the minimum detectable difference; no claim.
+
+[Changed from the earlier text, which declared failure whenever the point estimate was zero or negative, or a comparator was better by more than its minimum detectable difference. At the available sample size that rule fired in 7 to 14 percent of runs when the true advantage is the spent one and in 50 percent when there is no advantage, i.e. it measured noise (the revised rule gives 1 to 2 percent and 5 percent); the second clause also overlapped with partial pass.] Expected probabilities if the true effect equals the learning-curve value are in the addendum (headline_outcomes.csv); the modal outcome is inconclusive, which is not evidence against the method.
 
 (Exact definitions of pass, partial pass, inconclusive and fail are proposals for the PI to confirm.)
 
@@ -111,3 +123,12 @@ Any deviation from this document (a data file that cannot be loaded as specified
 8. Definitions of pass, partial pass, inconclusive and fail (section 11), and the minimum N below which no pass or fail is declared (proposed 50).
 9. Whether to accept that this test is an estimate rather than a powered test if N is around 50 to 100, or to wait for a larger truth (for example adding regulators from a second source) before unsealing.
 10. Who unseals the data, and the date of unsealing (recorded in the freeze entry).
+
+### What the power recalculation changes about these decisions
+
+- Decision 1: averaging replicates (about 104 profiles) is preferred; 269 arrays are replicate hybridizations of the same conditions and the addendum shows little gain (minimum detectable difference 0.52 to 0.45 at N = 100 for unit temperature (sign kept)). A second compendium (PY79 array set or the RNA-sequencing set) reduces only profile noise, not regulator noise; keep it as a later replication, not a pooled test.
+- Decisions 3 to 5: they set N. Profile noise does not shrink with N, so going from N = 100 to 200 gains only 0.09 in the minimum detectable difference; including sigma factors only to raise N is not worth a loss of cleanliness.
+- Decision 7: with the combined variance the Holm-adjusted rule is conservative about comparators (1 to 2.5 percent false significance); the unadjusted rule is affordable.
+- Decision 8: pass, partial, inconclusive and fail are redefined in section 11 (failure no longer fires on the sign of a noisy point estimate); the minimum N of 50 stands.
+- Decision 9: at N around 100 the test is an estimate, not a powered test (probability of pass 0.4 for unit temperature (sign kept), 0.3 for local attention + symmetrised-log, even if the spent advantage carries over; about 0.05 if B. subtilis behaves like pseudobulk perturbation data). Recommended wording: report as an estimation study with a pre-stated expectation, and accept that "inconclusive" is the most likely outcome.
+- New: before freezing, the PI should confirm the profile-noise procedure of section 6 (R = 100 half-subsets of conditions, blocked by study where the metadata exist), because it sets the standard errors of every test.
