@@ -1,0 +1,61 @@
+"stratum","k","tau","tau_value","contrast","within_variance","interval","coverage_95","size_one_sided_0.05","size_holm_over_2","median_halfwidth_95"
+"organism",3,"tau0",0,"unit_temperature_vs_CLR","regulator_only","hksj",0.9494,0.05093,0.02849,0.220184239317148
+"organism",3,"tau0",0,"local_symlog_vs_CLR","regulator_only","hksj",0.94874,0.05191,0.02915,0.293979069872178
+"organism",3,"tau0",0,"unit_temperature_vs_CLR","regulator_only","modified",0.99929,0.00838,0.00048,0.224791254661485
+"organism",3,"tau0",0,"local_symlog_vs_CLR","regulator_only","modified",0.99927,0.00773,0.00052,0.300209720995928
+"organism",3,"tau0",0,"unit_temperature_vs_CLR","combined","hksj",0.95094,0.04962,0.02771,0.222345345796636
+"organism",3,"tau0",0,"local_symlog_vs_CLR","combined","hksj",0.95001,0.05078,0.0285,0.297125920017892
+"organism",3,"tau0",0,"unit_temperature_vs_CLR","combined","modified",1,0.00125,3e-05,0.26671410809185
+"organism",3,"tau0",0,"local_symlog_vs_CLR","combined","modified",0.99995,0.00107,4e-05,0.356834779051515
+"organism",3,"tau0",0,"unit_temperature_vs_CLR","combined","REML Wald z",0.96349,0.03882,NA,0.121497058836646
+"organism",3,"tau0",0,"local_symlog_vs_CLR","combined","REML Wald z",0.96423,0.03788,NA,0.162549992032867
+"organism",3,"tau_spent",0.0604115523885853,"unit_temperature_vs_CLR","regulator_only","hksj",0.94876,0.05077,0.02933,0.253636200532627
+"organism",3,"tau_spent",0.086976790995543,"local_symlog_vs_CLR","regulator_only","hksj",0.94832,0.05056,0.02966,0.346109843830891
+"organism",3,"tau_spent",0.0604115523885853,"unit_temperature_vs_CLR","regulator_only","modified",0.99783,0.01353,0.00151,0.257767921925521
+"organism",3,"tau_spent",0.086976790995543,"local_symlog_vs_CLR","regulator_only","modified",0.99764,0.01376,0.00151,0.351613179487833
+"organism",3,"tau_spent",0.0604115523885853,"unit_temperature_vs_CLR","combined","hksj",0.95014,0.04971,0.02849,0.254195832816879
+"organism",3,"tau_spent",0.086976790995543,"local_symlog_vs_CLR","combined","hksj",0.95015,0.04932,0.02871,0.346609381815981
+"organism",3,"tau_spent",0.0604115523885853,"unit_temperature_vs_CLR","combined","modified",0.99995,0.00315,4e-05,0.26671410809185
+"organism",3,"tau_spent",0.086976790995543,"local_symlog_vs_CLR","combined","modified",0.99989,0.00348,6e-05,0.356834779051515
+"organism",3,"tau_spent",0.0604115523885853,"unit_temperature_vs_CLR","combined","REML Wald z",0.94039,0.05323,NA,0.121497058836646
+"organism",3,"tau_spent",0.086976790995543,"local_symlog_vs_CLR","combined","REML Wald z",0.93791,0.05511,NA,0.162549992032867
+"organism",3,"tau_2x_spent",0.120823104777171,"unit_temperature_vs_CLR","regulator_only","hksj",0.947,0.05206,0.03124,0.335220783150786
+"organism",3,"tau_2x_spent",0.173953581991086,"local_symlog_vs_CLR","regulator_only","hksj",0.94682,0.05211,0.03145,0.468569300365537
+"organism",3,"tau_2x_spent",0.120823104777171,"unit_temperature_vs_CLR","regulator_only","modified",0.98963,0.02609,0.00701,0.33811206813097
+"organism",3,"tau_2x_spent",0.173953581991086,"local_symlog_vs_CLR","regulator_only","modified",0.98809,0.02784,0.00757,0.47261297210098
+"organism",3,"tau_2x_spent",0.120823104777171,"unit_temperature_vs_CLR","combined","hksj",0.94833,0.05093,0.03049,0.334961023762668
+"organism",3,"tau_2x_spent",0.173953581991086,"local_symlog_vs_CLR","combined","hksj",0.9483,0.05126,0.03077,0.468185595744643
+"organism",3,"tau_2x_spent",0.120823104777171,"unit_temperature_vs_CLR","combined","modified",0.99816,0.01185,0.00146,0.338037475404159
+"organism",3,"tau_2x_spent",0.173953581991086,"local_symlog_vs_CLR","combined","modified",0.99747,0.01389,0.00156,0.472464741446882
+"organism",3,"tau_2x_spent",0.120823104777171,"unit_temperature_vs_CLR","combined","REML Wald z",0.89386,0.08077,NA,0.152558561394896
+"organism",3,"tau_2x_spent",0.173953581991086,"local_symlog_vs_CLR","combined","REML Wald z",0.88712,0.08564,NA,0.213422168669635
+"mammalian",3,"tau0",0,"unit_temperature_vs_CLR","regulator_only","hksj",0.94886,0.05188,0.03009,0.260147580344612
+"mammalian",3,"tau0",0,"local_symlog_vs_CLR","regulator_only","hksj",0.94922,0.05083,0.03021,0.206977899343566
+"mammalian",3,"tau0",0,"unit_temperature_vs_CLR","regulator_only","modified",0.99975,0.00538,2e-04,0.263717733221949
+"mammalian",3,"tau0",0,"local_symlog_vs_CLR","regulator_only","modified",0.99985,0.0044,0.00014,0.20987157200147
+"mammalian",3,"tau0",0,"unit_temperature_vs_CLR","combined","hksj",0.94907,0.0516,0.0299,0.261139046684162
+"mammalian",3,"tau0",0,"local_symlog_vs_CLR","combined","hksj",0.94944,0.05057,0.03008,0.207462108686409
+"mammalian",3,"tau0",0,"unit_temperature_vs_CLR","combined","modified",0.99999,0.00133,1e-05,0.312823594637699
+"mammalian",3,"tau0",0,"local_symlog_vs_CLR","combined","modified",0.99998,0.00128,1e-05,0.249096284038454
+"mammalian",3,"tau0",0,"unit_temperature_vs_CLR","combined","REML Wald z",0.96196,0.03977,NA,0.142501448292712
+"mammalian",3,"tau0",0,"local_symlog_vs_CLR","combined","REML Wald z",0.96177,0.03893,NA,0.113471559844849
+"mammalian",3,"tau_spent",0.0604115523885853,"unit_temperature_vs_CLR","regulator_only","hksj",0.9495,0.05021,0.02852,0.288218935139883
+"mammalian",3,"tau_spent",0.086976790995543,"local_symlog_vs_CLR","regulator_only","hksj",0.9491,0.05095,0.02913,0.274959982810638
+"mammalian",3,"tau_spent",0.0604115523885853,"unit_temperature_vs_CLR","regulator_only","modified",0.99918,0.00869,0.001,0.291172066469409
+"mammalian",3,"tau_spent",0.086976790995543,"local_symlog_vs_CLR","regulator_only","modified",0.99764,0.01396,0.00133,0.277264578868862
+"mammalian",3,"tau_spent",0.0604115523885853,"unit_temperature_vs_CLR","combined","hksj",0.94978,0.04985,0.02842,0.288743711165334
+"mammalian",3,"tau_spent",0.086976790995543,"local_symlog_vs_CLR","combined","hksj",0.94927,0.05062,0.02901,0.274959982810638
+"mammalian",3,"tau_spent",0.0604115523885853,"unit_temperature_vs_CLR","combined","modified",0.99998,0.00225,0.00013,0.312823594637699
+"mammalian",3,"tau_spent",0.086976790995543,"local_symlog_vs_CLR","combined","modified",0.99955,0.00685,0.00025,0.277264578868865
+"mammalian",3,"tau_spent",0.0604115523885853,"unit_temperature_vs_CLR","combined","REML Wald z",0.94682,0.04985,NA,0.142501448292712
+"mammalian",3,"tau_spent",0.086976790995543,"local_symlog_vs_CLR","combined","REML Wald z",0.91645,0.06738,NA,0.125293378786315
+"mammalian",3,"tau_2x_spent",0.120823104777171,"unit_temperature_vs_CLR","regulator_only","hksj",0.94957,0.05026,0.03028,0.360608879819965
+"mammalian",3,"tau_2x_spent",0.173953581991086,"local_symlog_vs_CLR","regulator_only","hksj",0.94878,0.05061,0.03024,0.415841299676186
+"mammalian",3,"tau_2x_spent",0.120823104777171,"unit_temperature_vs_CLR","regulator_only","modified",0.99564,0.01754,0.00519,0.363110748513513
+"mammalian",3,"tau_2x_spent",0.173953581991086,"local_symlog_vs_CLR","regulator_only","modified",0.98358,0.03205,0.00888,0.417361136312147
+"mammalian",3,"tau_2x_spent",0.120823104777171,"unit_temperature_vs_CLR","combined","hksj",0.94967,0.05015,0.03015,0.360608879819966
+"mammalian",3,"tau_2x_spent",0.173953581991086,"local_symlog_vs_CLR","combined","hksj",0.94894,0.05047,0.03014,0.415841299676186
+"mammalian",3,"tau_2x_spent",0.120823104777171,"unit_temperature_vs_CLR","combined","modified",0.99922,0.00849,0.00228,0.363110748513512
+"mammalian",3,"tau_2x_spent",0.173953581991086,"local_symlog_vs_CLR","combined","modified",0.99082,0.02461,0.00458,0.417361136312149
+"mammalian",3,"tau_2x_spent",0.120823104777171,"unit_temperature_vs_CLR","combined","REML Wald z",0.90855,0.07411,NA,0.164306197829051
+"mammalian",3,"tau_2x_spent",0.173953581991086,"local_symlog_vs_CLR","combined","REML Wald z",0.85439,0.10071,NA,0.189475360140376

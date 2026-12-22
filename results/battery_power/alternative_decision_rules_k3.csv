@@ -1,0 +1,13 @@
+"stratum","tau","effect_type","holm_unit_temperature","holm_local_symlog","holm_either","holm_both","each_at_0.05_unit_temperature","each_at_0.05_local_symlog","both_each_at_0.05","unit_temperature_only_primary_0.05"
+"organism","tau0","growth/deletion",0.79465,0.67622,0.80004,0.67083,0.93277,0.73702,0.72162,0.93277
+"organism","tau0","pseudobulk",0.36843,0.25166,0.39694,0.22315,0.53994,0.3238,0.26044,0.53994
+"organism","tau_spent","growth/deletion",0.69722,0.56298,0.70267,0.55753,0.87491,0.63186,0.61284,0.87491
+"organism","tau_spent","pseudobulk",0.30064,0.20235,0.32366,0.17933,0.45571,0.26701,0.21205,0.45571
+"organism","tau_2x_spent","growth/deletion",0.51139,0.38545,0.51808,0.37876,0.71718,0.45337,0.43071,0.71718
+"organism","tau_2x_spent","pseudobulk",0.20927,0.14225,0.2257,0.12582,0.33053,0.19247,0.15091,0.33053
+"mammalian","tau0","growth/deletion",0.76441,0.77708,0.79218,0.74931,0.87202,0.89795,0.82638,0.87202
+"mammalian","tau0","pseudobulk",0.1593,0.1618,0.20263,0.11847,0.24224,0.24857,0.14598,0.24224
+"mammalian","tau_spent","growth/deletion",0.65883,0.6274,0.67963,0.6066,0.81519,0.74567,0.68723,0.81519
+"mammalian","tau_spent","pseudobulk",0.14144,0.1289,0.17442,0.09592,0.22043,0.19427,0.11678,0.22043
+"mammalian","tau_2x_spent","growth/deletion",0.48332,0.39982,0.49535,0.38779,0.67409,0.49133,0.45096,0.67409
+"mammalian","tau_2x_spent","pseudobulk",0.1117,0.09259,0.13288,0.07141,0.17953,0.13949,0.08816,0.17953

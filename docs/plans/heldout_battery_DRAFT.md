@@ -4,6 +4,8 @@ Status: DRAFT. Nothing here binds until the PI has decided the items in section 
 
 Sources: the arms, metric and bootstrap come from `docs/plans/bridging_check_plan.md`. The noise levels come from `results/bridging_check/` (mdd.csv, tests.csv, margin.csv). The decision structure follows `docs/plans/bsub_preregistration_DRAFT.md`. Candidates come from `docs/plans/heldout_dataset_survey.md` and `docs/plans/heldout_mammalian_pseudobulk_survey.md`.
 
+**Power (added 22 Dec).** The power figures of section 6 counted regulator-block noise only. Section 6a replaces them with figures that include profile noise (`docs/plans/heldout_battery_power_addendum.md`). Text marked "[Superseded]" or "[Proposed]" below is a proposal for the PI, not a decision.
+
 ## 1. Arms (frozen; no constant changes for any dataset)
 
 | Arm (name used throughout) | Bridging-check id | Role |
@@ -116,6 +118,8 @@ Reported alongside each pooled estimate:
 
 The same pooling is applied to unit temperature, sign kept against local attention + symmetrised-log, as a descriptive estimate with heterogeneity.
 
+[Updated 22 Dec: the between-dataset standard deviation of 0.12 above was estimated from regulator-block noise only and so includes profile noise. With both noises in the within-dataset variance the restricted-maximum-likelihood estimate over the six spent datasets is 0.060 for unit temperature, sign kept and 0.087 for local attention + symmetrised-log (95% interval 0 to 0.37 and 0 to 0.66). Section 6a reports every result for tau = 0, these values and twice them. A simulation at k = 3 (section 6a) shows the Hartung-Knapp-Sidik-Jonkman interval covers 0.95 whichever within-dataset variance is used; the plain random-effects Wald interval does not (0.89 at twice the tau).]
+
 **Strata.** The organism stratum (M. tuberculosis, P. aeruginosa, Arabidopsis) and the mammalian cell-type stratum are pooled and reported separately. They are never combined into one count of organisms. B. subtilis is not in either stratum. A combined display with B. subtilis may be shown after both are complete, labelled descriptive (section 9, item 10).
 
 **Primary tests (organism stratum; one Holm family of two):**
@@ -131,7 +135,7 @@ Mammalian stratum: the same two tests in their own Holm family of two, reported 
 | Pass | The Holm-adjusted pooled one-sided p is below 0.05, and no included dataset shows CLR significantly better (per-dataset one-sided p below 0.05, Holm across datasets) |
 | Partial | The pooled test passes but at least one dataset shows CLR significantly better; or only one co-primary passes (the other is reported as it stands) |
 | Inconclusive | The pooled point estimate is above 0 but the test is not significant. Report the interval and the minimum detectable difference; no claim |
-| Fail | The pooled point estimate is 0 or below. This is the headline. No substitute arm, truth rule or dataset is added afterwards |
+| Fail | The pooled point estimate is 0 or below. This is the headline. No substitute arm, truth rule or dataset is added afterwards. [Proposed replacement, section 6a: fail only if the pooled estimate is significantly worse than CLR 2007 (one-sided, Holm over the two co-primaries); a zero or negative point estimate that is not significantly below zero is inconclusive (no advantage observed). Under no true difference the rule as drafted fails 50% of single co-primaries and 59 to 60% of batteries; the replacement 3% and 4.5%] |
 
 **If few datasets are feasible:**
 - k = 3 or more per stratum: the pooled test above.
@@ -139,9 +143,9 @@ Mammalian stratum: the same two tests in their own Holm family of two, reported 
 - k = 1: that dataset follows the single-dataset rules of the B. subtilis draft, section 11.
 - k = 0 in the organism stratum: the battery reports feasibility only.
 
-## 6. Label-free power
+## 6. Label-free power (regulator-block noise only; [Superseded] by section 6a for every number in this section)
 
-The noise of each log ratio is scaled from the six spent datasets. The standard error is assumed to fall as 1/sqrt(N regulator blocks). Measured standard error x sqrt(N) for log(Q / Q_CLR) of unit temperature, sign kept: minimum 0.89, median 1.36, maximum 1.99. The bootstrap omits expression-sampling noise, so the true intervals are wider.
+The noise of each log ratio is scaled from the six spent datasets. The standard error is assumed to fall as 1/sqrt(N regulator blocks). Measured standard error x sqrt(N) for log(Q / Q_CLR) of unit temperature, sign kept: minimum 0.89, median 1.36, maximum 1.99. The bootstrap omits expression-sampling noise (profile noise), so the true intervals are wider; section 6a adds it.
 
 | Dataset | N blocks | Minimum detectable difference against CLR, log Q (min, median, max) | Unit temperature, sign kept vs local + symmetrised-log | Expected regret half-width (median, all six) |
 |---|---|---|---|---|
@@ -155,13 +159,70 @@ The noise of each log ratio is scaled from the six spent datasets. The standard 
 
 The minimum detectable difference is 2.49 x the standard error (80% power, one-sided alpha 0.05).
 
-Pooled minimum detectable difference against CLR (Hartung-Knapp t, median per-dataset noise at N = 150, between-dataset variance 0.014 from the spent six):
-- k = 2: 0.88;
-- k = 3: 0.37;
-- k = 4: 0.27;
-- k = 5: 0.22.
+[Superseded] Pooled minimum detectable difference against CLR (Hartung-Knapp t, median per-dataset noise at N = 150, between-dataset variance 0.014 from the spent six; regulator noise only): k = 2: 0.88; k = 3: 0.37; k = 4: 0.27; k = 5: 0.22. "The spent advantage over CLR (pooled 0.29 over six datasets, range 0.08 to 0.56) is detectable only with k of at least 4; with k = 3 the power is about 0.55." Section 6a: this conclusion changes (power at k = 3 is 0.50 to 0.78 for unit temperature if the organism stratum behaves like spent growth/deletion data, and 0.14 to 0.37 if like pseudobulk data), and k = 4 and 5 do not exist inside a stratum.
 
-The spent advantage over CLR (pooled 0.29 over six datasets, range 0.08 to 0.56) is therefore detectable at the battery level only with k of at least 4. With k = 3 the power is about 0.55 at that effect.
+## 6a. Power with profile noise (22 Dec; label-free; proposal; supersedes section 6)
+
+Source: `docs/plans/heldout_battery_power_addendum.md`; code `analysis/battery_power/`; tables `results/battery_power/`. Only spent data were used.
+
+**Method.** Each dataset's log ratio carries two independent variances: regulator-block noise (the bootstrap, scaled by 1/sqrt(N)) and profile noise (spread of the learning-curve replicates at the matching number of profiles n, corrected for finite pools). Profile noise falls as n^-0.64 on growth/deletion data (yeast, Kemmeren, M3D, EcoMAC) and was flat up to n = 400 on pseudobulk perturbation data (K562, HepG2); beyond the spent range the variance falls at most as 1/n. M. tuberculosis, P. aeruginosa and Arabidopsis use growth/deletion noise; the mammalian stratum uses pseudobulk noise (an assumption for GEUVADIS and the stem-cell bank). Pooling: restricted maximum likelihood with the Hartung-Knapp-Sidik-Jonkman interval (t, k - 1 degrees of freedom), simulated at 100,000 draws.
+
+| Dataset | n profiles | N blocks | Standard deviation of log(Q / Q_CLR), unit temperature / local attention + symmetrised-log: profile, regulator, total | Minimum detectable difference, one-sided 0.05, unit temperature / local |
+|---|---|---|---|---|
+| M. tuberculosis (union of both truths) | 647 | 194 | 0.079, 0.084, 0.115 / 0.103, 0.114, 0.154 | 0.29 / 0.38 |
+| P. aeruginosa | 1,051 | 170 | 0.068, 0.089, 0.112 / 0.089, 0.122, 0.150 | 0.28 / 0.37 |
+| Arabidopsis (N assumed 300) | 915 | 300 | 0.071, 0.067, 0.098 / 0.093, 0.092, 0.130 | 0.24 / 0.32 |
+| CD4 T cells (CollecTRI; n and N unverified) | 577 | 200 | 0.075, 0.097, 0.123 / 0.054, 0.081, 0.098 | 0.31 / 0.24 |
+| GEUVADIS (binding) | 462 | 156 | 0.075, 0.110, 0.133 / 0.054, 0.092, 0.107 | 0.33 / 0.27 |
+| Mouse embryonic stem cells (n and N unverified) | 185 | 200 | 0.075, 0.097, 0.123 / 0.054, 0.081, 0.098 | 0.31 / 0.24 |
+
+Per-dataset noise is 1.3 to 1.5 times the regulator-only value for the three organisms. [Superseded] column of section 6 (regulator-only minimum detectable differences) and the "expected regret half-width" column are not carried forward; regret was not recomputed.
+
+**Pooled results, per stratum.** Spent between-dataset standard deviation (tau): 0.060 (unit temperature) and 0.087 (local attention + symmetrised-log). Minimum detectable difference against CLR 2007 (one-sided 0.05; Holm over 2 in brackets), planned datasets, unit temperature / local attention + symmetrised-log:
+
+| Stratum, k | tau = 0 | spent tau | twice the spent tau |
+|---|---|---|---|
+| Organism, k = 3 (M. tuberculosis, P. aeruginosa, Arabidopsis) | 0.25 (0.35) / 0.33 (0.47) | 0.29 (0.40) / 0.39 (0.55) | 0.37 (0.53) / 0.52 (0.74) |
+| Organism, k = 2 (any pair) | 0.61 to 0.66 / 0.81 to 0.88 | 0.70 to 0.75 / 0.96 to 1.01 | 0.93 to 0.96 / 1.29 to 1.34 |
+| Mammalian, k = 3 (CD4 T cells, GEUVADIS, mouse embryonic stem cells) | 0.29 (0.41) / 0.23 (0.33) | 0.32 (0.46) / 0.31 (0.43) | 0.40 (0.57) / 0.46 (0.66) |
+| k = 4 and 5 (typical organism dataset, n = 915, N = 194) | k = 4: 0.18 / 0.24; k = 5: 0.15 / 0.20 | k = 4: 0.21 / 0.28; k = 5: 0.17 / 0.23 | k = 4: 0.27 / 0.37; k = 5: 0.22 / 0.31 |
+
+Pooled standard error (known tau), organism k = 3: 0.063 / 0.085, 0.072 / 0.098, 0.094 / 0.131 for the three tau columns. The old list (0.88, 0.37, 0.27, 0.22) is close to the new values only at twice the spent tau, because the old between-dataset variance (0.014) was larger than the new estimate (0.0036 and 0.0076) and the old per-dataset noise was taken at N = 150 from all six datasets.
+
+Power to detect the spent advantage (organism: unit temperature 0.33, local 0.30; Holm over 2; the same numbers if the organism stratum behaved like pseudobulk data are in brackets), unit temperature / local, planned k = 3:
+
+| Stratum, effect type | tau = 0 | spent tau | twice the spent tau |
+|---|---|---|---|
+| Organism, growth/deletion-size effect | 0.80 / 0.68 | 0.70 / 0.56 | 0.51 / 0.39 |
+| Organism, pseudobulk-size effect (0.17, 0.15) | 0.37 / 0.25 | 0.30 / 0.20 | 0.21 / 0.14 |
+| Mammalian, pseudobulk-size effect (0.11, 0.10) | 0.16 / 0.16 | 0.14 / 0.13 | 0.11 / 0.09 |
+| Mammalian, growth/deletion-size effect | 0.76 / 0.78 | 0.66 / 0.63 | 0.48 / 0.40 |
+
+At k = 2 the Holm power for the growth/deletion-size effect is 0.21 to 0.31 (organism). With a single primary at 0.05 (no Holm), unit temperature at k = 3 has power 0.93 / 0.88 / 0.72.
+
+**Probability of each battery-level outcome (planned k = 3; revised failure rule; both co-primaries).**
+
+| Stratum, true effect | tau (0 / spent / 2x) | pass | partial | inconclusive | fail |
+|---|---|---|---|---|---|
+| Organism, growth/deletion-size | 0 / spent / 2x | 0.67 / 0.56 / 0.38 | 0.13 / 0.15 / 0.14 | 0.20 / 0.30 / 0.48 | 0.00 |
+| Organism, pseudobulk-size | 0 / spent / 2x | 0.22 / 0.18 / 0.13 | 0.17 / 0.15 / 0.10 | 0.61 / 0.67 / 0.77 | 0.00 |
+| Mammalian, pseudobulk-size | 0 / spent / 2x | 0.12 / 0.09 / 0.07 | 0.09 / 0.08 / 0.06 | 0.79 / 0.82 / 0.86 | 0.00 to 0.01 |
+| Either stratum, no true difference | spent | 0.01 | 0.03 | 0.91 | 0.045 |
+
+Battery pass = both co-primaries pass; partial = at least one passes or partially passes, not both pass; fail = none passes and one is significantly worse than CLR 2007; inconclusive = the rest. The revised failure definition of `docs/plans/bsub_preregistration_DRAFT.md`, section 11, was used, minus its comparator clause (the battery has no comparator tests); the draft's own definition (point estimate at or below zero) gives fail 0.59 to 0.60 under no true difference. All cells, including the draft's definition, are in `results/battery_power/battery_outcome_probabilities_k3.csv`.
+
+**Hartung-Knapp-Sidik-Jonkman interval at k = 3 (simulation).** Coverage 0.947 to 0.951 and one-sided size 0.050 to 0.053 in both strata at tau = 0, spent and 2x, with the within-dataset variance either regulator-only or combined; the minimum detectable difference does not depend on which. The plain random-effects Wald interval covers 0.89 to 0.91 at 2x tau; the truncated variant (variance factor at least 1) is too conservative (coverage 0.99 to 1.00; no power at k = 2). Per-dataset tests do need the combined variance: the regulator-only variance flags "some dataset significantly worse than CLR" in 17 to 24% of no-difference runs at the spent tau (unit temperature) against 8 to 9% with the combined one.
+
+**Sensitivity (organism, k = 3, spent tau, unit temperature).** Minimum detectable difference 0.29 central; 0.22 to 0.41 from every noise source at its lowest to highest spent value; Holm power 0.70 central, 0.85 to 0.46 over the same range. Arabidopsis with only 100 blocks: 0.31 and 0.64.
+
+**Rules that no longer work as drafted (proposals).**
+1. *Fail definition* (section 5 table): the point-estimate rule fails 59 to 60% of batteries when there is no true difference. Proposed: the revised definition above.
+2. *Per-dataset "CLR significantly better" test*: its p-value must use the combined variance, estimated at freeze for each dataset (half-subsets of profiles, blocked by study where metadata exist, as in section 6 of the B. subtilis draft).
+3. *Holm over two co-primaries at k = 3* costs power through the t quantile with 2 degrees of freedom (4.30 against 2.92): unit temperature 0.70 against 0.88. Proposed: a fixed sequence (unit temperature, sign kept first, the simpler arm; local attention + symmetrised-log tested only if the first passes), each at 0.05: power 0.88 and 0.61 (organism, spent tau, growth/deletion-size effect), against Holm 0.70 and 0.56. This is a change to decision 8.
+4. *Minimum k of 3* stands, but it makes Arabidopsis decisive for the organism stratum: without it (k = 2) the minimum detectable difference is 0.70 to 0.75 and the Holm power for the spent advantage 0.27 to 0.29, so only an estimate can be reported. Arabidopsis is conditional on a stricter truth rule (decisions 5 and 12).
+5. *Mammalian stratum as a test*: at k = 3 the pseudobulk-size advantage has Holm power 0.09 to 0.16 and the most likely battery outcome is inconclusive (0.82); a pass has probability 0.4 to 0.75 only if these datasets behave like growth/deletion data. Proposed: report the stratum as an estimate with interval and a pre-stated expectation, with no battery-level pass or fail, or keep the tests but state the expected outcome in advance.
+6. *k = 4 and 5* appear in the old list but each stratum has at most three planned datasets; they apply only if datasets are added.
+7. *Assumptions that carry the result*: the effect is borrowed from the spent datasets (unit temperature, 0.08 to 0.56 per dataset); tau rests on six datasets (interval 0 to 0.37); profile noise rests on 10 replicates per cell and is extrapolated from n up to 1,500 (growth/deletion) or 400 (pseudobulk); regulator noise of new truths is assumed to resemble the spent ones (standard deviation x sqrt(N) from 0.89 to 1.99). The counts for CD4 T cells, mouse embryonic stem cells and the Arabidopsis N are unverified.
 
 ## 7. Implementation (after freeze)
 
@@ -190,12 +251,13 @@ Deviations are logged with a time stamp before the affected result is seen.
 4. **P. aeruginosa peak set.** Union of GSE241603 and GSE271817, or a target required in both series where both exist; and the window. [Union, -150 to +70, to match M. tuberculosis. Report the reproducible rule as a sensitivity.]
 5. **Arabidopsis truth rule.** [The top 1,000 peaks per factor by signal; target = a gene whose transcription start lies within 1 kb downstream of the peak summit. Include only if base rate is at most 0.10 and at least 50 regulators remain; the compendium is the 31 AtGenExpress series as listed at freeze.]
 6. **M. tuberculosis counted once,** using the mean of the two truths with a bootstrap over the union of regulators. [Yes.] The alternative is to name one truth primary in advance (binding, as the closer analogue to the other binding truths).
-7. **Pooling method.** [Random effects, restricted maximum likelihood, Hartung-Knapp-Sidik-Jonkman interval.] The alternative is the equal-weight mean with its bootstrap interval as primary.
-8. **Multiplicity.** [Holm over the two pooled tests in the organism stratum; a separate Holm family of two for the mammalian stratum; per-dataset tests secondary.] Whether the "no dataset with CLR significantly better" condition uses Holm-adjusted p (recommended) or unadjusted p (stricter).
-9. **Minimum k for a battery-level pass or fail.** [k at least 3 per stratum.] Whether to accept that k = 3 has power of only about 0.55 for the spent effect.
+7. **Pooling method.** [Random effects, restricted maximum likelihood, Hartung-Knapp-Sidik-Jonkman interval.] The alternative is the equal-weight mean with its bootstrap interval as primary. [Section 6a: the interval has correct coverage at k = 3 in simulation with profile noise; keep it, with the unmodified variance factor.]
+8. **Multiplicity.** [Holm over the two pooled tests in the organism stratum; a separate Holm family of two for the mammalian stratum; per-dataset tests secondary.] Whether the "no dataset with CLR significantly better" condition uses Holm-adjusted p (recommended) or unadjusted p (stricter). [Section 6a proposes, for the pooled tests, a fixed sequence (unit temperature, sign kept first) in place of Holm over two, and per-dataset p-values from the combined variance.]
+9. **Minimum k for a battery-level pass or fail.** [k at least 3 per stratum.] Whether to accept that k = 3 has power of only about 0.55 for the spent effect. [Proposed change, section 6a: at k = 3 the power for the spent advantage is 0.50 to 0.78 for unit temperature in the organism stratum if it behaves like spent growth/deletion data (0.38 to 0.68 for local attention + symmetrised-log) and 0.14 to 0.37 if like pseudobulk data; the mammalian stratum has 0.1 to 0.16 for pseudobulk-type data. The figure of 0.55 is replaced by these.]
 10. **B. subtilis.** It stays a separate pre-registration. [A combined display after both are done, labelled descriptive, never pooled into a test.]
 11. **Mammalian stratum truths.** [CD4 T cells: CollecTRI primary and T-cell ChIP second, counted once as for M. tuberculosis. GEUVADIS: ENCODE GM12878 ChIP primary and GSE50588 knockdowns second.] Whether CollecTRI, a spent truth style, is acceptable as primary.
-12. **Arabidopsis compute.** About 21,000 genes, about 4.8 times the HepG2 memory. [Allow it, with a smoke run to declare memory.] The alternative is the expressed-gene filter of section 3, item 1 only.
+12. **Arabidopsis compute.** About 21,000 genes, about 4.8 times the HepG2 memory. [Allow it, with a smoke run to declare memory.] The alternative is the expressed-gene filter of section 3, item 1 only. [Section 6a: Arabidopsis is the third organism-stratum dataset; without it the stratum has k = 2 and no battery-level claim, so this decision, with decision 5, sets whether the organism stratum can be tested.]
+13. **Outcome definitions (new, proposed).** The failure definition of section 5 (point estimate at or below zero) is replaced by significant inferiority, as in section 11 of the B. subtilis draft; the mammalian stratum is reported as an estimate rather than a pass or fail (section 6a, rules 1 and 5). [No recommendation beyond the proposals in section 6a; the PI decides.]
 
 Manual verification still needed before freeze:
 - the CD4 T-cell portal pseudobulk (file size, split by donor, unit count after the 50-cell rule) and the T-cell ChIP-Atlas factor count;
