@@ -1,0 +1,6 @@
+[11:05:01] kemmeren: gate max abs diff 0; 114 regulator blocks, 213 groups; clusters at J >= 0.25: 97 regulator clusters, 206 group clusters 
+[11:08:14] plain done 
+[11:11:24] cluster primary done (97 regulator clusters, 206 group clusters) 
+[11:13:22] cluster loose done (73 regulator clusters, 183 group clusters) 
+[11:15:00] cluster strict done (114 regulator clusters, 213 group clusters) 
+[11:15:00] done: 601 s, peak RSS 0.4 GB 

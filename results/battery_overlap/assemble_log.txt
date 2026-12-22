@@ -1,0 +1,73 @@
+best predictor: cluster_J0.25 
+                                                      measure
+cluster_J0.25                                   cluster_J0.25
+eigenvalue                                         eigenvalue
+cluster_J0.50                                   cluster_J0.50
+cluster_size_weighted_J0.25       cluster_size_weighted_J0.25
+cluster_J0.10                                   cluster_J0.10
+design_effect_chance_corrected design_effect_chance_corrected
+design_effect                                   design_effect
+                               mean_abs_log_error mean_signed_log_error
+cluster_J0.25                          0.05928290            0.02851093
+eigenvalue                             0.07136633            0.02298951
+cluster_J0.50                          0.07804475           -0.02806002
+cluster_size_weighted_J0.25            0.10690574            0.10690574
+cluster_J0.10                          0.16286827            0.16286827
+design_effect_chance_corrected         0.23022436            0.23022436
+design_effect                          0.25235883            0.25235883
+                               correlation_with_measured eligible_for_selection
+cluster_J0.25                                  0.3483899                   TRUE
+eigenvalue                                    -0.1752377                   TRUE
+cluster_J0.50                                  0.4724059                   TRUE
+cluster_size_weighted_J0.25                    0.2796737                  FALSE
+cluster_J0.10                                 -0.1931811                   TRUE
+design_effect_chance_corrected                -0.4247704                   TRUE
+design_effect                                 -0.4176589                   TRUE
+              set n_rows ratio_median ratio_min ratio_max
+1         all six     12    1.0597271 0.8741538  1.170571
+2 growth/deletion      8    1.0943733 0.9791442  1.170571
+3      pseudobulk      4    0.9766664 0.8741538  1.060861
+  ratio_unit_temperature_median ratio_local_symlog_median ratio_loose_median
+1                     1.0737175                 1.0396649           1.064771
+2                     1.1232994                 1.0591866           1.081025
+3                     0.9663734                 0.9778005           1.000642
+  ratio_strict_median ratio_regulator_axis_only_median
+1            1.018382                        1.0543351
+2            1.043909                        1.0744828
+3            0.984195                        0.9629311
+  ratio_group_axis_only_median
+1                    1.0027027
+2                    1.0061182
+3                    0.9993259
+                 contrast tau_plain_plus_profile tau_cluster_plus_profile
+1 unit_temperature_vs_CLR             0.06041155               0.06217944
+2     local_symlog_vs_CLR             0.08697679               0.10068978
+  tau_plain_only tau_cluster_only check_plain_se_equals_stored_max_rel_diff
+1     0.08534644       0.09098086                                0.03381738
+2     0.10136200       0.11180074                                0.02614555
+ se_plain se_cluster_primary ratio_primary ratio_regulator_axis_only_primary
+    0.137              0.149         1.089                             1.053
+    0.122              0.124         1.018                             1.012
+    0.182              0.187         1.025                             1.005
+    0.272              0.266         0.979                             0.996
+    0.061              0.071         1.158                             1.150
+    0.098              0.108         1.100                             1.096
+    0.065              0.077         1.171                             1.162
+    0.123              0.141         1.146                             1.140
+    0.118              0.125         1.059                             1.056
+    0.094              0.100         1.061                             1.064
+    0.100              0.087         0.874                             0.870
+    0.088              0.078         0.895                             0.868
+ pred_design_effect pred_eigenvalue pred_cluster_J0.25
+              1.155           1.032              1.052
+              1.125           1.030              1.049
+              1.099           1.015              1.027
+              1.061           1.011              1.020
+              1.335           1.083              1.097
+              1.339           1.084              1.098
+              1.334           1.077              1.105
+              1.333           1.077              1.105
+              1.542           1.088              1.082
+              1.540           1.088              1.082
+              1.736           1.119              1.088
+              1.737           1.118              1.087

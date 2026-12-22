@@ -1,0 +1,2 @@
+[11:03:02] kemmeren: 6169 genes, mode smoke; TF-to-gene (DREAM5 network 4 gold standard) 214263 pairs, 3791 positive, 114 regulator blocks; co-membership (CYC2008 complexes) 875781 pairs, 10308 positive, 213 groups; rebuilt group pair table = stored table 
+[11:03:03] structure saved: 114 regulator blocks, 3791 positive pairs, 213 groups 

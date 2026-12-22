@@ -1,0 +1,6 @@
+[11:05:02] k562: gate max abs diff 0; 150 regulator blocks, 105 groups; clusters at J >= 0.25: 128 regulator clusters, 90 group clusters 
+[11:13:57] plain done 
+[11:22:17] cluster primary done (128 regulator clusters, 90 group clusters) 
+[11:25:06] cluster loose done (85 regulator clusters, 57 group clusters) 
+[11:27:29] cluster strict done (147 regulator clusters, 103 group clusters) 
+[11:27:29] done: 1352 s, peak RSS 0.8 GB 

@@ -1,0 +1,6 @@
+[11:04:55] ecomac: gate max abs diff 0; 197 regulator blocks, 149 groups; clusters at J >= 0.25: 162 regulator clusters, 118 group clusters 
+[11:10:37] plain done 
+[11:16:10] cluster primary done (162 regulator clusters, 118 group clusters) 
+[11:19:02] cluster loose done (129 regulator clusters, 88 group clusters) 
+[11:21:51] cluster strict done (187 regulator clusters, 142 group clusters) 
+[11:21:51] done: 1018 s, peak RSS 0.6 GB 

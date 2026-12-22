@@ -1,0 +1,6 @@
+[11:15:14] yeast: gate max abs diff 0; 114 regulator blocks, 262 groups; clusters at J >= 0.25: 98 regulator clusters, 240 group clusters 
+[11:19:37] plain done 
+[11:23:29] cluster primary done (98 regulator clusters, 240 group clusters) 
+[11:24:58] cluster loose done (74 regulator clusters, 214 group clusters) 
+[11:26:19] cluster strict done (114 regulator clusters, 256 group clusters) 
+[11:26:19] done: 671 s, peak RSS 0.6 GB 

@@ -1,0 +1,2 @@
+[11:03:04] yeast: 5950 genes, mode smoke; TF-to-gene (DREAM5 network 4 gold standard) 220761 pairs, 3935 positive, 114 regulator blocks; co-membership (Complex Portal yeast complexes (merged)) 1282352 pairs, 13438 positive, 262 groups; rebuilt group pair table = stored table 
+[11:03:05] structure saved: 114 regulator blocks, 3935 positive pairs, 262 groups 

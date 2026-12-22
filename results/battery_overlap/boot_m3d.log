@@ -1,0 +1,6 @@
+[11:05:07] m3d: gate max abs diff 0; 199 regulator blocks, 155 groups; clusters at J >= 0.25: 167 regulator clusters, 122 group clusters 
+[11:10:48] plain done 
+[11:16:35] cluster primary done (167 regulator clusters, 122 group clusters) 
+[11:19:37] cluster loose done (131 regulator clusters, 91 group clusters) 
+[11:22:21] cluster strict done (189 regulator clusters, 147 group clusters) 
+[11:22:22] done: 1041 s, peak RSS 0.7 GB 

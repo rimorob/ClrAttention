@@ -1,0 +1,3 @@
+"truth","axis","n_families","near_duplicate_pairs_J_ge_0.5","near_duplicate_within_family_share","pairs_J_ge_0.25","pairs_J_ge_0.25_within_family_share","mean_jaccard_within_family","mean_jaccard_between_families","mean_jaccard_between_family_unions"
+"Arabidopsis DAP-seq, primary","regulators (TF-to-gene axis)",43,146,0.952054794520548,1004,0.940239043824701,0.143922882856535,0.00684730387718426,0.0184951610708211
+"Arabidopsis DAP-seq, sensitivity","regulators (TF-to-gene axis)",43,115,0.965217391304348,818,0.943765281173594,0.12097476983673,0.0037422617210266,0.0106970408396706

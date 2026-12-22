@@ -1,0 +1,6 @@
+[11:05:02] hepg2: gate max abs diff 0; 179 regulator blocks, 125 groups; clusters at J >= 0.25: 151 regulator clusters, 110 group clusters 
+[11:19:32] plain done 
+[11:28:55] cluster primary done (151 regulator clusters, 110 group clusters) 
+[11:31:43] cluster loose done (98 regulator clusters, 69 group clusters) 
+[11:34:34] cluster strict done (173 regulator clusters, 123 group clusters) 
+[11:34:34] done: 1780 s, peak RSS 1.4 GB 

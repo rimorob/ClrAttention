@@ -1,0 +1,3 @@
+"contrast","tau_plain_plus_profile","tau_cluster_plus_profile","tau_plain_only","tau_cluster_only","check_plain_se_equals_stored_max_rel_diff"
+"unit_temperature_vs_CLR",0.0604115523885853,0.0621794404623072,0.085346440598137,0.0909808561402632,0.0338173822316628
+"local_symlog_vs_CLR",0.086976790995543,0.100689775171658,0.101362002478582,0.111800743348178,0.0261455524738432

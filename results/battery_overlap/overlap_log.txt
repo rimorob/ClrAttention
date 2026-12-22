@@ -1,0 +1,175 @@
+                                                                       truth
+                                                                       yeast
+                                                                       yeast
+                                                                    kemmeren
+                                                                    kemmeren
+                                                                         m3d
+                                                                         m3d
+                                                                      ecomac
+                                                                      ecomac
+                                                                        k562
+                                                                        k562
+                                                                       hepg2
+                                                                       hepg2
+                                                Arabidopsis DAP-seq, primary
+                                            Arabidopsis DAP-seq, sensitivity
+ CollecTRI, whole table (regulators with >= 5 targets; no expression filter)
+                         axis   N median_size mean_pairwise_jaccard
+ regulators (TF-to-gene axis) 114          18              0.008242
+  groups (co-membership axis) 262           4              0.000707
+ regulators (TF-to-gene axis) 114          17              0.008087
+  groups (co-membership axis) 213           4              0.000440
+ regulators (TF-to-gene axis) 199           6              0.003736
+  groups (co-membership axis) 155           9              0.006687
+ regulators (TF-to-gene axis) 197           6              0.003831
+  groups (co-membership axis) 149          10              0.006945
+ regulators (TF-to-gene axis) 150           6              0.009069
+  groups (co-membership axis) 105          13              0.017650
+ regulators (TF-to-gene axis) 179           5              0.011306
+  groups (co-membership axis) 125          13              0.016820
+ regulators (TF-to-gene axis) 345         210              0.016861
+ regulators (TF-to-gene axis) 345          98              0.012307
+ regulators (TF-to-gene axis) 756          21              0.012218
+ share_pairs_J_ge_0.10 share_pairs_J_ge_0.25 share_pairs_J_ge_0.50
+               0.01630              0.002484              0.000000
+               0.00266              0.000994              0.000234
+               0.01397              0.002795              0.000000
+               0.00190              0.000399              0.000000
+               0.01056              0.002386              0.000660
+               0.02086              0.005446              0.000838
+               0.01160              0.002590              0.000673
+               0.02168              0.005532              0.000816
+               0.02550              0.003848              0.000358
+               0.03956              0.005495              0.000366
+               0.03226              0.004206              0.000439
+               0.03252              0.004258              0.000258
+               0.03561              0.016919              0.002460
+               0.03072              0.013785              0.001938
+               0.00525              0.000347              0.000123
+ share_with_partner_J_ge_0.25 share_with_partner_J_ge_0.50
+                       0.2632                       0.0000
+                       0.1565                       0.0382
+                       0.2719                       0.0000
+                       0.0751                       0.0000
+                       0.3116                       0.0905
+                       0.3806                       0.1032
+                       0.3401                       0.0914
+                       0.3691                       0.0940
+                       0.2800                       0.0467
+                       0.3048                       0.0381
+                       0.3296                       0.0615
+                       0.2400                       0.0320
+                       0.8261                       0.3565
+                       0.7884                       0.3159
+                       0.1005                       0.0225
+ median_max_jaccard_to_another N_design_effect N_design_effect_chance_corrected
+                         0.143            59.0                             66.2
+                         0.000           221.2                            221.5
+                         0.132            59.6                             66.8
+                         0.000           194.8                            195.1
+                         0.136           114.4                            119.2
+                         0.167            76.4                             80.4
+                         0.125           112.5                            117.3
+                         0.171            73.5                             77.5
+                         0.143            63.8                             68.1
+                         0.143            37.0                             43.7
+                         0.154            59.4                             63.1
+                         0.143            40.5                             47.0
+                         0.439            50.7                             66.3
+                         0.406            65.9                             76.3
+                         0.130            73.9                             83.1
+ mean_pairwise_jaccard_chance_corrected N_eigenvalue N_cluster_J0.25
+                               0.006379        103.7              98
+                               0.000700        247.8             240
+                               0.006244        104.1              97
+                               0.000433        209.0             206
+                               0.003381        171.1             167
+                               0.006023        126.7             122
+                               0.003469        170.6             162
+                               0.006241        122.4             118
+                               0.008075        127.0             128
+                               0.013510         86.1              90
+                               0.010307        142.7             151
+                               0.013403        103.2             110
+                               0.012219        157.9             132
+                               0.010231        178.0             151
+                               0.010728        515.0             712
+ N_cluster_size_weighted_J0.25 N_cluster_J0.10 N_cluster_J0.50
+                          86.6              74             114
+                         211.9             214             256
+                          84.4              73             114
+                         199.9             183             213
+                         141.9             131             189
+                          87.4              91             147
+                         135.2             129             187
+                          84.4              88             142
+                         106.1              85             147
+                          77.1              57             103
+                         123.7              98             173
+                          95.9              69             123
+                          52.0              74             273
+                          60.4              87             285
+                         592.9             450             743
+ ratio_pred_design_effect ratio_pred_eigenvalue
+                     1.39                  1.05
+                     1.09                  1.03
+                     1.38                  1.05
+                     1.05                  1.01
+                     1.32                  1.08
+                     1.42                  1.11
+                     1.32                  1.07
+                     1.42                  1.10
+                     1.53                  1.09
+                     1.68                  1.10
+                     1.74                  1.12
+                     1.76                  1.10
+                     2.61                  1.48
+                     2.29                  1.39
+                     3.20                  1.21
+ ratio_pred_design_effect_chance_corrected ratio_pred_cluster_J0.25
+                                      1.31                     1.08
+                                      1.09                     1.04
+                                      1.31                     1.08
+                                      1.04                     1.02
+                                      1.29                     1.09
+                                      1.39                     1.13
+                                      1.30                     1.10
+                                      1.39                     1.12
+                                      1.48                     1.08
+                                      1.55                     1.08
+                                      1.68                     1.09
+                                      1.63                     1.07
+                                      2.28                     1.62
+                                      2.13                     1.51
+                                      3.02                     1.03
+ ratio_pred_cluster_size_weighted
+                             1.15
+                             1.11
+                             1.16
+                             1.03
+                             1.18
+                             1.33
+                             1.21
+                             1.33
+                             1.19
+                             1.17
+                             1.20
+                             1.14
+                             2.58
+                             2.39
+                             1.13
+                             truth                         axis n_families
+1     Arabidopsis DAP-seq, primary regulators (TF-to-gene axis)         43
+2 Arabidopsis DAP-seq, sensitivity regulators (TF-to-gene axis)         43
+  near_duplicate_pairs_J_ge_0.5 near_duplicate_within_family_share
+1                           146                              0.952
+2                           115                              0.965
+  pairs_J_ge_0.25 pairs_J_ge_0.25_within_family_share
+1            1004                               0.940
+2             818                               0.944
+  mean_jaccard_within_family mean_jaccard_between_families
+1                      0.144                       0.00685
+2                      0.121                       0.00374
+  mean_jaccard_between_family_unions
+1                             0.0185
+2                             0.0107

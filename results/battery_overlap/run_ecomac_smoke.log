@@ -1,0 +1,2 @@
+[11:03:20] ecomac: 4189 genes, mode smoke; TF-to-gene (RegulonDB strong and confirmed) 376861 pairs, 3879 positive, 197 regulator blocks; co-membership (RegulonDB regulons (strong, confirmed), same-operon pairs removed) 1673101 pairs, 157159 positive, 149 groups; rebuilt group pair table = stored table 
+[11:03:22] structure saved: 197 regulator blocks, 3879 positive pairs, 149 groups 

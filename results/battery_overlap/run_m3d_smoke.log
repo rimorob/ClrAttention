@@ -1,0 +1,2 @@
+[11:03:14] m3d: 4297 genes, mode smoke; TF-to-gene (RegulonDB strong and confirmed) 391035 pairs, 3971 positive, 199 regulator blocks; co-membership (RegulonDB regulons (strong, confirmed), same-operon pairs removed) 1762067 pairs, 166112 positive, 155 groups; rebuilt group pair table = stored table 
+[11:03:15] structure saved: 199 regulator blocks, 3971 positive pairs, 155 groups 
