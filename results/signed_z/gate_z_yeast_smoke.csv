@@ -1,0 +1,3 @@
+"dataset","z","n_genes","n_entries_z_above_2","max_abs_diff","tol","pass","bandwidth_fallbacks","median_bandwidth","max_z","share_entries_z_above_2","seconds_compute","seconds_gate"
+"yeast","smooth",200,25331,1.81924320052929e-07,0.01,TRUE,0,0.0110933727902572,3.76269005224418,0.0212420136990752,72.4909794330597,11.6956136226654
+"yeast","adaptive",200,25991,3.2141968375754e-07,0.01,TRUE,0,0.0110933727902572,4.45520303743612,0.0218320994560204,149.838638305664,315.557124853134
