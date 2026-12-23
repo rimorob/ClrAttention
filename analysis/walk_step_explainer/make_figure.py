@@ -34,8 +34,8 @@ NETS = [
          note="a and b are independent (z ≤ 0, so not partners),\nyet they meet at c: P²(a→b) > 0."),
 ]
 
-fig, ax = plt.subplots(figsize=(17.5, 11.5))
-ax.set_xlim(0, 175); ax.set_ylim(0, 115); ax.axis("off")
+fig, ax = plt.subplots(figsize=(17.5, 18.0))
+ax.set_xlim(0, 175); ax.set_ylim(-65, 115); ax.axis("off")
 
 def box(x, y, w, h, text, fc="#ffffff", ec=INK, fs=10.5, bold=False, lw=1.3):
     ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.4,rounding_size=1.2", fc=fc, ec=ec, lw=lw))
@@ -53,7 +53,7 @@ steps = [
     ("2  Attend", "each gene turns its z's into\nprobabilities: softmax(z),\nunit temperature"),
     ("3  Step", "stay put with probability ½;\notherwise move to a partner\nchosen by attention"),
     ("4  Repeat", "9 steps in all:\nthe matrix P⁹"),
-    ("5  Read out", "row z of P⁹, both directions\ncombined: final pair score"),
+    ("5  Read out", "row z of log P⁹, then the two\ndirections combined:\nfinal pair score"),
 ]
 bx, bw, by, bh, gap = 2, 30, 96, 12, 5.5
 for k, (t, d) in enumerate(steps):
@@ -64,7 +64,7 @@ for k, (t, d) in enumerate(steps):
     ax.text(x + bw / 2, by + 4.3, d, fontsize=9, ha="center", va="center", color=INK, linespacing=1.25)
     if k < len(steps) - 1: arrow((x + bw + 0.6, by + bh / 2), (x + bw + gap - 0.6, by + bh / 2))
 x3 = bx + 2 * (bw + gap); x4 = bx + 3 * (bw + gap)
-ax.text((x3 + x4 + bw) / 2, by - 3.2, "the tree below zooms into steps 3 and 4", ha="center", fontsize=9.5, color="#a15c00", style="italic")
+ax.text((x3 + x4 + bw) / 2, by - 3.2, "trees A and B zoom into steps 3 and 4; panel C into step 5", ha="center", fontsize=9.5, color="#a15c00", style="italic")
 
 # ---- tree rows ----------------------------------------------------------------------------
 def draw_row(net, yc, tag):
@@ -72,8 +72,8 @@ def draw_row(net, yc, tag):
     P2 = P @ P; P9 = np.linalg.matrix_power(P, 9)
     # setup panel: mini network + attention table
     ax.text(2, yc + 21.5, tag + "  " + net["name"], fontsize=13, fontweight="bold", color=INK, va="center")
-    pos = net["pos"]; sx, sy, sc = 6.5, yc + 8.5, 6.0
-    xy = {g: (sx + pos[g][0] * sc, sy + pos[g][1] * sc * 0.9) for g in G}
+    pos = net["pos"]; sx, sy, sc = 6.5, yc + 9.6, 6.0
+    xy = {g: (sx + pos[g][0] * sc, sy + pos[g][1] * sc * 0.82) for g in G}
     for i, j in itertools.combinations(range(3), 2):
         if z[i, j] > 0:
             p, q = xy[G[i]], xy[G[j]]
@@ -97,7 +97,7 @@ def draw_row(net, yc, tag):
             v = A[r, c]
             ax.text(8 + c * 5.6, y, "–" if r == c else f"{v:.2f}", fontsize=9.5, va="center", ha="left",
                     color=GREY if (r == c or v == 0) else INK)
-    for c, h in enumerate(G): ax.text(8.6 + c * 5.6, yc - 0.1, h, fontsize=8.5, color=COL[h], fontweight="bold", ha="left", va="center")
+    for c, h in enumerate(G): ax.text(8.0 + c * 5.6, yc - 0.1, h, fontsize=8.5, color=COL[h], fontweight="bold", ha="left", va="center")
     ax.text(2, yc - 12.4, "P = ½·I + ½·A  (stay ½, move ½·A)", fontsize=8.5, color=INK, va="center")
     ax.text(2, yc - 15.6, net["note"], fontsize=8.6, color="#a15c00", va="center", style="italic", linespacing=1.3)
 
@@ -171,8 +171,80 @@ res = {}
 res["chain"] = draw_row(NETS[0], 70, "A")
 res["conv"] = draw_row(NETS[1], 24, "B")
 
+
+# ---- panel C: the read-out -------------------------------------------------------------
+def row_z(M):
+    """Row z of log M over off-diagonal entries (sample sd), as gl_zmat; exact ties (sd ~ 0) give 0."""
+    L = np.log(M); Z = np.zeros((3, 3))
+    for i in range(3):
+        o = [j for j in range(3) if j != i]
+        sd = L[i, o].std(ddof=1)
+        if sd > 1e-9: Z[i, o] = (L[i, o] - L[i, o].mean()) / sd
+    return Z
+
+def readouts(P9):
+    Z = row_z(P9); S = (Z + Z.T) / np.sqrt(2)
+    a = (np.log(P9) + np.log(P9).T) / 2                      # symmetrised log
+    Zs = row_z(np.exp(a)); Ss = (Zs + Zs.T) / np.sqrt(2)
+    return dict(Z=Z, S=S, a=a, Zs=Zs, Ss=Ss)
+
+PAIRS = [(0, 1), (0, 2), (1, 2)]
+
+def matrix(x, y, M, title, fmt, tint=True, w=4.6, h=3.3):
+    ax.text(x + 1.5 * w, y + 4.6, title, ha="center", va="center", fontsize=8.8, fontweight="bold", color=INK)
+    for k, g in enumerate(G):
+        ax.text(x + (k + .5) * w, y + 1.7, g, ha="center", va="center", fontsize=8.5, fontweight="bold", color=COL[g])
+        ax.text(x - 1.4, y - (k + .5) * h, g, ha="center", va="center", fontsize=8.5, fontweight="bold", color=COL[g])
+    for i in range(3):
+        for j in range(3):
+            v = M[i, j]; diag = i == j
+            fc = "#f2f3f5" if diag else ("#ffffff" if not tint else ("#dbe8f5" if v > 1e-9 else "#fbe5d0" if v < -1e-9 else "#ffffff"))
+            ax.add_patch(plt.Rectangle((x + j * w, y - (i + 1) * h), w, h, fc=fc, ec="#c5c9d0", lw=0.8))
+            txt = "–" if diag else ("0.00" if abs(v) < 1e-9 else format(v, fmt))
+            ax.text(x + (j + .5) * w, y - (i + .5) * h, txt, ha="center", va="center", fontsize=8.6, color=GREY if diag else INK)
+
+def chips(x, y, S, edges, title):
+    ax.text(x + 6, y + 4.6, title, ha="center", va="center", fontsize=8.8, fontweight="bold", color=INK)
+    order = sorted(PAIRS, key=lambda p: -S[p])
+    for k, (i, j) in enumerate(order):
+        yy = y - 0.3 - k * 3.6
+        true = (i, j) in edges
+        ax.add_patch(FancyBboxPatch((x, yy - 2.6), 12, 2.6, boxstyle="round,pad=0.2,rounding_size=0.8",
+                                    fc="#dbe8f5" if S[i, j] > 0 else "#fbe5d0", ec=INK if true else "#c5c9d0", lw=1.8 if true else 0.9))
+        ax.text(x + 2.6, yy - 1.3, G[i], ha="center", va="center", fontsize=9.5, fontweight="bold", color=COL[G[i]])
+        ax.text(x + 3.9, yy - 1.3, "–", ha="center", va="center", fontsize=9.5, color=INK)
+        ax.text(x + 5.2, yy - 1.3, G[j], ha="center", va="center", fontsize=9.5, fontweight="bold", color=COL[G[j]])
+        ax.text(x + 9.2, yy - 1.3, f"{S[i, j]:+.2f}", ha="center", va="center", fontsize=9.3, color=INK)
+
+ax.plot([2, 173], [-1.0, -1.0], color=LIGHT, lw=1.5)
+ax.text(2, -4.5, "C  Read-out: from P⁹ to one score per pair", fontsize=13, fontweight="bold", color=INK, va="center")
+ax.text(2, -8.4, "Each row of log P⁹ is turned into z scores (how high is this entry for this gene?), then the two directions are added: (z_ij + z_ji) / √2."
+        "\nSymmetrised-log averages log P⁹_ij and log P⁹_ji first.  Negative values are kept.", fontsize=9, color=INK, va="center")
+ax.text(40, -12.6, "Route 1: sign-kept read-out  (unit-temperature co-primary)", fontsize=10, fontweight="bold", color="#a15c00", va="center")
+ax.text(108, -12.6, "Route 2: symmetrised-log read-out  (shown on the same P⁹)", fontsize=10, fontweight="bold", color="#a15c00", va="center")
+ax.plot([103.5, 103.5], [-12, -54], color="#c5c9d0", lw=1, ls="--")
+
+RO = {}
+for k, (net, key, edges) in enumerate([(NETS[0], "chain", {(0, 1), (1, 2)}), (NETS[1], "conv", {(0, 2), (1, 2)})]):
+    y = -22.0 - k * 21.0
+    P9 = res[key]["P9"]; r = readouts(P9); RO[key] = r
+    ax.text(2, y - 3.0, ["A  Chain", "B  Convergent"][k], fontsize=11, fontweight="bold", color=INK, va="center")
+    ax.text(2, y - 6.4, ["true wiring: a–b, b–c", "true wiring: a–c, b–c"][k], fontsize=8.8, color=GREY, va="center")
+    matrix(23, y, P9, "P⁹", ".3f", tint=False)
+    matrix(45, y, r["Z"], "row z of log P⁹", "+.2f")
+    chips(64.5, y, r["S"], edges, "pair score")
+    matrix(114, y, r["a"], "mean log, both ways", ".2f", tint=False)
+    matrix(136, y, r["Zs"], "row z of that", "+.2f")
+    chips(157, y, r["Ss"], edges, "pair score")
+    for x_from, x_to in [(37.4, 42.2), (59.4, 63.6), (128.4, 133.2), (150.4, 156)]:
+        arrow((x_from, y - 5.0), (x_to, y - 5.0), color=GREY, lw=1.2)
+    arrow((80, y - 5.0), (80, y - 5.0), color="white", lw=0)
+ax.text(2, -56.5, "Bold outline = a true edge of the toy. In both toys both routes score the two true edges +0.50 and the missing edge −1.00.\n"
+        "Caveat: with three genes a row has only two other entries, so its z can only be +0.71, −0.71 or 0 (an exact tie, set to 0 here);\nthe toy shows the mechanics, not how strong a score gets.",
+        fontsize=8.8, color="#a15c00", va="center", style="italic")
+
 ax.plot([2, 173], [50.0, 50.0], color=LIGHT, lw=1.5)
-ax.text(2, 1.0, "Toy numbers: z values are illustrative; temperature 1 and the ½ stay probability are the method's own rules. "
+ax.text(2, -64.5, "Toy numbers: z values are illustrative; temperature 1 and the ½ stay probability are the method's own rules. "
         "In real data each gene has up to 50 positive partners, and the registered 'local' variant\nsets each gene's temperature so it listens to about 10 effective partners; "
         "with only two candidates per gene that rule is undefined, so the toy uses temperature 1.",
         fontsize=8.3, color=GREY, va="bottom", linespacing=1.35)
@@ -180,7 +252,12 @@ fig.savefig(OUT + ".png", dpi=150, bbox_inches="tight", facecolor="white")
 fig.savefig(OUT + ".pdf", bbox_inches="tight", facecolor="white")
 
 # verification of the numbers shown
+with open(OUT + "_P9.txt", "w") as f:
+    for name, r in res.items():
+        np.savetxt(f, r["P9"], fmt="%.17g")
 with open(OUT + "_verification.txt", "w") as f:
+    for name, r in RO.items():
+        f.write(f"{name} read-out\nsign-kept pair scores ab, ac, bc: {[round(float(r['S'][q]), 4) for q in PAIRS]}\nsymmetrised-log pair scores ab, ac, bc: {[round(float(r['Ss'][q]), 4) for q in PAIRS]}\n\n")
     for name, r in res.items():
         f.write(f"{name}\nA=\n{np.round(r['A'],4)}\nP row a: {np.round(r['P'][0],4)}\n")
         f.write(f"P^2 row a: {np.round(r['P2'][0],4)}  (sum {r['P2'][0].sum():.6f})\n")
