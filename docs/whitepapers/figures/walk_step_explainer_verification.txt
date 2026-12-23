@@ -1,3 +1,9 @@
+tau=0.25: a attention to b,c = [9.997e-01 3.000e-04]; effective partners 1.003; P^9 row a [0.251  0.4999 0.2491]
+tau=0.5: a attention to b,c = [0.982 0.018]; effective partners 1.094; P^9 row a [0.2531 0.4955 0.2514]
+tau=1: a attention to b,c = [0.8808 0.1192]; effective partners 1.441; P^9 row a [0.2662 0.4683 0.2655]
+tau=2: a attention to b,c = [0.7311 0.2689]; effective partners 1.790; P^9 row a [0.2889 0.4223 0.2888]
+tau=10000: a attention to b,c = [0.5 0.5]; effective partners 2.000; P^9 row a [0.3333 0.3334 0.3333]
+
 chain read-out
 sign-kept pair scores ab, ac, bc: [0.5, -1.0, 0.5]
 symmetrised-log pair scores ab, ac, bc: [0.5, -1.0, 0.5]

@@ -34,8 +34,8 @@ NETS = [
          note="a and b are independent (z ≤ 0, so not partners),\nyet they meet at c: P²(a→b) > 0."),
 ]
 
-fig, ax = plt.subplots(figsize=(17.5, 18.0))
-ax.set_xlim(0, 175); ax.set_ylim(-65, 115); ax.axis("off")
+fig, ax = plt.subplots(figsize=(17.5, 21.6))
+ax.set_xlim(0, 175); ax.set_ylim(-65, 151); ax.axis("off")
 
 def box(x, y, w, h, text, fc="#ffffff", ec=INK, fs=10.5, bold=False, lw=1.3):
     ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.4,rounding_size=1.2", fc=fc, ec=ec, lw=lw))
@@ -47,24 +47,61 @@ def arrow(p, q, rad=0.0, color=INK, lw=1.4, style="-|>", ls="-"):
                                  connectionstyle=f"arc3,rad={rad}", linestyle=ls, shrinkA=0, shrinkB=0))
 
 # ---- header flowchart ------------------------------------------------------------------
-ax.text(2, 112.5, "One step of the attention walk, followed as a probability tree", fontsize=17, fontweight="bold", color=INK, va="center")
+ax.text(2, 148.5, "One step of the attention walk, followed as a probability tree", fontsize=17, fontweight="bold", color=INK, va="center")
 steps = [
     ("1  Score", "CLR z for every pair\n(negative z → 0: not a partner)"),
-    ("2  Attend", "each gene turns its z's into\nprobabilities: softmax(z),\nunit temperature"),
+    ("2  Attend", "each gene turns its z's into\nprobabilities: softmax(z / τ)\nτ = temperature"),
     ("3  Step", "stay put with probability ½;\notherwise move to a partner\nchosen by attention"),
     ("4  Repeat", "9 steps in all:\nthe matrix P⁹"),
     ("5  Read out", "row z of log P⁹, then the two\ndirections combined:\nfinal pair score"),
 ]
-bx, bw, by, bh, gap = 2, 30, 96, 12, 5.5
+bx, bw, by, bh, gap = 2, 30, 132, 12, 5.5
 for k, (t, d) in enumerate(steps):
     x = bx + k * (bw + gap)
     ax.add_patch(FancyBboxPatch((x, by), bw, bh, boxstyle="round,pad=0.4,rounding_size=1.2",
-                                fc="#f3f6fb" if k != 2 else "#fff4dc", ec=INK, lw=1.3))
+                                fc="#fff4dc" if k == 2 else "#f1e9f7" if k == 1 else "#f3f6fb", ec=INK, lw=1.3))
     ax.text(x + 1.5, by + bh - 2.1, t, fontsize=11.5, fontweight="bold", color=INK, va="center")
     ax.text(x + bw / 2, by + 4.3, d, fontsize=9, ha="center", va="center", color=INK, linespacing=1.25)
     if k < len(steps) - 1: arrow((x + bw + 0.6, by + bh / 2), (x + bw + gap - 0.6, by + bh / 2))
 x3 = bx + 2 * (bw + gap); x4 = bx + 3 * (bw + gap)
-ax.text((x3 + x4 + bw) / 2, by - 3.2, "trees A and B zoom into steps 3 and 4; panel C into step 5", ha="center", fontsize=9.5, color="#a15c00", style="italic")
+ax.text((x3 + x4 + bw) / 2, 94.6, "trees A and B zoom into steps 3 and 4 at τ = 1; panel C into step 5", ha="center", fontsize=9.5, color="#a15c00", style="italic")
+
+# ---- temperature band: the only place T enters ----------------------------------------------
+PURPLE = "#6b3fa0"
+ax.add_patch(FancyBboxPatch((2, 97.5), 171, 30.0, boxstyle="round,pad=0.4,rounding_size=1.5", fc="#faf7fd", ec=PURPLE, lw=1.4))
+arrow((bx + (bw + gap) + bw / 2, 131.4), (bx + (bw + gap) + bw / 2, 128.2), color=PURPLE, lw=1.8)
+ax.text(5, 124.5, "Temperature τ acts in step 2, and nowhere else", fontsize=13, fontweight="bold", color=PURPLE, va="center")
+ax.text(5, 120.2, "attention of gene i to partner j  =  exp(z_ij / τ)  ÷  Σ_k exp(z_ik / τ)", fontsize=10.5, color=INK, va="center")
+for k, line in enumerate(["τ sets how unevenly the moving half is split among partners.",
+                          "Small τ: the strongest partner takes nearly all.  Large τ: equal split.",
+                          "τ does not change who is a partner (z ≤ 0 never is),",
+                          "the ½ chance of staying, or the 9 steps.",
+                          "Unit temperature: τ = 1 for every gene (log2 τ = 0).",
+                          "Registered local: each gene gets its own τ, set so that",
+                          "it listens to about 10 partners' worth (effective partners)."]):
+    ax.text(5, 116.3 - 2.55 * k, line, fontsize=9.3, color=INK, va="center")
+
+ax.text(74, 124.5, "Example: gene a in the chain (z to b = 3, z to c = 1)", fontsize=10.5, fontweight="bold", color=INK, va="center")
+for x, t in [(74, "τ"), (82, "attention of a:  to b | to c"), (125, "effective\npartners"), (140, "row a of P⁹:  a | b | c")]:
+    ax.text(x, 120.6, t, fontsize=8.8, fontweight="bold", color=GREY, va="center", linespacing=1.15)
+TEMPS = [("0.25", 0.25), ("0.5", 0.5), ("1", 1.0), ("2", 2.0), ("10000", 1e4)]
+TEMP_ROWS = []
+for k, (lab, T) in enumerate(TEMPS):
+    y = 116.8 - 3.5 * k
+    A = attention(chain, T); w = A[0, 1:]; eff = float(np.exp(-(w[w > 0] * np.log(w[w > 0])).sum()))
+    P9r = np.linalg.matrix_power(lazy(A), 9)[0]; TEMP_ROWS.append((lab, w, eff, P9r))
+    if T == 1.0: ax.add_patch(plt.Rectangle((72.5, y - 1.85), 98.5, 3.7, fc="#ece2f5", ec="none", zorder=1.5))
+    ax.text(74, y, lab, fontsize=10, color=INK, va="center", fontweight="bold" if T == 1.0 else "normal", zorder=3)
+    W = 38.0
+    ax.add_patch(plt.Rectangle((82, y - 1.35), W * w[0], 2.7, fc=COL["b"], ec="white", lw=1, zorder=2))
+    ax.add_patch(plt.Rectangle((82 + W * w[0], y - 1.35), W * w[1], 2.7, fc=COL["c"], ec="white", lw=1, zorder=2))
+    ax.text(83, y, f"{w[0]:.3f}", fontsize=8.6, color="white", va="center", fontweight="bold", zorder=3)
+    ax.text(121, y, f"{w[1]:.3f}", fontsize=8.6, color=COL["c"], va="center", ha="left", fontweight="bold", zorder=3)
+    ax.text(129, y, f"{eff:.2f}", fontsize=9.6, color=INK, va="center", zorder=3)
+    for m, g in enumerate(G):
+        ax.text(142 + m * 10, y, f"{P9r[m]:.3f}", fontsize=9.6, color=COL[g], va="center", fontweight="bold", zorder=3)
+ax.text(74, 99.2, "In the convergent toy τ changes nothing: a and b have one partner each, and c's two partners are tied.",
+        fontsize=8.8, color=PURPLE, va="center", style="italic")
 
 # ---- tree rows ----------------------------------------------------------------------------
 def draw_row(net, yc, tag):
@@ -244,9 +281,9 @@ ax.text(2, -56.5, "Bold outline = a true edge of the toy. In both toys both rout
         fontsize=8.8, color="#a15c00", va="center", style="italic")
 
 ax.plot([2, 173], [50.0, 50.0], color=LIGHT, lw=1.5)
-ax.text(2, -64.5, "Toy numbers: z values are illustrative; temperature 1 and the ½ stay probability are the method's own rules. "
+ax.text(2, -64.5, "Toy numbers: z values are illustrative; the softmax and the ½ stay probability are the method's own rules. "
         "In real data each gene has up to 50 positive partners, and the registered 'local' variant\nsets each gene's temperature so it listens to about 10 effective partners; "
-        "with only two candidates per gene that rule is undefined, so the toy uses temperature 1.",
+        "with only two candidates per gene that rule is undefined, so the trees and panel C use τ = 1.",
         fontsize=8.3, color=GREY, va="bottom", linespacing=1.35)
 fig.savefig(OUT + ".png", dpi=150, bbox_inches="tight", facecolor="white")
 fig.savefig(OUT + ".pdf", bbox_inches="tight", facecolor="white")
@@ -256,6 +293,9 @@ with open(OUT + "_P9.txt", "w") as f:
     for name, r in res.items():
         np.savetxt(f, r["P9"], fmt="%.17g")
 with open(OUT + "_verification.txt", "w") as f:
+    for lab, w, eff, P9r in TEMP_ROWS:
+        f.write(f"tau={lab}: a attention to b,c = {np.round(w,4)}; effective partners {eff:.3f}; P^9 row a {np.round(P9r,4)}\n")
+    f.write("\n")
     for name, r in RO.items():
         f.write(f"{name} read-out\nsign-kept pair scores ab, ac, bc: {[round(float(r['S'][q]), 4) for q in PAIRS]}\nsymmetrised-log pair scores ab, ac, bc: {[round(float(r['Ss'][q]), 4) for q in PAIRS]}\n\n")
     for name, r in res.items():
