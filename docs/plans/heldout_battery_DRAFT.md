@@ -6,6 +6,15 @@ Sources: the arms, metric and bootstrap come from `docs/plans/bridging_check_pla
 
 **Power (added 22 Dec).** The power figures of section 6 counted regulator-block noise only. Section 6a replaces them with figures that include profile noise (`docs/plans/heldout_battery_power_addendum.md`). Section 6b adds regulator overlap (effective N). Text marked "[Superseded]" or "[Proposed]" below is a proposal for the PI, not a decision.
 
+
+## Clipping (decision by the principal investigator, not yet carried into the numbers below)
+
+Where two directions are combined by Stouffer, negative z is no longer set to zero. This applies to the first CLR score that feeds attention, in every attention arm, as well as to the read-out.
+
+- Every number in this document that comes from spent data (effects, spread, power) was computed with a clipped first score. Those numbers must be recomputed before this draft can be frozen.
+- The primary with unit attention width has not been scored with the sign kept at the first step.
+- The comparator called "CLR 2007" in the spent-data runs is the Stouffer combination of clipped row z, not the Euclidean rule of the paper. Whether the comparator also drops clipping is open, and its name must say which it is.
+
 ## 1. Arms (frozen; no constant changes for any dataset)
 
 | Arm (name used throughout) | Bridging-check id | Role |

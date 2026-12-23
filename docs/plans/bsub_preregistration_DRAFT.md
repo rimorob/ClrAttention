@@ -2,6 +2,15 @@
 
 Status: DRAFT. Not frozen. Nothing here is binding until the PI has decided the items in section 13 and the freeze entry (section 4, 12) has been completed and committed before any B. subtilis data are opened. Power numbers come from `docs/plans/bsub_power_audit_addendum.md` (which supersedes the power section of `docs/plans/bsub_power_audit.md`); fixed arms and noise levels come from `docs/plans/bridging_check_plan.md` and `results/bridging_check/`.
 
+
+## Clipping (decision by the principal investigator, not yet carried into the numbers below)
+
+Where two directions are combined by Stouffer, negative z is no longer set to zero. This applies to the first CLR score that feeds attention, in every attention arm, as well as to the read-out.
+
+- Every number in this document that comes from spent data (effects, spread, power) was computed with a clipped first score. Those numbers must be recomputed before this draft can be frozen.
+- The primary with unit attention width has not been scored with the sign kept at the first step.
+- The comparator called "CLR 2007" in the spent-data runs is the Stouffer combination of clipped row z, not the Euclidean rule of the paper. Whether the comparator also drops clipping is open, and its name must say which it is.
+
 ## 1. Purpose and claim
 
 Purpose: test, on one organism and one truth that were never used to choose or tune anything, whether two fixed arms of the attention method rank genes more accurately than the 2007 context likelihood of relatedness (CLR), and whether any other fixed arm beats them.
