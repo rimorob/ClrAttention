@@ -1,0 +1,6 @@
+"prediction","observed","held"
+"P1 signed and clipped first scores within 0.05 in log Q, every dataset, both co-primaries","largest absolute log ratio 0.012; 12 of 12 within 0.05",TRUE
+"P2 empirical z at unit width worse than normal z on M3D and EcoMAC","M3D -0.385, EcoMAC -0.296",TRUE
+"P3 empirical z at matched width within 0.10 in log Q on at least four datasets, and does not meet rule 2","5 of 6 within 0.10; rule 2 not met",TRUE
+"P4 signed Stouffer CLR at least as good as Euclidean CLR on at least four datasets","6 of 6",TRUE
+"P5 smoothed and unsmoothed empirical z within 0.05 in log Q at matched width, every dataset","largest absolute log ratio 0.034; 6 of 6 within 0.05",TRUE

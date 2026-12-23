@@ -66,7 +66,7 @@ INFO <- do.call(rbind, lapply(BT, `[[`, "info")); wr(INFO, "bootstrap_blocks.csv
 GS <- utils::read.csv(file.path(OUT, "gate_synthetic.csv"))
 gates <- rbind(data.frame(gate = "continuity arms vs stored bridging check (relative difference)", n = nrow(CG), largest = max(CG$rel_diff), tolerance = 1e-6, passed = all(CG$pass)),
   data.frame(gate = "synthetic: kernel-density CLR vs transcription of clr.m", n = GS$n_compared[1], largest = GS$max_abs_diff[1], tolerance = GS$tol[1], passed = GS$pass[1]),
-  data.frame(gate = "synthetic: z code against direct evaluation (all other synthetic checks, z tolerance)", n = sum(GS$n_compared[2:5]), largest = max(GS$max_abs_diff[2:5]), tolerance = 0.01, passed = all(GS$pass[-1])),
+  data.frame(gate = "synthetic: smoothed and adaptive z against direct evaluation", n = sum(GS$n_compared[2:5]), largest = max(GS$max_abs_diff[2:5]), tolerance = 0.01, passed = all(GS$pass[2:5])),
   data.frame(gate = "real data: smoothed z, entries with z > 2, 200 genes per dataset", n = sum(ZG$n_entries_z_above_2[ZG$z == "smooth"]), largest = max(ZG$max_abs_diff[ZG$z == "smooth"]), tolerance = 0.01, passed = all(ZG$pass[ZG$z == "smooth"])),
   data.frame(gate = "real data: leave-one-out adaptive z, entries with z > 2, 200 genes per dataset", n = sum(ZG$n_entries_z_above_2[ZG$z == "adaptive"]), largest = max(ZG$max_abs_diff[ZG$z == "adaptive"]), tolerance = 0.01, passed = all(ZG$pass[ZG$z == "adaptive"])),
   data.frame(gate = "bootstrap: all-ones weights reproduce point scores", n = nrow(BG), largest = max(BG$abs_diff), tolerance = 1e-9, passed = all(BG$pass)))
@@ -81,7 +81,7 @@ F$arm_f <- factor(F$arm, levels = rev(names(ARM)), labels = rev(unname(short)));
 best <- F[F$best, ]
 p <- ggplot(F, aes(x = log_Q, y = arm_f, colour = family)) +
   geom_vline(data = best, aes(xintercept = log_Q), colour = "#999999", linewidth = 0.3, linetype = "dashed") +
-  geom_errorbarh(aes(xmin = log_Q_lo_plain, xmax = log_Q_hi_plain), height = 0, linewidth = 0.6) +
+  geom_errorbar(aes(xmin = log_Q_lo_plain, xmax = log_Q_hi_plain), orientation = "y", width = 0, linewidth = 0.6) +
   geom_point(aes(shape = kind), size = 2.2, stroke = 0.8, fill = "white") +
   scale_colour_manual(values = c("Normal z" = "#257de0", "Empirical z" = "#f47230", "Smoothed empirical z" = "#00b894", "CLR comparator" = "#666666"), name = NULL) +
   scale_shape_manual(values = c("scored arm or comparator" = 16, "continuity (clipped first score)" = 21), name = NULL) +
@@ -98,7 +98,8 @@ hd <- unname(DSL[DS])
 m <- function(fun) t(sapply(names(ARM), function(a) c(ARM[[a]], vapply(DS, function(d) fun(a, d), ""))))
 rg <- function(a, d) RG[RG$arm == a & RG$dataset == d, ]
 T1 <- tab(c("Arm (Q; * = best on the dataset)", hd), m(function(a, d) sprintf("%.3f%s", rg(a, d)$Q, if (rg(a, d)$best) " *" else "")))
-T2 <- tab(c("Arm (regret, percent below the best; 95% plain-bootstrap interval)", hd), m(function(a, d) { r <- rg(a, d); sprintf("%.1f (%.1f, %.1f)", 100 * r$regret, 100 * r$regret_lo_plain, 100 * r$regret_hi_plain) }))
+nz <- function(x) ifelse(abs(x) < 0.05, 0, x)   # no "-0.0"
+T2 <- tab(c("Arm (regret, percent below the best; 95% plain-bootstrap interval)", hd, "Largest of the six"), t(sapply(names(ARM), function(a) c(ARM[[a]], vapply(DS, function(d) { r <- rg(a, d); sprintf("%.1f (%.1f, %.1f)", nz(100 * r$regret), nz(100 * r$regret_lo_plain), nz(100 * r$regret_hi_plain)) }, ""), sprintf("%.1f", 100 * max(RG$regret[RG$arm == a]))))))
 ct <- function(t) { keys <- unique(CT[, c("contrast_set", "arm", "against")])
   rows <- t(sapply(seq_len(nrow(keys)), function(k) { r <- cg(keys$arm[k], keys$against[k], t); c(keys$contrast_set[k], paste(ARM[[keys$arm[k]]], "vs", ARM[[keys$against[k]]]), sprintf("%+.3f (%+.3f, %+.3f)", r$log_Q_ratio, r$lo, r$hi)) }))
   tab(c("Contrast set", sprintf("log Q ratio (%s bootstrap, 95%% interval)", t), hd, "Mean of six"), rows) }

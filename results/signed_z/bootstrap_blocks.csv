@@ -1,0 +1,13 @@
+"dataset","axis","blocks","pooled_names","clusters","matched_with_partner"
+"yeast","regulators",114,114,98,TRUE
+"yeast","groups",262,262,240,FALSE
+"kemmeren","regulators",114,114,98,TRUE
+"kemmeren","groups",213,213,206,FALSE
+"m3d","regulators",199,199,167,TRUE
+"m3d","groups",155,155,122,TRUE
+"ecomac","regulators",197,199,167,TRUE
+"ecomac","groups",149,155,122,TRUE
+"k562","regulators",150,201,169,TRUE
+"k562","groups",105,129,114,TRUE
+"hepg2","regulators",179,201,169,TRUE
+"hepg2","groups",125,129,114,TRUE

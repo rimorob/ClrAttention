@@ -111,3 +111,7 @@ No large cache. `results/learning_curves/subsets/` (596 small per-subset files, 
 ## Arabidopsis DAP-seq truth rule (22 Dec 2026)
 
 `data/arabidopsis/` 0.62 GB in total, gitignored, counted: `dapseq_raw/` 445 MB (Plant Cistrome peak and target-gene archives, 75 MB and 9.7 MB, plus their unpacked copy, 361 MB; SHA-256 in `SHA256SUMS`), `annotation_raw/` 31 MB (Ensembl Plants TAIR10 release 63 annotation; GEO GPL198 platform table), `geo_series_matrix/` 140 MB (31 AtGenExpress series-matrix files, used only for the duplicate-array check), `geo_meta/` 1.9 MB. **Yes**, all re-downloadable; the unpacked copy can go at once (rebuild with unzip). `results/arabidopsis_truth/` 0.4 MB (tables and the two edge lists, force-added). The 915 CEL files (size UNVERIFIED, about 4 to 8 GB) are not downloaded.
+
+## Signed z / empirical z rescoring (23 Dec 2026)
+
+`results/signed_z/` 1.6 GB (gitignored, under `results/`, not counted): `cache_<dataset>.rds` (pair scores of every arm on the truth pairs, input of the bootstrap) and `cache_yeast_smoke.rds`. **Deletable:** the smoke cache at any time; the six caches once the tables are final (recomputable in about 1.5 hours with `analysis/signed_z/jobs/995*`). Small CSVs, the figure and caption are force-added.

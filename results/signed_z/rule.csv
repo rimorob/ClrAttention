@@ -1,0 +1,5 @@
+"kind","bootstrap","mean_log_Q_ratio","lower_97.5","upper","mean_above_0.05","lower_bound_above_0","datasets_significantly_worse","no_dataset_worse","passes"
+"emp_matched","plain",0.0463983187665534,-0.0178848531179347,0.121785756567379,FALSE,FALSE,"",TRUE,FALSE
+"emp_matched","cluster",0.0463983187665534,-0.0178847283098385,0.118308932190527,FALSE,FALSE,"",TRUE,FALSE
+"smooth_matched","plain",0.053134873144488,-0.0159331895407652,0.118523056730873,TRUE,FALSE,"",TRUE,FALSE
+"smooth_matched","cluster",0.053134873144488,-0.0126469580743324,0.120692168486437,TRUE,FALSE,"",TRUE,FALSE

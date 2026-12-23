@@ -1,0 +1,239 @@
+"contrast_set","arm","against","bootstrap","dataset","log_Q_ratio","lo","hi","p_worse"
+"1 signed minus clipped","unit_signed","unit_clipped_first","plain","yeast",-0.0118076629505385,-0.0610004266143278,0.011720096777459,0.112887112887113
+"1 signed minus clipped","unit_signed","unit_clipped_first","plain","kemmeren",0.00214283183631265,-0.000620984913038713,0.00607358242132845,0.945054945054945
+"1 signed minus clipped","unit_signed","unit_clipped_first","plain","m3d",0.000298140113695065,-0.000824679061697325,0.00111255828272752,0.706293706293706
+"1 signed minus clipped","unit_signed","unit_clipped_first","plain","ecomac",9.33846625448019e-05,-0.000124575480839884,0.000383757790109324,0.759240759240759
+"1 signed minus clipped","unit_signed","unit_clipped_first","plain","k562",0.000469580808413314,2.64500669766465e-05,0.00078340798569148,0.979020979020979
+"1 signed minus clipped","unit_signed","unit_clipped_first","plain","hepg2",0.00209410044810994,-0.000292804373819917,0.00750213021454214,0.957042957042957
+"1 signed minus clipped","unit_signed","unit_clipped_first","plain","mean_of_six",-0.00111827084691045,-0.00909151625884355,0.00287970930324863,0.257742257742258
+"1 signed minus clipped","unit_signed","unit_clipped_first","cluster","yeast",-0.0118076629505385,-0.0559698424433153,0.00985023096971399,0.123876123876124
+"1 signed minus clipped","unit_signed","unit_clipped_first","cluster","kemmeren",0.00214283183631265,-0.000729688689074393,0.00578230924057242,0.933066933066933
+"1 signed minus clipped","unit_signed","unit_clipped_first","cluster","m3d",0.000298140113695065,-0.000853770324791076,0.00116161356410772,0.709290709290709
+"1 signed minus clipped","unit_signed","unit_clipped_first","cluster","ecomac",9.33846625448019e-05,-0.000152756549760885,0.000435164197497501,0.719280719280719
+"1 signed minus clipped","unit_signed","unit_clipped_first","cluster","k562",0.000469580808413314,5.26712799924563e-05,0.000759453591166678,0.982017982017982
+"1 signed minus clipped","unit_signed","unit_clipped_first","cluster","hepg2",0.00209410044810994,-0.000547098786792558,0.00709310252754535,0.947052947052947
+"1 signed minus clipped","unit_signed","unit_clipped_first","cluster","mean_of_six",-0.00111827084691045,-0.00863304677321115,0.00282351376228387,0.307692307692308
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","plain","yeast",0.00863596100390025,-0.00861703411340603,0.0330804677638,0.933066933066933
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","plain","kemmeren",0.00915378975433595,0.00119529999252728,0.0280146308149327,0.995004995004995
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","plain","m3d",0.000115451077522279,-0.00269948878244988,0.00281549939223026,0.331668331668332
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","plain","ecomac",-0.000297530109201184,-0.00150984015881016,0.00338104963890531,0.261738261738262
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","plain","k562",-0.000358652834421459,-0.00705429894451033,0.000686776050328758,0.332667332667333
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","plain","hepg2",7.60672165412491e-05,-0.000802547775080802,0.00164605628358934,0.718281718281718
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","plain","mean_of_six",0.00288751435144618,-0.000212029275394077,0.00765708632445116,0.967032967032967
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","cluster","yeast",0.00863596100390025,-0.00764214445054514,0.0316310103700491,0.946053946053946
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","cluster","kemmeren",0.00915378975433595,0.00108688189551217,0.0292889192132427,0.994005994005994
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","cluster","m3d",0.000115451077522279,-0.00250011084132478,0.00472003919564191,0.425574425574426
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","cluster","ecomac",-0.000297530109201184,-0.00175053640327791,0.00703835303233412,0.194805194805195
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","cluster","k562",-0.000358652834421459,-0.00750397329223353,0.000697943889677879,0.335664335664336
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","cluster","hepg2",7.60672165412491e-05,-0.000992093052880641,0.00156358172740195,0.669330669330669
+"1 signed minus clipped","local_symlog_signed","local_symlog_clipped_first","cluster","mean_of_six",0.00288751435144618,-0.000464461957597848,0.00809020406908123,0.963036963036963
+"2 adoption rule","emp_matched","unit_signed","plain","yeast",0.035112344667897,-0.102595894123183,0.153340723908139,0.656343656343656
+"2 adoption rule","emp_matched","unit_signed","plain","kemmeren",0.327314421009605,0.0691532530424481,0.560264701401258,0.999000999000999
+"2 adoption rule","emp_matched","unit_signed","plain","m3d",-0.0409339799957255,-0.185973928412413,0.0918618831108717,0.322677322677323
+"2 adoption rule","emp_matched","unit_signed","plain","ecomac",0.0341216840924533,-0.139597551814846,0.204167826358134,0.688311688311688
+"2 adoption rule","emp_matched","unit_signed","plain","k562",-0.0712867332383909,-0.162688010357829,0.036283444236959,0.113886113886114
+"2 adoption rule","emp_matched","unit_signed","plain","hepg2",-0.00593782393651906,-0.0702171878576641,0.120022924136323,0.627372627372627
+"2 adoption rule","emp_matched","unit_signed","plain","mean_of_six",0.0463983187665534,-0.0178848531179347,0.121785756567379,0.93006993006993
+"2 adoption rule","emp_matched","unit_signed","cluster","yeast",0.035112344667897,-0.097117777534456,0.191959008815429,0.67032967032967
+"2 adoption rule","emp_matched","unit_signed","cluster","kemmeren",0.327314421009605,0.0851321028124644,0.567019619152147,0.996003996003996
+"2 adoption rule","emp_matched","unit_signed","cluster","m3d",-0.0409339799957255,-0.210906976059053,0.0988382800723457,0.333666333666334
+"2 adoption rule","emp_matched","unit_signed","cluster","ecomac",0.0341216840924533,-0.139538649249751,0.200971486907232,0.681318681318681
+"2 adoption rule","emp_matched","unit_signed","cluster","k562",-0.0712867332383909,-0.163975762640757,0.0451204548156036,0.137862137862138
+"2 adoption rule","emp_matched","unit_signed","cluster","hepg2",-0.00593782393651906,-0.0773885953531584,0.115328383423215,0.623376623376623
+"2 adoption rule","emp_matched","unit_signed","cluster","mean_of_six",0.0463983187665534,-0.0178847283098385,0.118308932190527,0.919080919080919
+"2 adoption rule","smooth_matched","unit_signed","plain","yeast",0.0232717216518448,-0.136241445836412,0.13425252647632,0.4995004995005
+"2 adoption rule","smooth_matched","unit_signed","plain","kemmeren",0.320815843025434,0.0669770375056248,0.542442601949253,0.998001998001998
+"2 adoption rule","smooth_matched","unit_signed","plain","m3d",-0.00683071330325985,-0.151126845696643,0.110889109236267,0.48951048951049
+"2 adoption rule","smooth_matched","unit_signed","plain","ecomac",0.0579691965167716,-0.112552333052552,0.213099613357907,0.777222777222777
+"2 adoption rule","smooth_matched","unit_signed","plain","k562",-0.0735266869300382,-0.159992254175812,0.0257239360148655,0.0839160839160839
+"2 adoption rule","smooth_matched","unit_signed","plain","hepg2",-0.00289012209382473,-0.0642141847800892,0.111386971878493,0.644355644355644
+"2 adoption rule","smooth_matched","unit_signed","plain","mean_of_six",0.053134873144488,-0.0159331895407652,0.118523056730873,0.944055944055944
+"2 adoption rule","smooth_matched","unit_signed","cluster","yeast",0.0232717216518448,-0.131353902139988,0.159933918104428,0.545454545454545
+"2 adoption rule","smooth_matched","unit_signed","cluster","kemmeren",0.320815843025434,0.0822058404031248,0.545006668613103,0.996003996003996
+"2 adoption rule","smooth_matched","unit_signed","cluster","m3d",-0.00683071330325985,-0.182519058060525,0.118556211968291,0.467532467532468
+"2 adoption rule","smooth_matched","unit_signed","cluster","ecomac",0.0579691965167716,-0.115295302960882,0.210364871610831,0.757242757242757
+"2 adoption rule","smooth_matched","unit_signed","cluster","k562",-0.0735266869300382,-0.153911328852487,0.0314061907206835,0.0959040959040959
+"2 adoption rule","smooth_matched","unit_signed","cluster","hepg2",-0.00289012209382473,-0.0729412876228526,0.104209801558142,0.628371628371628
+"2 adoption rule","smooth_matched","unit_signed","cluster","mean_of_six",0.053134873144488,-0.0126469580743324,0.120692168486437,0.932067932067932
+"3 comparators","clr_stouffer_signed","clr_euclidean","plain","yeast",0.0267264000112448,0.00751376399003203,0.0548028942677401,0.996003996003996
+"3 comparators","clr_stouffer_signed","clr_euclidean","plain","kemmeren",0.0426694404878738,0.0162050757774426,0.0769022670591853,1
+"3 comparators","clr_stouffer_signed","clr_euclidean","plain","m3d",0.0195134101745746,-0.000856054677711904,0.046357235329861,0.968031968031968
+"3 comparators","clr_stouffer_signed","clr_euclidean","plain","ecomac",0.00913625814978878,-0.0118148399018198,0.0309112532257185,0.813186813186813
+"3 comparators","clr_stouffer_signed","clr_euclidean","plain","k562",0.0295046092204705,0.0127975471434359,0.0514527243027334,0.999000999000999
+"3 comparators","clr_stouffer_signed","clr_euclidean","plain","hepg2",0.042868656496603,0.0218704561030749,0.0667503708519402,1
+"3 comparators","clr_stouffer_signed","clr_euclidean","plain","mean_of_six",0.0284031290900926,0.0202752941263814,0.0410900046068732,1
+"3 comparators","clr_stouffer_signed","clr_euclidean","cluster","yeast",0.0267264000112448,0.00863193589758564,0.0520095294452112,0.997002997002997
+"3 comparators","clr_stouffer_signed","clr_euclidean","cluster","kemmeren",0.0426694404878738,0.014026363442661,0.0739204740500505,1
+"3 comparators","clr_stouffer_signed","clr_euclidean","cluster","m3d",0.0195134101745746,-0.00263028237679194,0.0481485453386789,0.961038961038961
+"3 comparators","clr_stouffer_signed","clr_euclidean","cluster","ecomac",0.00913625814978878,-0.0123358557062447,0.0330042648091865,0.826173826173826
+"3 comparators","clr_stouffer_signed","clr_euclidean","cluster","k562",0.0295046092204705,0.0116400737213592,0.0508489294180302,0.998001998001998
+"3 comparators","clr_stouffer_signed","clr_euclidean","cluster","hepg2",0.042868656496603,0.0232136199659176,0.0661297243315922,0.999000999000999
+"3 comparators","clr_stouffer_signed","clr_euclidean","cluster","mean_of_six",0.0284031290900926,0.0192429446384122,0.0407110555387803,1
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","plain","yeast",0.30850454066477,0.0971028448819114,0.624029161158228,0.993006993006993
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","plain","kemmeren",0.539615850895159,0.208598994484463,0.917597374593594,1
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","plain","m3d",0.146936686432779,0.00909357578702695,0.265862533636902,0.984015984015984
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","plain","ecomac",0.314967730689725,0.176479182868825,0.435723442208459,1
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","plain","k562",0.240983265744372,0.00966341996205762,0.427794927726907,0.979020979020979
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","plain","hepg2",0.0547209402811211,-0.160391554641051,0.231772690714341,0.678321678321678
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","plain","mean_of_six",0.267621502451321,0.173165467047877,0.383460549738807,1
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","cluster","yeast",0.30850454066477,0.0948954979265772,0.62210989322292,0.992007992007992
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","cluster","kemmeren",0.539615850895159,0.180207799258204,0.909709456650343,1
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","cluster","m3d",0.146936686432779,-0.019971715555788,0.255319419144679,0.95004995004995
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","cluster","ecomac",0.314967730689725,0.13844975418512,0.425987843351477,1
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","cluster","k562",0.240983265744372,-0.00687994122663324,0.438084465827849,0.973026973026973
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","cluster","hepg2",0.0547209402811211,-0.146905704498169,0.21099737571157,0.685314685314685
+"4 co-primary vs comparator","unit_signed","clr_stouffer_signed","cluster","mean_of_six",0.267621502451321,0.165000524303314,0.372691613957635,1
+"4 co-primary vs comparator","unit_signed","clr_euclidean","plain","yeast",0.335230940676015,0.116689735586967,0.659485041137652,0.994005994005994
+"4 co-primary vs comparator","unit_signed","clr_euclidean","plain","kemmeren",0.582285291383032,0.272671488669949,0.954285677708394,1
+"4 co-primary vs comparator","unit_signed","clr_euclidean","plain","m3d",0.166450096607353,0.0467251845242477,0.28254796865325,0.996003996003996
+"4 co-primary vs comparator","unit_signed","clr_euclidean","plain","ecomac",0.324103988839513,0.191878650452295,0.449293934242928,1
+"4 co-primary vs comparator","unit_signed","clr_euclidean","plain","k562",0.270487874964842,0.0386198656062927,0.461460907002307,0.99000999000999
+"4 co-primary vs comparator","unit_signed","clr_euclidean","plain","hepg2",0.0975895967777241,-0.110728712940613,0.284042391191133,0.824175824175824
+"4 co-primary vs comparator","unit_signed","clr_euclidean","plain","mean_of_six",0.296024631541413,0.202697276575696,0.414665231189963,1
+"4 co-primary vs comparator","unit_signed","clr_euclidean","cluster","yeast",0.335230940676015,0.120646803150767,0.660640050178794,0.996003996003996
+"4 co-primary vs comparator","unit_signed","clr_euclidean","cluster","kemmeren",0.582285291383032,0.244347531695971,0.943922251825625,1
+"4 co-primary vs comparator","unit_signed","clr_euclidean","cluster","m3d",0.166450096607353,0.00863170930659979,0.266723444282675,0.981018981018981
+"4 co-primary vs comparator","unit_signed","clr_euclidean","cluster","ecomac",0.324103988839513,0.156340115505683,0.434710882337111,1
+"4 co-primary vs comparator","unit_signed","clr_euclidean","cluster","k562",0.270487874964842,0.0238009386923062,0.472104985514172,0.985014985014985
+"4 co-primary vs comparator","unit_signed","clr_euclidean","cluster","hepg2",0.0975895967777241,-0.101775644142674,0.258765571030913,0.834165834165834
+"4 co-primary vs comparator","unit_signed","clr_euclidean","cluster","mean_of_six",0.296024631541413,0.196026139989146,0.398510179920861,1
+"4 co-primary vs comparator","unit_signed","clr_kde","plain","yeast",0.463789041249098,0.180275636612171,0.892625333316419,0.998001998001998
+"4 co-primary vs comparator","unit_signed","clr_kde","plain","kemmeren",0.641748450092995,0.32142196879709,1.03153220321152,1
+"4 co-primary vs comparator","unit_signed","clr_kde","plain","m3d",0.364208926586418,0.0399984259242436,0.744674804083764,0.987012987012987
+"4 co-primary vs comparator","unit_signed","clr_kde","plain","ecomac",0.488880467409311,0.221531714086842,0.81050860113359,1
+"4 co-primary vs comparator","unit_signed","clr_kde","plain","k562",0.235863889906038,-0.00172823564038606,0.44541270770433,0.974025974025974
+"4 co-primary vs comparator","unit_signed","clr_kde","plain","hepg2",0.0865767003770935,-0.152550633429139,0.311376314842528,0.767232767232767
+"4 co-primary vs comparator","unit_signed","clr_kde","plain","mean_of_six",0.380177912603492,0.254450564131718,0.551975149248457,1
+"4 co-primary vs comparator","unit_signed","clr_kde","cluster","yeast",0.463789041249098,0.180025657203333,0.900330111369733,0.997002997002997
+"4 co-primary vs comparator","unit_signed","clr_kde","cluster","kemmeren",0.641748450092995,0.304872937773067,1.01877791861641,1
+"4 co-primary vs comparator","unit_signed","clr_kde","cluster","m3d",0.364208926586418,-0.0291859624623077,0.728581674131872,0.962037962037962
+"4 co-primary vs comparator","unit_signed","clr_kde","cluster","ecomac",0.488880467409311,0.154901596731661,0.79456371211984,1
+"4 co-primary vs comparator","unit_signed","clr_kde","cluster","k562",0.235863889906038,-0.017013646288467,0.441912348135525,0.965034965034965
+"4 co-primary vs comparator","unit_signed","clr_kde","cluster","hepg2",0.0865767003770935,-0.13596149295299,0.339668525690055,0.754245754245754
+"4 co-primary vs comparator","unit_signed","clr_kde","cluster","mean_of_six",0.380177912603492,0.237431286925383,0.554480621530382,1
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","plain","yeast",0.222517930641948,-0.00849286989544135,0.480381693005953,0.971028971028971
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","plain","kemmeren",0.844569319471401,0.270548655454281,1.37906840664251,1
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","plain","m3d",0.117158057362714,-0.0978457643493877,0.302029265215158,0.862137862137862
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","plain","ecomac",0.352474253621853,0.121558116288794,0.589829101703821,0.996003996003996
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","plain","k562",0.22217598597585,0.0469049271080456,0.405894990711663,0.99000999000999
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","plain","hepg2",0.0267209611774953,-0.126066262142398,0.212460398140413,0.705294705294705
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","plain","mean_of_six",0.29760275137521,0.171469580264713,0.434514121165694,1
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","cluster","yeast",0.222517930641948,0.00167267387778318,0.47301772448434,0.975024975024975
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","cluster","kemmeren",0.844569319471401,0.259005547207167,1.31629445932055,1
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","cluster","m3d",0.117158057362714,-0.123381932795088,0.286170580427483,0.797202797202797
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","cluster","ecomac",0.352474253621853,0.0764422328010108,0.572077600610331,0.993006993006993
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","cluster","k562",0.22217598597585,0.0402200390979379,0.387248195973266,0.989010989010989
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","cluster","hepg2",0.0267209611774953,-0.127357761397096,0.196671575403714,0.674325674325674
+"4 co-primary vs comparator","local_symlog_signed","clr_stouffer_signed","cluster","mean_of_six",0.29760275137521,0.162912028830978,0.420067585186837,1
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","plain","yeast",0.249244330653193,0.0245254650120551,0.51916091865303,0.984015984015984
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","plain","kemmeren",0.887238759959275,0.338013276772674,1.40720753730083,1
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","plain","m3d",0.136671467537288,-0.0659678653188602,0.323044611221194,0.908091908091908
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","plain","ecomac",0.361610511771642,0.130213141980162,0.606269848572428,0.998001998001998
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","plain","k562",0.25168059519632,0.0744734630359055,0.430573571883044,0.996003996003996
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","plain","hepg2",0.0695896176740984,-0.0769281888133693,0.256296291274393,0.865134865134865
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","plain","mean_of_six",0.326005880465303,0.204487379841471,0.460813841140176,1
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","cluster","yeast",0.249244330653193,0.0306227732053064,0.509337482946989,0.985014985014985
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","cluster","kemmeren",0.887238759959275,0.323052402041068,1.35810438476918,1
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","cluster","m3d",0.136671467537288,-0.0919431636639061,0.299571798273023,0.856143856143856
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","cluster","ecomac",0.361610511771642,0.0958758043062111,0.574629987436559,0.996003996003996
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","cluster","k562",0.25168059519632,0.0620194370058819,0.413645187555096,0.995004995004995
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","cluster","hepg2",0.0695896176740984,-0.0836554288502713,0.242066508305409,0.829170829170829
+"4 co-primary vs comparator","local_symlog_signed","clr_euclidean","cluster","mean_of_six",0.326005880465303,0.193729149845419,0.446021277340368,1
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","plain","yeast",0.377802431226277,0.128143668039376,0.727848662158611,0.995004995004995
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","plain","kemmeren",0.946701918669238,0.403469877530879,1.45604036019228,1
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","plain","m3d",0.334430297516353,-0.0602442789883461,0.735912443834937,0.958041958041958
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","plain","ecomac",0.52638699034144,0.173135225917354,0.952857878001524,0.999000999000999
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","plain","k562",0.217056610137516,0.0538777682070027,0.398153608892551,0.989010989010989
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","plain","hepg2",0.0585767212734679,-0.112222471846717,0.279338283448551,0.807192807192807
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","plain","mean_of_six",0.410159161527382,0.265308278844405,0.610588052742694,1
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","cluster","yeast",0.377802431226277,0.105600076719708,0.72339606109891,0.997002997002997
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","cluster","kemmeren",0.946701918669238,0.409461779086193,1.43119733561549,1
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","cluster","m3d",0.334430297516353,-0.134217848451541,0.725544709596621,0.904095904095904
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","cluster","ecomac",0.52638699034144,0.0960956068028668,0.922902059266504,0.992007992007992
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","cluster","k562",0.217056610137516,0.0354144002681425,0.378163119975803,0.991008991008991
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","cluster","hepg2",0.0585767212734679,-0.114527002509972,0.289993467344597,0.775224775224775
+"4 co-primary vs comparator","local_symlog_signed","clr_kde","cluster","mean_of_six",0.410159161527382,0.239126741653281,0.600569822253116,1
+"descriptive","emp_unit","unit_signed","plain","yeast",0.059431501209272,-0.0201934620379295,0.208576440501286,0.939060939060939
+"descriptive","emp_unit","unit_signed","plain","kemmeren",0.312222754077267,0.0904335968282758,0.558100591253583,0.993006993006993
+"descriptive","emp_unit","unit_signed","plain","m3d",-0.385156490080066,-0.673610861626565,-0.119949245477357,0.000999000999000999
+"descriptive","emp_unit","unit_signed","plain","ecomac",-0.296291176208587,-0.588100895907294,-0.0434712010262395,0.011988011988012
+"descriptive","emp_unit","unit_signed","plain","k562",-0.108674624485432,-0.264302023401694,0.0409768935667909,0.0849150849150849
+"descriptive","emp_unit","unit_signed","plain","hepg2",-0.0223015247624657,-0.129139817834128,0.164396593673323,0.494505494505495
+"descriptive","emp_unit","unit_signed","plain","mean_of_six",-0.0734615933750021,-0.178822488566171,0.0467493030981335,0.144855144855145
+"descriptive","emp_unit","unit_signed","cluster","yeast",0.059431501209272,-0.00428612545779092,0.242066670344154,0.97002997002997
+"descriptive","emp_unit","unit_signed","cluster","kemmeren",0.312222754077267,0.0993106727393028,0.569137704742715,0.997002997002997
+"descriptive","emp_unit","unit_signed","cluster","m3d",-0.385156490080066,-0.745324232427381,-0.0998572567785436,0.001998001998002
+"descriptive","emp_unit","unit_signed","cluster","ecomac",-0.296291176208587,-0.644049626130779,-0.030711105459555,0.010989010989011
+"descriptive","emp_unit","unit_signed","cluster","k562",-0.108674624485432,-0.257964093082224,0.0450005683001941,0.110889110889111
+"descriptive","emp_unit","unit_signed","cluster","hepg2",-0.0223015247624657,-0.12732523132272,0.154828630245351,0.510489510489511
+"descriptive","emp_unit","unit_signed","cluster","mean_of_six",-0.0734615933750021,-0.187139434371989,0.0483974727667065,0.161838161838162
+"descriptive","smooth_unit","unit_signed","plain","yeast",0.0753154285884942,-0.0461712633502489,0.193194342222352,0.889110889110889
+"descriptive","smooth_unit","unit_signed","plain","kemmeren",0.320300978417812,0.0961827891865204,0.574226286895895,0.995004995004995
+"descriptive","smooth_unit","unit_signed","plain","m3d",-0.341342416076341,-0.610304362868416,-0.0886615158174375,0.000999000999000999
+"descriptive","smooth_unit","unit_signed","plain","ecomac",-0.257656149969439,-0.528360683787408,-0.0093788675970816,0.021978021978022
+"descriptive","smooth_unit","unit_signed","plain","k562",-0.119744802223361,-0.262591527232437,0.0279998795378541,0.0579420579420579
+"descriptive","smooth_unit","unit_signed","plain","hepg2",-0.0195632237193296,-0.123269356264118,0.159164962200627,0.4995004995005
+"descriptive","smooth_unit","unit_signed","plain","mean_of_six",-0.0571150308303607,-0.156861928056114,0.053763418601152,0.18981018981019
+"descriptive","smooth_unit","unit_signed","cluster","yeast",0.0753154285884942,-0.0282790987622111,0.21695422820874,0.926073926073926
+"descriptive","smooth_unit","unit_signed","cluster","kemmeren",0.320300978417812,0.11033082296378,0.579120415622336,0.997002997002997
+"descriptive","smooth_unit","unit_signed","cluster","m3d",-0.341342416076341,-0.679982507386024,-0.0696985304289187,0.001998001998002
+"descriptive","smooth_unit","unit_signed","cluster","ecomac",-0.257656149969439,-0.575012297821318,0.00453740099892367,0.031968031968032
+"descriptive","smooth_unit","unit_signed","cluster","k562",-0.119744802223361,-0.256117809683029,0.027886889379564,0.0629370629370629
+"descriptive","smooth_unit","unit_signed","cluster","hepg2",-0.0195632237193296,-0.119970855123473,0.153847946948537,0.521478521478521
+"descriptive","smooth_unit","unit_signed","cluster","mean_of_six",-0.0571150308303607,-0.167673004196206,0.0538564347404832,0.221778221778222
+"descriptive","adaptive_matched","unit_signed","plain","yeast",-0.0109009715441626,-0.220811582518476,0.151344657876723,0.388611388611389
+"descriptive","adaptive_matched","unit_signed","plain","kemmeren",0.320509325755034,0.0988563880243023,0.570308946815197,0.999000999000999
+"descriptive","adaptive_matched","unit_signed","plain","m3d",0.0677645926466446,-0.0380943564237162,0.154941264834713,0.878121878121878
+"descriptive","adaptive_matched","unit_signed","plain","ecomac",0.154609727550213,0.0219571994794226,0.264677994126834,0.987012987012987
+"descriptive","adaptive_matched","unit_signed","plain","k562",-0.0406576996770626,-0.12292198265886,0.0531621966611388,0.222777222777223
+"descriptive","adaptive_matched","unit_signed","plain","hepg2",0.0208919383811514,-0.0364401826152706,0.123832246796315,0.83016983016983
+"descriptive","adaptive_matched","unit_signed","plain","mean_of_six",0.0853694855186363,0.0170960694308062,0.146958322962742,0.995004995004995
+"descriptive","adaptive_matched","unit_signed","cluster","yeast",-0.0109009715441626,-0.222525711077004,0.170559181333594,0.433566433566434
+"descriptive","adaptive_matched","unit_signed","cluster","kemmeren",0.320509325755034,0.0997013202193471,0.57421545897866,0.998001998001998
+"descriptive","adaptive_matched","unit_signed","cluster","m3d",0.0677645926466446,-0.0663302679688536,0.163558930697163,0.858141858141858
+"descriptive","adaptive_matched","unit_signed","cluster","ecomac",0.154609727550213,-0.0040905467384751,0.274290439270733,0.968031968031968
+"descriptive","adaptive_matched","unit_signed","cluster","k562",-0.0406576996770626,-0.113546838944424,0.0586778466338175,0.228771228771229
+"descriptive","adaptive_matched","unit_signed","cluster","hepg2",0.0208919383811514,-0.0480887800074902,0.11502638533658,0.81018981018981
+"descriptive","adaptive_matched","unit_signed","cluster","mean_of_six",0.0853694855186363,0.021812216670827,0.149206552257531,0.992007992007992
+"descriptive","smooth_matched","emp_matched","plain","yeast",-0.0118406230160521,-0.0683405347644481,0.00750132587290943,0.0839160839160839
+"descriptive","smooth_matched","emp_matched","plain","kemmeren",-0.00649857798417104,-0.0258230440658585,0.00959307065881751,0.214785214785215
+"descriptive","smooth_matched","emp_matched","plain","m3d",0.0341032666924658,0.00261121671625504,0.0516704221904529,0.989010989010989
+"descriptive","smooth_matched","emp_matched","plain","ecomac",0.0238475124243181,0.000732131821340132,0.0388514415704774,0.979020979020979
+"descriptive","smooth_matched","emp_matched","plain","k562",-0.00223995369164731,-0.0284552549635965,0.0181319128192896,0.446553446553447
+"descriptive","smooth_matched","emp_matched","plain","hepg2",0.00304770184269451,-0.0282369537869189,0.0147810350505788,0.573426573426573
+"descriptive","smooth_matched","emp_matched","plain","mean_of_six",0.00673655437793465,-0.00897828922854268,0.0123499031704832,0.659340659340659
+"descriptive","smooth_matched","emp_matched","cluster","yeast",-0.0118406230160521,-0.0680744247434384,0.00563879344517398,0.0809190809190809
+"descriptive","smooth_matched","emp_matched","cluster","kemmeren",-0.00649857798417104,-0.0242279516813966,0.0110614092916704,0.216783216783217
+"descriptive","smooth_matched","emp_matched","cluster","m3d",0.0341032666924658,0.00310589154526305,0.0552880123932833,0.984015984015984
+"descriptive","smooth_matched","emp_matched","cluster","ecomac",0.0238475124243181,0.00407317999664571,0.0409654473671832,0.991008991008991
+"descriptive","smooth_matched","emp_matched","cluster","k562",-0.00223995369164731,-0.0306685835514664,0.0166151595817027,0.438561438561439
+"descriptive","smooth_matched","emp_matched","cluster","hepg2",0.00304770184269451,-0.0284319933984861,0.0141751860232024,0.579420579420579
+"descriptive","smooth_matched","emp_matched","cluster","mean_of_six",0.00673655437793465,-0.00954652691551109,0.0131824760477784,0.687312687312687
+"descriptive","emp_local_symlog","local_symlog_signed","plain","yeast",-0.143400783719334,-0.430179639416365,-0.00450893037208064,0.023976023976024
+"descriptive","emp_local_symlog","local_symlog_signed","plain","kemmeren",-0.0289034976839126,-0.116297547149214,0.0544417631425323,0.205794205794206
+"descriptive","emp_local_symlog","local_symlog_signed","plain","m3d",0.038372675092214,-0.0782048639715648,0.116543733185709,0.748251748251748
+"descriptive","emp_local_symlog","local_symlog_signed","plain","ecomac",-0.0348890027581903,-0.135931073541512,0.0346093002981925,0.186813186813187
+"descriptive","emp_local_symlog","local_symlog_signed","plain","k562",-0.0654948986286475,-0.110826898699912,-0.016604790937184,0.002997002997003
+"descriptive","emp_local_symlog","local_symlog_signed","plain","hepg2",0.00568284120973081,-0.0779246105374871,0.0760997923481691,0.538461538461538
+"descriptive","emp_local_symlog","local_symlog_signed","plain","mean_of_six",-0.03810544441469,-0.10179468756124,-0.00445662743061083,0.013986013986014
+"descriptive","emp_local_symlog","local_symlog_signed","cluster","yeast",-0.143400783719334,-0.418950307192167,0.000922379401803543,0.026973026973027
+"descriptive","emp_local_symlog","local_symlog_signed","cluster","kemmeren",-0.0289034976839126,-0.122182638828029,0.0553350826162921,0.205794205794206
+"descriptive","emp_local_symlog","local_symlog_signed","cluster","m3d",0.038372675092214,-0.0861915193472034,0.117974552972552,0.753246753246753
+"descriptive","emp_local_symlog","local_symlog_signed","cluster","ecomac",-0.0348890027581903,-0.139372065398674,0.0400248080304417,0.196803196803197
+"descriptive","emp_local_symlog","local_symlog_signed","cluster","k562",-0.0654948986286475,-0.109973522948342,-0.0178789742237056,0.001998001998002
+"descriptive","emp_local_symlog","local_symlog_signed","cluster","hepg2",0.00568284120973081,-0.0802588422819884,0.0824046020855692,0.559440559440559
+"descriptive","emp_local_symlog","local_symlog_signed","cluster","mean_of_six",-0.03810544441469,-0.0996557394089476,0.000111795407314175,0.026973026973027
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","plain","yeast",0.0139685742329179,0.00429797593692096,0.0229551383266375,0.997002997002997
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","plain","kemmeren",0.0260311656285739,0.0165538963697687,0.0360293216900287,1
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","plain","m3d",0.0248422452195403,0.013116940765143,0.0380457659804379,1
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","plain","ecomac",0.0228365683982333,0.0132172938400964,0.0326579617398652,1
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","plain","k562",0.0154797883530781,0.00380832408428794,0.0281838121343225,0.992007992007992
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","plain","hepg2",0.0271644034052614,0.014167342049396,0.042332539696754,1
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","plain","mean_of_six",0.0217204575396008,0.0172024039360512,0.0272050378909868,1
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","cluster","yeast",0.0139685742329179,0.00497609233566749,0.0235001820057233,0.998001998001998
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","cluster","kemmeren",0.0260311656285739,0.0165202465682418,0.0365690788303208,1
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","cluster","m3d",0.0248422452195403,0.0120494578267496,0.0390183960553497,1
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","cluster","ecomac",0.0228365683982333,0.0124421572252289,0.0355096349189036,1
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","cluster","k562",0.0154797883530781,0.00297909115353489,0.0292599062960036,0.987012987012987
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","cluster","hepg2",0.0271644034052614,0.014382889951514,0.0415787859143796,1
+"descriptive","clr_stouffer_signed","clr_stouffer_clipped","cluster","mean_of_six",0.0217204575396008,0.0168620817365026,0.0276475199206682,1

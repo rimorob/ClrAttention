@@ -1,0 +1,7 @@
+"gate","n","largest","tolerance","passed"
+"continuity arms vs stored bridging check (relative difference)",42,3.5527136788005e-15,1e-06,TRUE
+"synthetic: kernel-density CLR vs transcription of clr.m",44850,7.99360577730113e-15,1e-08,TRUE
+"synthetic: smoothed and adaptive z against direct evaluation",27239,6.11072008993574e-07,0.01,TRUE
+"real data: smoothed z, entries with z > 2, 200 genes per dataset",155323,2.07025395049243e-07,0.01,TRUE
+"real data: leave-one-out adaptive z, entries with z > 2, 200 genes per dataset",158781,5.66357834408393e-07,0.01,TRUE
+"bootstrap: all-ones weights reproduce point scores",174,0,1e-09,TRUE
