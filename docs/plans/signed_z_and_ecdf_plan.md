@@ -53,3 +53,14 @@ For each contrast: log(Q ratio) per dataset with interval, and the unweighted me
 
 ## Limits
 These six datasets have been used many times; nothing here is held out. Spread and power figures in the two preregistration drafts must be recomputed for whichever version is frozen.
+
+## Amendment 1 (implementation points the plan left open; committed before any score of this plan)
+No arm, rule or prediction is changed.
+1. **Matched resampling for datasets that share a truth.** The regulator (or group) names of the two datasets are pooled; each replicate draws as many names as the pooled list holds, with replacement, and each dataset's block takes the count of its name. This applies to the regulator axis of all three pairs and to the co-membership axis of M3D/EcoMAC and K562/HepG2 (regulon names). Yeast and Kemmeren score co-membership against different complex catalogues with no common group names, so that axis is drawn independently for the two. The two axes have independent streams, as in the overlap addendum. Clustered version: target (or member) sets are pooled by gene name over the pair and clustered by the same rule (average Jaccard 0.25).
+2. **Which bootstrap the adoption rule uses:** rule 2 is evaluated under the plain and under the clustered bootstrap; a kind of z passes only if it passes under both.
+3. **Regret** is against the best of every non-continuity arm and all three comparators, the archival kernel-density one included.
+4. **Matched width:** bisection on the log width in [1e-4, 1e4] until the mean effective partners over genes with at least one candidate equals that of "unit width, signed" (same definition).
+5. **Intervals** are the 2.5th to 97.5th bootstrap percentiles; the one-sided p for being worse is (1 + number of replicates with log ratio >= 0)/(B + 1).
+6. **Kernel-density CLR comparator:** untruncated Gaussian kernel (whether MATLAB truncates it internally is not verified) applied to the package's mutual-information matrix with zeroed diagonal; the 2007 mutual-information estimator is not reproduced.
+7. **Smoothed z evaluation:** compiled code, sorted values, terms beyond 8.3 bandwidths counted as 0 or 1, normal distribution function interpolated on a 1/512 grid; for the adaptive version, entries whose tail sum is below 1e-4 are recomputed exactly in log space. A zero spread falls back as R's `bw.nrd0` does. Accuracy gate per dataset: all entries with z above 2 in 200 random genes against direct evaluation (within 0.01).
+8. **Partner sets "differing from the clipped version":** share of genes whose set of candidates (up to 50, positive first score) differs from that of the clipped-first-score normal z.
