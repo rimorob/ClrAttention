@@ -50,7 +50,7 @@ def arrow(p, q, rad=0.0, color=INK, lw=1.4, style="-|>", ls="-"):
 ax.text(2, 148.5, "One step of the attention walk, followed as a probability tree", fontsize=17, fontweight="bold", color=INK, va="center")
 steps = [
     ("1  Score", "CLR z for every pair\n(negative z → 0: not a partner)"),
-    ("2  Attend", "each gene turns its z's into\nprobabilities: softmax(z / τ)\nτ = temperature"),
+    ("2  Attend", "each gene turns its z's into\nprobabilities: softmax(z / τ)\nτ = attention width"),
     ("3  Step", "stay put with probability ½;\notherwise move to a partner\nchosen by attention"),
     ("4  Repeat", "9 steps in all:\nthe matrix P⁹"),
     ("5  Read out", "row z of log P⁹, then the two\ndirections combined:\nfinal pair score"),
@@ -70,13 +70,13 @@ ax.text((x3 + x4 + bw) / 2, 94.6, "trees A and B zoom into steps 3 and 4 at τ =
 PURPLE = "#6b3fa0"
 ax.add_patch(FancyBboxPatch((2, 97.5), 171, 30.0, boxstyle="round,pad=0.4,rounding_size=1.5", fc="#faf7fd", ec=PURPLE, lw=1.4))
 arrow((bx + (bw + gap) + bw / 2, 131.4), (bx + (bw + gap) + bw / 2, 128.2), color=PURPLE, lw=1.8)
-ax.text(5, 124.5, "Temperature τ acts in step 2, and nowhere else", fontsize=13, fontweight="bold", color=PURPLE, va="center")
+ax.text(5, 124.5, "Attention width τ acts in step 2, and nowhere else", fontsize=13, fontweight="bold", color=PURPLE, va="center")
 ax.text(5, 120.2, "attention of gene i to partner j  =  exp(z_ij / τ)  ÷  Σ_k exp(z_ik / τ)", fontsize=10.5, color=INK, va="center")
 for k, line in enumerate(["τ sets how unevenly the moving half is split among partners.",
                           "Small τ: the strongest partner takes nearly all.  Large τ: equal split.",
                           "τ does not change who is a partner (z ≤ 0 never is),",
                           "the ½ chance of staying, or the 9 steps.",
-                          "Unit temperature: τ = 1 for every gene (log2 τ = 0).",
+                          "Unit width: τ = 1 for every gene. (Older documents say temperature.)",
                           "Registered local: each gene gets its own τ, set so that",
                           "it listens to about 10 partners' worth (effective partners)."]):
     ax.text(5, 116.3 - 2.55 * k, line, fontsize=9.3, color=INK, va="center")
@@ -257,7 +257,7 @@ ax.plot([2, 173], [-1.0, -1.0], color=LIGHT, lw=1.5)
 ax.text(2, -4.5, "C  Read-out: from P⁹ to one score per pair", fontsize=13, fontweight="bold", color=INK, va="center")
 ax.text(2, -8.4, "Each row of log P⁹ is turned into z scores (how high is this entry for this gene?), then the two directions are added: (z_ij + z_ji) / √2."
         "\nSymmetrised-log averages log P⁹_ij and log P⁹_ji first.  Negative values are kept.", fontsize=9, color=INK, va="center")
-ax.text(40, -12.6, "Route 1: sign-kept read-out  (unit-temperature co-primary)", fontsize=10, fontweight="bold", color="#a15c00", va="center")
+ax.text(40, -12.6, "Route 1: sign-kept read-out  (unit-width co-primary)", fontsize=10, fontweight="bold", color="#a15c00", va="center")
 ax.text(108, -12.6, "Route 2: symmetrised-log read-out  (shown on the same P⁹)", fontsize=10, fontweight="bold", color="#a15c00", va="center")
 ax.plot([103.5, 103.5], [-12, -54], color="#c5c9d0", lw=1, ls="--")
 
@@ -282,7 +282,7 @@ ax.text(2, -56.5, "Bold outline = a true edge of the toy. In both toys both rout
 
 ax.plot([2, 173], [50.0, 50.0], color=LIGHT, lw=1.5)
 ax.text(2, -64.5, "Toy numbers: z values are illustrative; the softmax and the ½ stay probability are the method's own rules. "
-        "In real data each gene has up to 50 positive partners, and the registered 'local' variant\nsets each gene's temperature so it listens to about 10 effective partners; "
+        "In real data each gene has up to 50 positive partners, and the registered 'local' variant\nsets each gene's attention width so it listens to about 10 effective partners; "
         "with only two candidates per gene that rule is undefined, so the trees and panel C use τ = 1.",
         fontsize=8.3, color=GREY, va="bottom", linespacing=1.35)
 fig.savefig(OUT + ".png", dpi=150, bbox_inches="tight", facecolor="white")
