@@ -1,0 +1,446 @@
+{
+ "m3d/top50": {
+  "median_N": {
+   "1": 9.7,
+   "2": 31.1,
+   "3": 60.4,
+   "5": 124.8,
+   "9": 226.8,
+   "16": 324.8,
+   "27": 374.0,
+   "64": 437.1
+  },
+  "peak_k_of_median": 64,
+  "peak_median_N": 437.1,
+  "first_k_within_5pct_of_peak": 51,
+  "stated": {
+   "genes_with_pause": 0.6542,
+   "depth_quantiles_50_90_99": [
+    0.017,
+    0.287,
+    0.853
+   ],
+   "share_depth_ge_0.1": 0.2667,
+   "share_depth_ge_0.3": 0.0954,
+   "median_step_of_pause": 22.5
+  },
+  "growing": {
+   "genes_with_pause": 0.2618,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.128,
+    0.739
+   ],
+   "share_depth_ge_0.1": 0.1222,
+   "share_depth_ge_0.3": 0.041,
+   "median_step_of_pause": 14.5
+  }
+ },
+ "m3d/top50_rewired": {
+  "median_N": {
+   "1": 9.7,
+   "2": 55.7,
+   "3": 216.6,
+   "5": 1142.2,
+   "9": 3243.0,
+   "16": 3754.6,
+   "27": 3760.8,
+   "64": 3760.7
+  },
+  "peak_k_of_median": 22,
+  "peak_median_N": 3760.8,
+  "first_k_within_5pct_of_peak": 11,
+  "stated": {
+   "genes_with_pause": 0.9998,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.004,
+    0.008
+   ],
+   "share_depth_ge_0.1": 0.0005,
+   "share_depth_ge_0.3": 0.0005,
+   "median_step_of_pause": 23.5
+  },
+  "growing": {
+   "genes_with_pause": 0.609,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "share_depth_ge_0.1": 0.0005,
+   "share_depth_ge_0.3": 0.0005,
+   "median_step_of_pause": 35.5
+  }
+ },
+ "m3d/all_w1": {
+  "median_N": {
+   "1": 35.1,
+   "2": 188.2,
+   "3": 476.6,
+   "5": 1153.3,
+   "9": 1788.7,
+   "16": 1790.3,
+   "27": 1390.3,
+   "64": 772.8
+  },
+  "peak_k_of_median": 13,
+  "peak_median_N": 1864.9,
+  "first_k_within_5pct_of_peak": 9,
+  "stated": {
+   "genes_with_pause": 0.8876,
+   "depth_quantiles_50_90_99": [
+    0.044,
+    0.151,
+    0.81
+   ],
+   "share_depth_ge_0.1": 0.1173,
+   "share_depth_ge_0.3": 0.068,
+   "median_step_of_pause": 42.5
+  },
+  "growing": {
+   "genes_with_pause": 0.0924,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.0,
+    0.755
+   ],
+   "share_depth_ge_0.1": 0.044,
+   "share_depth_ge_0.3": 0.0249,
+   "median_step_of_pause": 6.5
+  }
+ },
+ "m3d/all_w1_rewired": {
+  "median_N": {
+   "1": 35.1,
+   "2": 271.3,
+   "3": 878.4,
+   "5": 2527.5,
+   "9": 3801.3,
+   "16": 3900.6,
+   "27": 3899.2,
+   "64": 3899.1
+  },
+  "peak_k_of_median": 15,
+  "peak_median_N": 3900.8,
+  "first_k_within_5pct_of_peak": 9,
+  "stated": {
+   "genes_with_pause": 1.0,
+   "depth_quantiles_50_90_99": [
+    0.003,
+    0.007,
+    0.011
+   ],
+   "share_depth_ge_0.1": 0.0016,
+   "share_depth_ge_0.3": 0.0009,
+   "median_step_of_pause": 15.5
+  },
+  "growing": {
+   "genes_with_pause": 0.2218,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.0,
+    0.002
+   ],
+   "share_depth_ge_0.1": 0.0016,
+   "share_depth_ge_0.3": 0.0009,
+   "median_step_of_pause": 28.5
+  }
+ },
+ "m3d/all_matched": {
+  "median_N": {
+   "1": 9.7,
+   "2": 29.4,
+   "3": 56.7,
+   "5": 112.6,
+   "9": 197.5,
+   "16": 274.8,
+   "27": 303.3,
+   "64": 313.2
+  },
+  "peak_k_of_median": 44,
+  "peak_median_N": 318.1,
+  "first_k_within_5pct_of_peak": 27,
+  "stated": {
+   "genes_with_pause": 0.6723,
+   "depth_quantiles_50_90_99": [
+    0.022,
+    0.346,
+    0.958
+   ],
+   "share_depth_ge_0.1": 0.2676,
+   "share_depth_ge_0.3": 0.125,
+   "median_step_of_pause": 16.5
+  },
+  "growing": {
+   "genes_with_pause": 0.1694,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.015,
+    0.934
+   ],
+   "share_depth_ge_0.1": 0.0631,
+   "share_depth_ge_0.3": 0.0377,
+   "median_step_of_pause": 10.5
+  }
+ },
+ "m3d/all_matched_rewired": {
+  "median_N": {
+   "1": 9.7,
+   "2": 55.2,
+   "3": 199.2,
+   "5": 991.8,
+   "9": 2952.2,
+   "16": 3564.5,
+   "27": 3576.5,
+   "64": 3576.3
+  },
+  "peak_k_of_median": 24,
+  "peak_median_N": 3576.6,
+  "first_k_within_5pct_of_peak": 12,
+  "stated": {
+   "genes_with_pause": 1.0,
+   "depth_quantiles_50_90_99": [
+    0.001,
+    0.009,
+    0.022
+   ],
+   "share_depth_ge_0.1": 0.007,
+   "share_depth_ge_0.3": 0.0049,
+   "median_step_of_pause": 23.5
+  },
+  "growing": {
+   "genes_with_pause": 0.3789,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.0,
+    0.017
+   ],
+   "share_depth_ge_0.1": 0.007,
+   "share_depth_ge_0.3": 0.0049,
+   "median_step_of_pause": 35.5
+  }
+ },
+ "yeast/top50": {
+  "median_N": {
+   "1": 12.4,
+   "2": 50.7,
+   "3": 119.2,
+   "5": 295.2,
+   "9": 545.9,
+   "16": 673.8,
+   "27": 690.3,
+   "64": 552.6
+  },
+  "peak_k_of_median": 28,
+  "peak_median_N": 694.1,
+  "first_k_within_5pct_of_peak": 15,
+  "stated": {
+   "genes_with_pause": 0.4842,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.193,
+    0.497
+   ],
+   "share_depth_ge_0.1": 0.2108,
+   "share_depth_ge_0.3": 0.0361,
+   "median_step_of_pause": 21.5
+  },
+  "growing": {
+   "genes_with_pause": 0.1427,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.065,
+    0.356
+   ],
+   "share_depth_ge_0.1": 0.0892,
+   "share_depth_ge_0.3": 0.0136,
+   "median_step_of_pause": 10.5
+  }
+ },
+ "yeast/top50_rewired": {
+  "median_N": {
+   "1": 12.4,
+   "2": 94.1,
+   "3": 434.2,
+   "5": 2366.1,
+   "9": 5299.0,
+   "16": 5619.8,
+   "27": 5620.4,
+   "64": 5620.4
+  },
+  "peak_k_of_median": 19,
+  "peak_median_N": 5620.5,
+  "first_k_within_5pct_of_peak": 10,
+  "stated": {
+   "genes_with_pause": 0.9985,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.001,
+    0.002
+   ],
+   "share_depth_ge_0.1": 0.0,
+   "share_depth_ge_0.3": 0.0,
+   "median_step_of_pause": 20.5
+  },
+  "growing": {
+   "genes_with_pause": 0.4442,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "share_depth_ge_0.1": 0.0,
+   "share_depth_ge_0.3": 0.0,
+   "median_step_of_pause": 28.5
+  }
+ },
+ "yeast/all_w1": {
+  "median_N": {
+   "1": 74.6,
+   "2": 530.5,
+   "3": 1432.7,
+   "5": 3085.1,
+   "9": 3759.5,
+   "16": 3135.1,
+   "27": 2179.8,
+   "64": 869.4
+  },
+  "peak_k_of_median": 8,
+  "peak_median_N": 3770.0,
+  "first_k_within_5pct_of_peak": 7,
+  "stated": {
+   "genes_with_pause": 0.0397,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.0,
+    0.368
+   ],
+   "share_depth_ge_0.1": 0.0193,
+   "share_depth_ge_0.3": 0.0111,
+   "median_step_of_pause": 9.5
+  },
+  "growing": {
+   "genes_with_pause": 0.0207,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.0,
+    0.116
+   ],
+   "share_depth_ge_0.1": 0.0103,
+   "share_depth_ge_0.3": 0.0077,
+   "median_step_of_pause": 7.5
+  }
+ },
+ "yeast/all_w1_rewired": {
+  "median_N": {
+   "1": 74.6,
+   "2": 658.2,
+   "3": 2009.2,
+   "5": 4619.7,
+   "9": 5754.4,
+   "16": 5788.7,
+   "27": 5788.6,
+   "64": 5788.6
+  },
+  "peak_k_of_median": 14,
+  "peak_median_N": 5788.8,
+  "first_k_within_5pct_of_peak": 7,
+  "stated": {
+   "genes_with_pause": 0.9934,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.001,
+    0.001
+   ],
+   "share_depth_ge_0.1": 0.0002,
+   "share_depth_ge_0.3": 0.0002,
+   "median_step_of_pause": 14.5
+  },
+  "growing": {
+   "genes_with_pause": 0.2477,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "share_depth_ge_0.1": 0.0002,
+   "share_depth_ge_0.3": 0.0002,
+   "median_step_of_pause": 21.5
+  }
+ },
+ "yeast/all_matched": {
+  "median_N": {
+   "1": 12.4,
+   "2": 42.8,
+   "3": 85.5,
+   "5": 166.4,
+   "9": 247.9,
+   "16": 276.2,
+   "27": 279.6,
+   "64": 256.5
+  },
+  "peak_k_of_median": 22,
+  "peak_median_N": 281.4,
+  "first_k_within_5pct_of_peak": 12,
+  "stated": {
+   "genes_with_pause": 0.8173,
+   "depth_quantiles_50_90_99": [
+    0.106,
+    0.342,
+    0.794
+   ],
+   "share_depth_ge_0.1": 0.5129,
+   "share_depth_ge_0.3": 0.1361,
+   "median_step_of_pause": 17.5
+  },
+  "growing": {
+   "genes_with_pause": 0.1528,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.064,
+    0.483
+   ],
+   "share_depth_ge_0.1": 0.0798,
+   "share_depth_ge_0.3": 0.0341,
+   "median_step_of_pause": 8.5
+  }
+ },
+ "yeast/all_matched_rewired": {
+  "median_N": {
+   "1": 12.4,
+   "2": 83.1,
+   "3": 328.7,
+   "5": 1681.5,
+   "9": 4548.4,
+   "16": 5212.8,
+   "27": 5218.9,
+   "64": 5218.6
+  },
+  "peak_k_of_median": 21,
+  "peak_median_N": 5219.2,
+  "first_k_within_5pct_of_peak": 11,
+  "stated": {
+   "genes_with_pause": 1.0,
+   "depth_quantiles_50_90_99": [
+    0.001,
+    0.004,
+    0.007
+   ],
+   "share_depth_ge_0.1": 0.0007,
+   "share_depth_ge_0.3": 0.0005,
+   "median_step_of_pause": 22.5
+  },
+  "growing": {
+   "genes_with_pause": 0.204,
+   "depth_quantiles_50_90_99": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "share_depth_ge_0.1": 0.0007,
+   "share_depth_ge_0.3": 0.0005,
+   "median_step_of_pause": 30.5
+  }
+ }
+}
