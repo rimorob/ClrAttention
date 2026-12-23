@@ -49,10 +49,10 @@ def arrow(p, q, rad=0.0, color=INK, lw=1.4, style="-|>", ls="-"):
 # ---- header flowchart ------------------------------------------------------------------
 ax.text(2, 148.5, "One step of the attention walk, followed as a probability tree", fontsize=17, fontweight="bold", color=INK, va="center")
 steps = [
-    ("1  Score", "CLR z for every pair\n(negative z → 0: not a partner)"),
+    ("1  Score", "CLR z for every pair, sign kept;\nonly pairs with a positive\nscore can be partners"),
     ("2  Attend", "each gene turns its z's into\nprobabilities: softmax(z / τ)\nτ = attention width"),
-    ("3  Step", "stay put with probability ½;\notherwise move to a partner\nchosen by attention"),
-    ("4  Repeat", "9 steps in all:\nthe matrix P⁹"),
+    ("3  Step", "matrix P: P_ij = chance of\ngoing from gene i to j in one\nstep (½ to stay; else ½ ×\nattention)"),
+    ("4  Repeat", "P⁹ = P × P × … × P (9 times):\nP⁹_ij = chance of being at j\n9 steps after starting at i"),
     ("5  Read out", "row z of log P⁹, then the two\ndirections combined:\nfinal pair score"),
 ]
 bx, bw, by, bh, gap = 2, 30, 132, 12, 5.5
@@ -61,7 +61,7 @@ for k, (t, d) in enumerate(steps):
     ax.add_patch(FancyBboxPatch((x, by), bw, bh, boxstyle="round,pad=0.4,rounding_size=1.2",
                                 fc="#fff4dc" if k == 2 else "#f1e9f7" if k == 1 else "#f3f6fb", ec=INK, lw=1.3))
     ax.text(x + 1.5, by + bh - 2.1, t, fontsize=11.5, fontweight="bold", color=INK, va="center")
-    ax.text(x + bw / 2, by + 4.3, d, fontsize=9, ha="center", va="center", color=INK, linespacing=1.25)
+    ax.text(x + bw / 2, by + 4.1, d, fontsize=9, ha="center", va="center", color=INK, linespacing=1.25)
     if k < len(steps) - 1: arrow((x + bw + 0.6, by + bh / 2), (x + bw + gap - 0.6, by + bh / 2))
 x3 = bx + 2 * (bw + gap); x4 = bx + 3 * (bw + gap)
 ax.text((x3 + x4 + bw) / 2, 94.6, "trees A and B zoom into steps 3 and 4 at τ = 1; panel C into step 5", ha="center", fontsize=9.5, color="#a15c00", style="italic")
