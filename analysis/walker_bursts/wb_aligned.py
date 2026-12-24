@@ -1,13 +1,13 @@
 """Walkers lined up on the moment they cross between communities found from the network's own links (Leiden,
 modularity, default resolution). No truth is used. For a window of w steps centred at offset o from a crossing:
 D = exp(entropy of the genes visited in it), averaged over crossings. A dumbbell gives low - high - low around o = 0.
-    python wb_aligned.py toys|m3d|yeast
+    python wb_aligned.py toys|m3d|yeast [shuffled]
 Toys run first: modules must show a clear bump and the boundary-free ring and random network must not."""
 import json, sys
 import numpy as np, igraph as ig, leidenalg
 from wb_lib import walk, diversity, lazy_sparse
 
-what = sys.argv[1]; out = "results/walker_bursts"; T = 8192; NEV = 20000
+what = sys.argv[1]; SHUF = "shuffled" in sys.argv[2:]; out = "results/walker_bursts"; T = 8192; NEV = 20000
 WS = [8, 32, 128]
 POS = [0, 1, 2, 4, 8, 16, 32, 64, 128, 256, 512]
 OFFS = [-o for o in POS[:0:-1]] + POS
@@ -22,7 +22,10 @@ def communities(C, idx):
     return np.array(part.membership), float(part.modularity)
 
 def aligned(C, idx):
-    com, Q = communities(C, idx); traj = walk(C, idx, T, 1); lab = com[traj]
+    com, Q = communities(C, idx)
+    if SHUF:                                            # control: same community sizes, labels dealt to random genes
+        com = np.random.default_rng(4).permutation(com)
+    traj = walk(C, idx, T, 1); lab = com[traj]
     pad = POS[-1] + max(WS)
     r, t = np.nonzero(lab[:, pad:T - pad] != lab[:, pad - 1:T - pad - 1]); t = t + pad
     n_all = r.size
@@ -73,4 +76,4 @@ for name, (C, idx) in ops.items():
         D = np.array(r["D"][w]); mid = len(POS) - 1; base = (D[0] + D[-1]) / 2
         print(f"   w={w:3d} far {base:.2f}  at crossing {D[mid]:.2f}  bump {100 * (D[mid] / base - 1):+.0f}%  "
               f"before/after at 32 steps {D[mid - 6]:.2f} / {D[mid + 6]:.2f}", flush=True)
-json.dump(res, open(f"{out}/aligned_{what}.json", "w"), indent=1)
+json.dump(res, open(f"{out}/aligned_{what}{'_shuffled' if SHUF else ''}.json", "w"), indent=1)
