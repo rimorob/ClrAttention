@@ -53,20 +53,30 @@ test_that("clr_calibrate normal/euclidean matches clr.m semantics", {
   expect_equal(rownames(A), rownames(mi))
 })
 
-test_that("clr_calibrate stouffer equals (z+z')/sqrt(2) after the same clip", {
+test_that("clr_calibrate stouffer equals (z+z')/sqrt(2) on signed z", {
   d <- make_toy()
   mi <- bspline_mi(d, bins = 10)
   S <- clr_calibrate(mi, method = "normal", combine = "stouffer")
   m <- mi; diag(m) <- 0
   z <- t(apply(m, 1, function(r) {
     s <- sd(r)
-    zz <- if (s > 0) (r - mean(r)) / s else rep(0, length(r))
-    pmax(zz, 0)
+    if (s > 0) (r - mean(r)) / s else rep(0, length(r))
   }))
   ref <- (z + t(z)) / sqrt(2); diag(ref) <- 0
   expect_equal(S, ref, tolerance = 1e-9)
-  expect_true(all(S >= 0))
+  expect_true(any(S < 0))
   expect_equal(S, t(S), tolerance = 1e-12)
+})
+
+test_that("softmax partners may have negative scores; linear top-k weights may not", {
+  S <- matrix(c( 0, -1, -2,
+                -1,  0,  3,
+                -2,  3,  0), 3, byrow = TRUE)
+  A <- clr:::.softmax_rows(S, keff = 1.5, cap = 2L)
+  expect_equal(rowSums(A), rep(1, 3))
+  expect_true(all(A[1, 2:3] > 0))
+  expect_gt(A[1, 2], A[1, 3])
+  expect_true(all(clr:::.topk_rows(S, 2) >= 0))
 })
 
 test_that("rayleigh and kde variants run with correct shape and combination", {

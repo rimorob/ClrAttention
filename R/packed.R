@@ -74,11 +74,11 @@ clr_packed_block <- function(x, genes) {
   m
 }
 
-#' Each gene's k largest positive CLR scores
+#' Each gene's k largest CLR scores
 #' @param x a `clr_packed` object.
 #' @param k number of partners per gene.
-#' @return list(idx = G x k integer matrix of 1-based partner indices, NA
-#'   where a gene has fewer than k positive scores; val = G x k scores).
+#' @return list(idx = G x k integer matrix of 1-based partner indices (self
+#'   excluded, any sign), NA where k > G - 1; val = G x k scores).
 #'   Ties are ordered by index, as in order(decreasing = TRUE).
 #' @export
 clr_packed_topk <- function(x, k = 50L) cpp_packed_topk(x$ptr, as.integer(k))
@@ -86,9 +86,9 @@ clr_packed_topk <- function(x, k = 50L) cpp_packed_topk(x$ptr, as.integer(k))
 #' Softmax attention operator from packed CLR scores
 #'
 #' The construction of the dense path (`build_operator(softmax_keff, softmax_cap)`):
-#' each gene attends over its `cap` largest positive scores with a per-row
+#' each gene attends over its `cap` largest scores with a per-row
 #' temperature set by bisection so that exp(entropy) = keff; rows with at most
-#' keff candidates get uniform weights; rows without candidates stay empty.
+#' keff candidates get uniform weights.
 #' @param x a `clr_packed` object.
 #' @param keff effective number of attended genes.
 #' @param cap number of candidates per row.

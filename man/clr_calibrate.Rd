@@ -5,7 +5,7 @@
 \title{Calibrate an MI matrix to CLR scores}
 \usage{
 clr_calibrate(mi, method = c("normal", "rayleigh", "kde"),
-              combine = c("euclidean", "stouffer"))
+              combine = c("stouffer", "euclidean"))
 }
 \arguments{
 \item{mi}{symmetric numeric MI matrix (e.g. from \code{bspline_mi()}).}
@@ -13,8 +13,10 @@ clr_calibrate(mi, method = c("normal", "rayleigh", "kde"),
 \item{method}{\code{"normal"} (z-scores, default), \code{"rayleigh"}, or \code{"kde"}.}
 
 \item{combine}{bilateral combination for \code{method = "normal"}:
-\code{"euclidean"} (historical: sqrt(z_ij^2 + z_ji^2)) or \code{"stouffer"}
-(new: (z_ij+z_ji)/sqrt(2)). Ignored (with an error if non-default) for
+\code{"stouffer"} (default: (z_ij + z_ji)/sqrt(2) on signed z, so scores can
+be negative) or \code{"euclidean"} (compatibility mode, historical 2007:
+sqrt(z_ij^2 + z_ji^2) after clipping negative z to 0).
+Ignored (with an error if non-default) for
 other methods.}
 }
 \value{

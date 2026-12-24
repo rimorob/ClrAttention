@@ -119,7 +119,7 @@ void clr_calibrate_packed(T *packed, std::size_t n_vars, Combine combine) {
   }
   std::vector<double> sd(n);
   for (std::size_t i = 0; i < n; ++i) sd[i] = std::sqrt(var[i] / (dn - 1.0));
-  // Pass 3: z-scores both ways, clip, combine, overwrite in place.
+  // Pass 3: z-scores both ways, clip (Euclidean only), combine, overwrite in place.
   const double inv_sqrt2 = 1.0 / std::sqrt(2.0);
 #ifdef _OPENMP
 #pragma omp parallel for schedule(dynamic, 64)
@@ -131,8 +131,10 @@ void clr_calibrate_packed(T *packed, std::size_t n_vars, Combine combine) {
       const double x = static_cast<double>(row[j - i - 1]);
       double a = (sd[i] > 0.0) ? (x - mean[i]) / sd[i] : 0.0;   // DEVIATION as clr_calibrate
       double b = (sd[j] > 0.0) ? (x - mean[j]) / sd[j] : 0.0;
-      if (a < 0.0) a = 0.0;
-      if (b < 0.0) b = 0.0;
+      if (combine == Combine::EUCLIDEAN) {
+        if (a < 0.0) a = 0.0;
+        if (b < 0.0) b = 0.0;
+      }
       row[j - i - 1] = static_cast<T>((combine == Combine::STOUFFER) ? (a + b) * inv_sqrt2
                                                              : std::sqrt(a * a + b * b));
     }
@@ -184,7 +186,7 @@ void packed_topk(const T *packed, std::size_t n, std::size_t k, int *idx_out,
       for (std::size_t j = 0; j < n; ++j) {
         if (j == i) continue;
         const double x = static_cast<double>(packed[packed_index(i, j, n)]);
-        if (x > 0.0) cand.emplace_back(x, static_cast<int>(j));
+        cand.emplace_back(x, static_cast<int>(j));
       }
       const std::size_t kk = std::min(k, cand.size());
       // larger value first; ties: lower index first

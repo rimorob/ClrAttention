@@ -27,8 +27,8 @@ test_that("top-k and the softmax operator reproduce the dense operator", {
   tk <- clr_packed_topk(p, 20L)
   for (i in c(1, 17, 90)) {
     row <- dense[i, ]; row[i] <- -Inf
-    want <- order(row, decreasing = TRUE)[1:20]; want <- want[row[want] > 0]
-    expect_identical(tk$idx[i, seq_along(want)], want)
+    want <- order(row, decreasing = TRUE)[1:20]
+    expect_identical(tk$idx[i, ], want)
   }
   A_packed <- as.matrix(softmax_operator(p, keff = 10, cap = 50L))
   A_dense <- clr:::.softmax_rows(dense, keff = 10, cap = 50L)

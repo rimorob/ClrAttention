@@ -57,8 +57,8 @@ ClrAttention <- R6::R6Class("ClrAttention",
 
     #' @description Calibrate MI to CLR scores.
     #' @param method "normal" | "rayleigh" | "kde".
-    #' @param combine "stouffer" (default) | "euclidean" (historical 2007);
-    #'   normal only.
+    #' @param combine "stouffer" (default; signed, no clipping) | "euclidean"
+    #'   (historical 2007, negatives clipped: compatibility mode); normal only.
     calibrate = function(method = "normal", combine = "stouffer") {
       private$.need(private$mi_, "estimate_mi()")
       private$scores_ <- if (method == "normal")
@@ -108,7 +108,7 @@ ClrAttention <- R6::R6Class("ClrAttention",
     #'   becomes conservative, possibly selecting nothing; this is a small-G
     #'   artifact, not the regime CLR was designed for.
     #'   "mi": the null is built on raw MI (CLR remains the attention weight;
-    #'   a selected pair whose clipped CLR score is 0 gets zero weight, so
+    #'   a selected pair whose CLR score is not positive gets zero weight, so
     #'   its genes can still end up isolated, i.e. self-loop only).
     #'   Exact per pair under the rank transform with equal bins, but it tests
     #'   "any dependence", which in real compendia is true of most pairs;
@@ -316,7 +316,8 @@ ClrAttention <- R6::R6Class("ClrAttention",
       } else {
         if (is.null(tau) && !is.null(private$threshold_)) {
           selected <- self$edges    # permutation-selected edge set
-          A <- S * selected
+          # scores can be negative (Stouffer); attention weights cannot
+          A <- pmax(S, 0) * selected
           sel_label <- private$params_$threshold$statistic
         } else if (!is.null(tau)) {
           if (!is.numeric(tau) || length(tau) != 1L || is.na(tau) || tau < 0)
@@ -667,7 +668,8 @@ ClrAttention <- R6::R6Class("ClrAttention",
   min(s_by_p[p_sorted <= p_cut])
 }
 
-# Directed top-k: row i keeps its k largest positive off-diagonal scores.
+# Directed top-k: row i keeps its k largest positive off-diagonal scores. The
+# scores are used directly as weights here, so only positive ones can enter.
 .topk_rows <- function(S, k) {
   k <- as.integer(k)
   if (length(k) != 1L || is.na(k) || k < 1L) stop("k must be a positive integer")
@@ -683,7 +685,7 @@ ClrAttention <- R6::R6Class("ClrAttention",
   A
 }
 
-# Softmax attention over each row's top-`cap` positive scores, with a
+# Softmax attention over each row's top-`cap` scores (any sign), with a
 # per-row temperature chosen so the effective number of attended genes,
 # exp(entropy), equals keff (bisection on log temperature). Rows with fewer
 # than keff candidates get uniform weights over what they have.
@@ -696,8 +698,6 @@ ClrAttention <- R6::R6Class("ClrAttention",
   for (i in seq_len(G)) {
     row <- S[i, ]; row[i] <- -Inf
     top <- order(row, decreasing = TRUE)[seq_len(min(cap, G - 1L))]
-    top <- top[row[top] > 0]
-    if (!length(top)) next
     s <- row[top]
     if (length(top) <= keff) { A[i, top] <- 1 / length(top); next }
     neff <- function(lt) {

@@ -1,6 +1,6 @@
 Package: clr
 Title: Context Likelihood of Relatedness as Iterative Attention
-Version: 0.1.0
+Version: 0.2.0
 Authors@R: person(given = "Boris", family = "Hayete",
     email = "rimorob@users.noreply.github.com", role = c("aut", "cre"),
     comment = "Email is a placeholder GitHub noreply address")

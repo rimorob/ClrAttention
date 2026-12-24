@@ -114,7 +114,6 @@ int main() {
     CHECK(ss[i * G + i] == 0.0, "stouffer diag not zero");
     for (std::size_t j = 0; j < G; ++j) {
       CHECK(se[i * G + j] >= 0.0, "euclidean score negative");
-      CHECK(ss[i * G + j] >= 0.0, "stouffer score negative");
       CHECK(std::fabs(se[i * G + j] - se[j * G + i]) < 1e-12,
             "euclidean not symmetric");
       CHECK(std::fabs(ss[i * G + j] - ss[j * G + i]) < 1e-12,
@@ -139,14 +138,14 @@ int main() {
       const double sd = std::sqrt(var / (G - 1.0));
       for (std::size_t j = 0; j < G; ++j) {
         double zij = (m[i * G + j] - mean) / sd;
-        if (zij < 0.0) zij = 0.0;
         z[i][j] = zij;
       }
     }
     const double tol = 1e-9;
     for (std::size_t i = 0; i < G; ++i)
       for (std::size_t j = i + 1; j < G; ++j) {
-        const double eu = std::sqrt(z[i][j] * z[i][j] + z[j][i] * z[j][i]);
+        const double ci = std::max(z[i][j], 0.0), cj = std::max(z[j][i], 0.0);  // Euclidean clips
+        const double eu = std::sqrt(ci * ci + cj * cj);
         const double st = (z[i][j] + z[j][i]) / std::sqrt(2.0);
         char msg[128];
         std::snprintf(msg, sizeof(msg), "euclidean != sqrt(z^2+z'^2) at (%zu,%zu)", i, j);
@@ -226,7 +225,7 @@ int main() {
     for (std::size_t i = 0; i < PG; ++i) {
       std::vector<std::pair<double, int>> c;
       for (std::size_t j = 0; j < PG; ++j)
-        if (j != i && dclr[i * PG + j] > 0) c.emplace_back(dclr[i * PG + j], static_cast<int>(j));
+        if (j != i) c.emplace_back(dclr[i * PG + j], static_cast<int>(j));
       std::stable_sort(c.begin(), c.end(), [](const std::pair<double, int> &p, const std::pair<double, int> &q) { return p.first > q.first; });
       for (std::size_t r = 0; r < K; ++r) {
         const int want = r < c.size() ? c[r].second : -1;

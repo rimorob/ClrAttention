@@ -1,8 +1,9 @@
 # CLR calibration of an MI matrix (functional core).
 #
-# method = "normal" reproduces clr.m exactly: row-wise z-scores of the
-# diagonal-zeroed MI matrix (sample sd, n - 1), negatives clipped to 0 BEFORE
-# bilateral combination, Euclidean combination, diagonal zeroed.
+# method = "normal": row-wise z-scores of the diagonal-zeroed MI matrix (sample
+# sd, n - 1), bilateral combination, diagonal zeroed. combine = "euclidean"
+# reproduces clr.m exactly (negatives clipped to 0 before combining).
+# combine = "stouffer" keeps the sign of z.
 # The C++ core implements this path; rayleigh/kde are pure-R ports of clr.m.
 
 #' Calibrate an MI matrix to CLR scores
@@ -10,8 +11,10 @@
 #' @param mi symmetric numeric MI matrix (e.g. from [bspline_mi()]).
 #' @param method "normal" (z-scores, default), "rayleigh", or "kde".
 #' @param combine bilateral combination for method = "normal": "stouffer"
-#'   (default since 2026-09-23: (z_ij+z_ji)/sqrt(2); a ranking score, NOT standard-normal under permutation: corr(z_ij, z_ji) ~ 0.998 and both are clipped) or
-#'   "euclidean" (historical 2007: sqrt(z_ij^2 + z_ji^2), Rayleigh-type null).
+#'   (default: (z_ij+z_ji)/sqrt(2) on signed z, so scores can be negative; a
+#'   ranking score, NOT standard-normal under permutation: corr(z_ij, z_ji) is
+#'   close to 1) or "euclidean" (compatibility mode, historical 2007:
+#'   sqrt(z_ij^2 + z_ji^2) after clipping negative z to 0).
 #'   Ignored (with an error if non-default) for other methods.
 #' @return symmetric G x G CLR score matrix with zero diagonal.
 #' @export

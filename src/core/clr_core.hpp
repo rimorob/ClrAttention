@@ -22,7 +22,8 @@
 
 namespace clr_core {
 
-// Bilateral combination of row z-scores after negative clipping.
+// Bilateral combination of row z-scores. EUCLIDEAN clips negative z first (as
+// clr.m); STOUFFER keeps the sign.
 enum class Combine : int {
   EUCLIDEAN = 0,  // historical clr.m: sqrt(z_ij^2 + z_ji^2)
   STOUFFER  = 1   // new: (z_ij + z_ji) / sqrt(2)
@@ -175,7 +176,7 @@ void mi_packed(const double *data, std::size_t n_vars, std::size_t n_samples,
 
 // CLR calibration IN PLACE on a packed MI triangle; same definition as
 // clr_calibrate() (diagonal counted as 0 in each row's mean and sd, sample
-// sd, negatives clipped, Euclidean or Stouffer combination). Row sums are
+// sd, negatives clipped for Euclidean only). Row sums are
 // accumulated over partners in ascending index order -- the dense row order
 // -- so for T = double the scores are bit-identical to clr_calibrate().
 // Statistics are accumulated in double for T = float.
@@ -190,9 +191,9 @@ void packed_to_dense(const T *packed, std::size_t n, double *out);
 template <typename T>
 void packed_block(const T *packed, std::size_t n, const std::size_t *idx,
                   std::size_t m, double *out);
-// Per row: the k largest POSITIVE scores (ties: lower index first, the order
-// of R's order(decreasing = TRUE)); idx_out/val_out are n x k row-major,
-// padded with -1 / 0 when a row has fewer than k positive scores.
+// Per row: the k largest scores, self excluded, whatever their sign (ties: lower
+// index first, the order of R's order(decreasing = TRUE)); idx_out/val_out are
+// n x k row-major, padded with -1 / 0 when k > n - 1.
 template <typename T>
 void packed_topk(const T *packed, std::size_t n, std::size_t k, int *idx_out,
                  double *val_out);

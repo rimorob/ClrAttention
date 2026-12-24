@@ -267,7 +267,8 @@ void clr_calibrate(const double *mi, std::size_t n_vars, Combine combine,
   std::vector<double> m(mi, mi + n_vars * n_vars);
   for (std::size_t i = 0; i < n_vars; ++i) m[i * n_vars + i] = 0.0;
 
-  // Row-wise z-scores, sample std (n - 1), negatives clipped to 0.
+  // Row-wise z-scores, sample std (n - 1). Negatives are clipped to 0 for the
+  // Euclidean rule only (clr.m; squaring would lose the sign); Stouffer keeps them.
   std::vector<double> z(n_vars * n_vars);
   const double dn = static_cast<double>(n_vars);
   for (std::size_t i = 0; i < n_vars; ++i) {
@@ -283,7 +284,7 @@ void clr_calibrate(const double *mi, std::size_t n_vars, Combine combine,
     const double sd = std::sqrt(var / (dn - 1.0));
     for (std::size_t j = 0; j < n_vars; ++j) {
       double zij = (sd > 0.0) ? (row[j] - mean) / sd : 0.0;  // DEVIATION: see header
-      if (zij < 0.0) zij = 0.0;
+      if (combine == Combine::EUCLIDEAN && zij < 0.0) zij = 0.0;
       z[i * n_vars + j] = zij;
     }
   }

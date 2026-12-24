@@ -94,11 +94,17 @@ disappears). Keep core free of Rcpp-isms so this stays true.
 
 ## 4. Stouffer addition (new, not in the historical code)
 
-`combine = "stouffer"` computes `(z_ij + z_ji) / sqrt(2)` **after the same
-negative clip** as the Euclidean path. Euclidean stays the default for
-historical parity. Rationale for the clip-then-combine order: it preserves the
-historical semantics where only above-background likelihoods contribute; the
-combination choice then only changes how the two directional evidences merge.
+`combine = "stouffer"` computes `(z_ij + z_ji) / sqrt(2)` on the **signed**
+row z-scores and is the default. `combine = "euclidean"` is the compatibility
+mode: it keeps the historical clip of negative z to 0, which it needs because
+squaring would turn a strongly negative z into strong evidence.
+
+Changed 23 Dec 2026 (version 0.2.0). Before that, Stouffer used the same clip
+as Euclidean; results dated up to then were computed that way, and commit
+`119ea8f` is the last one with that behaviour. Partner selection for softmax
+attention (`.softmax_rows`, `softmax_operator`, `clr_packed_topk`) no longer
+requires a positive score. Linear top-k and thresholded operators still do,
+because there the score itself is the weight.
 
 ## 5. Adaptive binning (Freedman–Diaconis default)
 
@@ -124,7 +130,7 @@ computation is exactly the historical fixed-bin one.
 ```r
 fit <- ClrAttention$new(data)   # genes x samples; validated in $initialize()
 fit$estimate_mi(bins = "fd", spline_order = 3)$
-    calibrate(method = "normal", combine = "euclidean")$
+    calibrate(method = "normal", combine = "stouffer")$
     build_operator(k = 50, tau = NULL, alpha = 0.5)$
     diffuse(steps = 10)
 fit$mi; fit$clr_scores; fit$operator; fit$embedding; fit$trajectory; fit$params
@@ -135,7 +141,8 @@ fit$mi; fit$clr_scores; fit$operator; fit$embedding; fit$trajectory; fit$params
   with `not available yet: run $estimate_mi() first` (etc.).
 - Side-effect methods return `invisible(self)` → chaining; re-running an
   early stage invalidates downstream caches.
-- `build_operator`: top-`k` per row (positive scores only) or threshold
+- `build_operator`: softmax over each row's top scores, or linear top-`k`
+  (positive scores only) or threshold
   `tau`, then row-normalized to a stochastic matrix; all-zero rows stay zero.
 - `diffuse`: `E <- ((1−α)I + αÂ)E`, full trajectory cached privately;
   `$embedding` is the final iterate. `reset_diffusion()` drops the trajectory.
