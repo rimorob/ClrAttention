@@ -5,11 +5,11 @@ Exploratory; six datasets and truths that had all been used before. B. subtilis 
 Q = transcription-factor-to-gene average precision over base rate, times co-membership average precision over base rate. Gains are log Q(depth) / Q(9), so +0.10 is about 10% in Q.
 
 ## Summary
-1. **No label-free rule passes. Depth 9 stays.** All six rule-operator pairs have a mean log Q ratio of zero or below (Holm-adjusted p = 1 for each).
+1. **Depth 9 stays.** No label-free rule had a positive mean (all six rule-operator pairs are zero or below), and two were significantly worse than 9 at local width (held-out and reproducibility). "No rule passed" by itself says little: **the adoption bar could not have been cleared even by choosing with the truth** (mean of the six best depths +0.003 at unit width and +0.073 at local width, against margins of 0.110 and 0.123).
 2. **Gain available with labels, unit width: little or none.** Even the best depth picked with the truth (optimistic) gains at most +0.012 on any dataset.
-3. **Gain available with labels, local width with symmetrised-log: possibly some in yeast, not shown elsewhere.** Best depth picked with the truth: yeast (DREAM5) +0.205 at t = 32, Kemmeren +0.128 at t = 24, K562 +0.080 at t = 24, the other three +0.015 or less. Cross-fitted, the fungus mean is +0.140 (interval -0.044 to +0.322); bacterium -0.103, human -0.030.
-4. **The stated expectation held.** The cross-fitted gain is below 0.05 in all three organisms at unit width and in two of three at local width, and no rule passed.
-5. No support for "depth differs by kingdom": the spread of depth between organisms is not clearly larger than the spread between two compendia of one organism.
+3. **Gain available with labels, local width with symmetrised-log: possibly some in yeast, not shown elsewhere.** Best depth picked with the truth: yeast (DREAM5) +0.205 at t = 32, Kemmeren +0.128 at t = 24, K562 +0.080 at t = 24, the other three +0.015 or less. Cross-fitted, the fungus mean is +0.140 (interval -0.044 to +0.322); bacterium -0.103, human -0.030. At fixed depths the yeast signal is firmer than the cross-fit suggests: intervals are above zero on Kemmeren at t = 12 and 18 and on yeast DREAM5 at t = 12 to 32 (not corrected for the number of depths; the two share a transcription-factor truth).
+4. **The stated expectation held, but it was a weak test.** The cross-fitted gain is below 0.05 in all three organisms at unit width and in two of three at local width. That estimate includes the cost of choosing from about a quarter of the pairs (M3D at unit width: best depth 9, yet cross-fitted -0.10), so it is biased downward.
+5. **Whether depth differs by kingdom cannot be tested with these data:** three organisms, each with its own truth source and kind of compendium. The spread between organisms is not clearly larger than the spread between two compendia of one organism.
 
 ## Chosen depth per dataset
 
@@ -83,7 +83,23 @@ Mean over six datasets of log Q(rule depth) / Q(9), plain block bootstrap. The c
 A difference between organisms could not in any case be attributed to network architecture: each organism has its own truth source and kind of compendium.
 
 ## Sinks
-At unit width the median perplexity of a row of P^t peaks between t = 18 and t = 96 and then falls. The mean share of row mass on the top 3 stationary genes rises with depth, to 3-9% at t = 128 for unit width and 2-5% for local width.
+At unit width the median perplexity of a row of P^t peaks between t = 18 and t = 96 and then falls. The mean share of row mass on the top 3 stationary genes rises with depth, to 3-9% at t = 128 for unit width and 2-6% for local width.
+
+## What the design could detect (from the independent review)
+Chance of detecting a true gain (one-sided 0.025), from the bootstrap standard deviations:
+
+| True gain in log Q | One dataset, fixed depth 24-32 | Cross-fitted, one dataset | Adoption rule (mean of six) |
+|---|---|---|---|
+| 0.05 | 6-24% | 5-12% | cannot pass |
+| 0.10 | 17-70% | 8-36% | at most about 35% |
+| 0.20 | 52-100% | 20-89% | |
+
+At unit width, per-depth upper bounds exclude gains above roughly 0.05 to 0.09 at t = 6 to 48 in every dataset. At local width, gains of 0.1 to 0.2 in yeast (less in K562) and any gain specific to one organism are not excluded.
+
+A shared depth of 18 at local width for all six gives a mean of +0.046 (0.011 to 0.093). This was found after seeing the scores: a possible hypothesis for held-out data, not a result, and not adopted.
+
+## How two of the rules behave
+The reproducibility rule's null term is the same at every depth, so it does not change which depth is picked; the rule favours walks near the stationary pattern. The spectral-edge rule is centred on 9 by construction and the permuted edge varies by about 3%, so it can hardly return anything but 9.
 
 ## Checks
 - All six datasets reproduce the stored signed-z scores at t = 9 for both operators (relative difference at most 3e-15).
@@ -95,6 +111,6 @@ At unit width the median perplexity of a row of P^t peaks between t = 18 and t =
 - The specific-heat rule uses I - P_sym in place of the graph Laplacian of the reference (Villegas and others, Phys. Rev. Research 4, 033196, 2022), so it is an adaptation.
 - A depth that differs between datasets may track the number and kind of experiments rather than the organism.
 - The split runs were moved from one job per dataset into parallel lanes part way through. Code path and seeds were unchanged.
-- These results have not had an independent review.
+- Independent Opus review, 24 Dec: no code error or leakage found, and the depth-9 gates were confirmed. The bootstrap was not rerun. The review's points are incorporated above.
 
 ![log Q against depth](../../results/depth_per_dataset/logQ_vs_depth.png)
