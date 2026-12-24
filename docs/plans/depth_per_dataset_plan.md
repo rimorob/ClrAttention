@@ -21,8 +21,13 @@ Rules, each fixed beforehand:
 Each gives one t per dataset and operator, rounded to the grid, scored against fixed 9.
 Sinks: at unit width the one-way operator traps walkers over long walks. A depth is eligible only up to the depth at which the median gene's exp(entropy of its row of P^t) is largest; deeper values are reported. The share of row mass on the top 3 stationary genes is tabulated by depth for both operators.
 
-## Arabidopsis: a held-out use of the same rules
-AtGenExpress (915 ATH1 arrays) with the DAP-seq truth (345 factors, `arabidopsis_truth_rule.md`) is reserved for the held-out battery and has not been scored. The label-free rules use expression only, so each rule's depth for Arabidopsis is computed and committed before any Arabidopsis score exists, whatever stage A shows. The truth is opened only when the battery is frozen. This gives a plant, and an untouched one. The series matrices on disk hold processed values; normalisation is fixed before the rules run.
+## Arabidopsis: one pre-declared held-out check
+AtGenExpress (915 ATH1 arrays) with the DAP-seq truth (345 factors, 132 effective clusters, `arabidopsis_truth_rule.md`) is reserved for the held-out battery and has not been scored. It can check one rule's depth, not validate the rules.
+- One rule and one operator, declared before any Arabidopsis depth is computed (the rule with the best mean on the six), compared with t = 9 as a secondary contrast of the battery, with its minimum detectable difference stated at freeze. The battery's primary arm stays at the frozen depth.
+- Order: freeze the expression pipeline (normalisation, gene universe, probe collapse); commit the depth together with the decision to include the contrast; then the truth is opened as part of the battery.
+- Before that, only the depth and the sink diagnostic are reported (no reproducibility curves), and neither feeds the battery's other decisions.
+- Open (principal investigator): normalisation. The series matrices hold MAS5 linear values (one series checked), while battery item 3.1 asks for a published log-scale matrix. Recommended: RMA log2 over all 915 CEL files in one run (not yet downloaded); item 3.1 to be amended.
+- The rules get a smoke run first; memory is expected to be several times the HepG2 run's.
 
 ## Adoption rule
 A rule replaces t = 9 for an operator only if (1) its mean log Q ratio over the six datasets has a lower bound above 0, with Holm correction over the 6 rule-operator pairs (3 rules, 2 operators), and the mean exceeds a margin taken from the paired block-bootstrap noise on yeast and Kemmeren, and (2) no dataset is significantly worse (one-sided p < 0.05; a weak guard, since intervals are wide). Per-dataset gains are reported with their intervals. An earlier form, "better on at least one dataset", was dropped before any score: with six datasets it would often pass by chance.
