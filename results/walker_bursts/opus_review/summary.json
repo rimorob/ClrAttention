@@ -1,0 +1,1042 @@
+{
+ "m3d/w0.5/dir": {
+  "null_q99": 2.792,
+  "real_share_above_null_q99": 0.0,
+  "real_ratio": NaN,
+  "real_half_mass": 46,
+  "real_late_slope": -0.01,
+  "real_tstar_med": 39.192,
+  "real_Dstar_med": 43.256,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": NaN,
+  "null_half_mass": 4,
+  "null_late_slope": -0.07,
+  "null_tstar_med": 27.713,
+  "null_Dstar_med": 78.492,
+  "planted0.1_share_above_null_q99": 0.0,
+  "planted0.1_ratio": NaN,
+  "planted0.1_half_mass": 26,
+  "planted0.1_late_slope": -0.06,
+  "planted0.1_tstar_med": 313.535,
+  "planted0.1_Dstar_med": 169.996,
+  "planted0.1_corr_logDstar_logmodsize": 0.03
+ },
+ "m3d/w0.5/rev": {
+  "null_q99": 0.086,
+  "real_share_above_null_q99": 0.077,
+  "real_ratio": 3.76,
+  "real_half_mass": 1432,
+  "real_late_slope": 0.0,
+  "real_tstar_med": 1.414,
+  "real_Dstar_med": 9.364,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": 1.81,
+  "null_half_mass": 1213,
+  "null_late_slope": -0.0,
+  "null_tstar_med": 313.535,
+  "null_Dstar_med": 3707.662,
+  "planted0.1_share_above_null_q99": 0.784,
+  "planted0.1_ratio": 1.41,
+  "planted0.1_half_mass": 1191,
+  "planted0.1_late_slope": -0.0,
+  "planted0.1_tstar_med": 9.798,
+  "planted0.1_Dstar_med": 251.625,
+  "planted0.1_corr_logDstar_logmodsize": 0.24
+ },
+ "m3d/w0.5/traps/real": {
+  "effective_partners_q10_50_90": [
+   1.005,
+   2.636,
+   13.448
+  ],
+  "top_partner_reciprocity": 0.4044682336513847,
+  "walker_genes_in_128_q25_50_75_95": [
+   1.994,
+   2.0,
+   2.596,
+   4.073
+  ],
+  "walker_share_windows_under_10": 0.9972291715150104,
+  "walker_genes_half_time": 71
+ },
+ "m3d/w0.5/traps/null": {
+  "effective_partners_q10_50_90": [
+   5.716,
+   31.098,
+   42.041
+  ],
+  "top_partner_reciprocity": 0.07772864789387945,
+  "walker_genes_in_128_q25_50_75_95": [
+   1.996,
+   2.0,
+   2.248,
+   2.902
+  ],
+  "walker_share_windows_under_10": 0.9999490923900396,
+  "walker_genes_half_time": 5
+ },
+ "m3d/w0.5/traps/planted0.1": {
+  "effective_partners_q10_50_90": [
+   18.377,
+   33.774,
+   42.658
+  ],
+  "top_partner_reciprocity": 0.06888526879218058,
+  "walker_genes_in_128_q25_50_75_95": [
+   11.267,
+   21.252,
+   26.261,
+   32.444
+  ],
+  "walker_share_windows_under_10": 0.19087444728880615,
+  "walker_genes_half_time": 58
+ },
+ "m3d/w1.0/dir": {
+  "null_q99": 2.304,
+  "real_share_above_null_q99": 0.0,
+  "real_ratio": NaN,
+  "real_half_mass": 15,
+  "real_late_slope": -0.2,
+  "real_tstar_med": 313.535,
+  "real_Dstar_med": 316.668,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": NaN,
+  "null_half_mass": 2,
+  "null_late_slope": -0.27,
+  "null_tstar_med": 55.426,
+  "null_Dstar_med": 112.49,
+  "planted0.1_share_above_null_q99": 0.0,
+  "planted0.1_ratio": NaN,
+  "planted0.1_half_mass": 83,
+  "planted0.1_late_slope": -0.01,
+  "planted0.1_tstar_med": 221.703,
+  "planted0.1_Dstar_med": 385.893,
+  "planted0.1_corr_logDstar_logmodsize": -0.13,
+  "planted0.2_share_above_null_q99": 0.0,
+  "planted0.2_ratio": NaN,
+  "planted0.2_half_mass": 111,
+  "planted0.2_late_slope": -0.0,
+  "planted0.2_tstar_med": 156.767,
+  "planted0.2_Dstar_med": 575.481,
+  "planted0.2_corr_logDstar_logmodsize": -0.03
+ },
+ "m3d/w1.0/rev": {
+  "null_q99": 0.021,
+  "real_share_above_null_q99": 0.061,
+  "real_ratio": 1.76,
+  "real_half_mass": 1528,
+  "real_late_slope": 0.0,
+  "real_tstar_med": 1.414,
+  "real_Dstar_med": 22.774,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": 1.91,
+  "null_half_mass": 1326,
+  "null_late_slope": -0.0,
+  "null_tstar_med": 443.405,
+  "null_Dstar_med": 3839.808,
+  "planted0.1_share_above_null_q99": 0.844,
+  "planted0.1_ratio": 1.35,
+  "planted0.1_half_mass": 1301,
+  "planted0.1_late_slope": -0.0,
+  "planted0.1_tstar_med": 9.798,
+  "planted0.1_Dstar_med": 283.14,
+  "planted0.1_corr_logDstar_logmodsize": 0.19,
+  "planted0.2_share_above_null_q99": 0.555,
+  "planted0.2_ratio": 1.47,
+  "planted0.2_half_mass": 1290,
+  "planted0.2_late_slope": -0.0,
+  "planted0.2_tstar_med": 9.798,
+  "planted0.2_Dstar_med": 400.326,
+  "planted0.2_corr_logDstar_logmodsize": -0.05
+ },
+ "m3d/w1.0/traps/real": {
+  "effective_partners_q10_50_90": [
+   1.239,
+   11.72,
+   35.245
+  ],
+  "top_partner_reciprocity": 0.4044682336513847,
+  "walker_genes_in_128_q25_50_75_95": [
+   1.998,
+   2.279,
+   3.255,
+   8.563
+  ],
+  "walker_share_windows_under_10": 0.9694045264137771,
+  "walker_genes_half_time": 39
+ },
+ "m3d/w1.0/traps/null": {
+  "effective_partners_q10_50_90": [
+   22.317,
+   45.08,
+   48.108
+  ],
+  "top_partner_reciprocity": 0.07772864789387945,
+  "walker_genes_in_128_q25_50_75_95": [
+   2.0,
+   2.242,
+   2.408,
+   2.738
+  ],
+  "walker_share_windows_under_10": 0.9870985571328834,
+  "walker_genes_half_time": 2
+ },
+ "m3d/w1.0/traps/planted0.1": {
+  "effective_partners_q10_50_90": [
+   39.002,
+   45.805,
+   48.255
+  ],
+  "top_partner_reciprocity": 0.06888526879218058,
+  "walker_genes_in_128_q25_50_75_95": [
+   27.855,
+   30.731,
+   33.964,
+   40.483
+  ],
+  "walker_share_windows_under_10": 2.1817547125901792e-05,
+  "walker_genes_half_time": 109
+ },
+ "m3d/w1.0/traps/planted0.2": {
+  "effective_partners_q10_50_90": [
+   36.905,
+   45.715,
+   48.196
+  ],
+  "top_partner_reciprocity": 0.07819408889923202,
+  "walker_genes_in_128_q25_50_75_95": [
+   28.366,
+   32.389,
+   36.975,
+   45.193
+  ],
+  "walker_share_windows_under_10": 0.0030544565976262507,
+  "walker_genes_half_time": 119
+ },
+ "m3d/w2.0/dir": {
+  "null_q99": 0.59,
+  "real_share_above_null_q99": 0.494,
+  "real_ratio": NaN,
+  "real_half_mass": 3,
+  "real_late_slope": -0.54,
+  "real_tstar_med": 443.405,
+  "real_Dstar_med": 381.94,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": NaN,
+  "null_half_mass": 297,
+  "null_late_slope": -0.0,
+  "null_tstar_med": 156.767,
+  "null_Dstar_med": 1113.671,
+  "planted0.1_share_above_null_q99": 0.322,
+  "planted0.1_ratio": NaN,
+  "planted0.1_half_mass": 91,
+  "planted0.1_late_slope": -0.01,
+  "planted0.1_tstar_med": 313.535,
+  "planted0.1_Dstar_med": 582.284,
+  "planted0.1_corr_logDstar_logmodsize": -0.2
+ },
+ "m3d/w2.0/rev": {
+  "null_q99": 0.0,
+  "real_share_above_null_q99": 0.051,
+  "real_ratio": 1.26,
+  "real_half_mass": 1581,
+  "real_late_slope": -0.0,
+  "real_tstar_med": 1.414,
+  "real_Dstar_med": 31.401,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": 1.95,
+  "null_half_mass": 1380,
+  "null_late_slope": -0.0,
+  "null_tstar_med": 313.535,
+  "null_Dstar_med": 3889.833,
+  "planted0.1_share_above_null_q99": 0.919,
+  "planted0.1_ratio": 1.37,
+  "planted0.1_half_mass": 1349,
+  "planted0.1_late_slope": -0.0,
+  "planted0.1_tstar_med": 9.798,
+  "planted0.1_Dstar_med": 304.358,
+  "planted0.1_corr_logDstar_logmodsize": 0.15
+ },
+ "m3d/w2.0/traps/real": {
+  "effective_partners_q10_50_90": [
+   3.326,
+   35.61,
+   46.478
+  ],
+  "top_partner_reciprocity": 0.4044682336513847,
+  "walker_genes_in_128_q25_50_75_95": [
+   2.337,
+   3.321,
+   5.751,
+   30.071
+  ],
+  "walker_share_windows_under_10": 0.8073219688154526,
+  "walker_genes_half_time": 21
+ },
+ "m3d/w2.0/traps/null": {
+  "effective_partners_q10_50_90": [
+   41.375,
+   48.869,
+   49.555
+  ],
+  "top_partner_reciprocity": 0.07772864789387945,
+  "walker_genes_in_128_q25_50_75_95": [
+   28.719,
+   40.556,
+   46.463,
+   53.427
+  ],
+  "walker_share_windows_under_10": 0.10494240167558762,
+  "walker_genes_half_time": 298
+ },
+ "m3d/w2.0/traps/planted0.1": {
+  "effective_partners_q10_50_90": [
+   47.277,
+   49.019,
+   49.585
+  ],
+  "top_partner_reciprocity": 0.06888526879218058,
+  "walker_genes_in_128_q25_50_75_95": [
+   30.106,
+   32.805,
+   35.985,
+   42.546
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 113
+ },
+ "m3d/w4.0/dir": {
+  "null_q99": 0.261,
+  "real_share_above_null_q99": 0.999,
+  "real_ratio": NaN,
+  "real_half_mass": 43,
+  "real_late_slope": -0.14,
+  "real_tstar_med": 7094.48,
+  "real_Dstar_med": 630.296,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": NaN,
+  "null_half_mass": 555,
+  "null_late_slope": 0.0,
+  "null_tstar_med": 221.703,
+  "null_Dstar_med": 1934.028,
+  "planted0.1_share_above_null_q99": 0.911,
+  "planted0.1_ratio": NaN,
+  "planted0.1_half_mass": 97,
+  "planted0.1_late_slope": -0.01,
+  "planted0.1_tstar_med": 313.535,
+  "planted0.1_Dstar_med": 631.981,
+  "planted0.1_corr_logDstar_logmodsize": -0.21,
+  "planted0.2_share_above_null_q99": 0.661,
+  "planted0.2_ratio": NaN,
+  "planted0.2_half_mass": 128,
+  "planted0.2_late_slope": -0.0,
+  "planted0.2_tstar_med": 156.767,
+  "planted0.2_Dstar_med": 1016.673,
+  "planted0.2_corr_logDstar_logmodsize": -0.14
+ },
+ "m3d/w4.0/rev": {
+  "null_q99": 0.0,
+  "real_share_above_null_q99": 0.055,
+  "real_ratio": 3.06,
+  "real_half_mass": 1602,
+  "real_late_slope": -0.0,
+  "real_tstar_med": 1.414,
+  "real_Dstar_med": 36.887,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": 1.96,
+  "null_half_mass": 1400,
+  "null_late_slope": -0.0,
+  "null_tstar_med": 886.81,
+  "null_Dstar_med": 3906.413,
+  "planted0.1_share_above_null_q99": 0.917,
+  "planted0.1_ratio": 1.41,
+  "planted0.1_half_mass": 1366,
+  "planted0.1_late_slope": -0.0,
+  "planted0.1_tstar_med": 9.798,
+  "planted0.1_Dstar_med": 313.862,
+  "planted0.1_corr_logDstar_logmodsize": 0.13,
+  "planted0.2_share_above_null_q99": 0.824,
+  "planted0.2_ratio": 1.47,
+  "planted0.2_half_mass": 1356,
+  "planted0.2_late_slope": -0.0,
+  "planted0.2_tstar_med": 9.798,
+  "planted0.2_Dstar_med": 448.947,
+  "planted0.2_corr_logDstar_logmodsize": -0.1
+ },
+ "m3d/w4.0/traps/real": {
+  "effective_partners_q10_50_90": [
+   18.789,
+   46.874,
+   49.216
+  ],
+  "top_partner_reciprocity": 0.4044682336513847,
+  "walker_genes_in_128_q25_50_75_95": [
+   29.081,
+   33.372,
+   41.797,
+   51.294
+  ],
+  "walker_share_windows_under_10": 0.043475098906213636,
+  "walker_genes_half_time": 85
+ },
+ "m3d/w4.0/traps/null": {
+  "effective_partners_q10_50_90": [
+   47.933,
+   49.734,
+   49.893
+  ],
+  "top_partner_reciprocity": 0.07772864789387945,
+  "walker_genes_in_128_q25_50_75_95": [
+   43.3,
+   47.177,
+   51.108,
+   56.877
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 555
+ },
+ "m3d/w4.0/traps/planted0.1": {
+  "effective_partners_q10_50_90": [
+   49.35,
+   49.768,
+   49.9
+  ],
+  "top_partner_reciprocity": 0.06888526879218058,
+  "walker_genes_in_128_q25_50_75_95": [
+   30.778,
+   33.46,
+   36.66,
+   43.317
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 118
+ },
+ "m3d/w4.0/traps/planted0.2": {
+  "effective_partners_q10_50_90": [
+   49.254,
+   49.764,
+   49.898
+  ],
+  "top_partner_reciprocity": 0.07819408889923202,
+  "walker_genes_in_128_q25_50_75_95": [
+   33.119,
+   36.772,
+   41.704,
+   49.843
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 127
+ },
+ "m3d/w8.0/dir": {
+  "null_q99": 0.226,
+  "real_share_above_null_q99": 0.999,
+  "real_ratio": NaN,
+  "real_half_mass": 50,
+  "real_late_slope": -0.09,
+  "real_tstar_med": 5016.555,
+  "real_Dstar_med": 769.309,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": NaN,
+  "null_half_mass": 594,
+  "null_late_slope": 0.0,
+  "null_tstar_med": 221.703,
+  "null_Dstar_med": 2018.222,
+  "planted0.1_share_above_null_q99": 0.958,
+  "planted0.1_ratio": NaN,
+  "planted0.1_half_mass": 100,
+  "planted0.1_late_slope": -0.01,
+  "planted0.1_tstar_med": 313.535,
+  "planted0.1_Dstar_med": 637.876,
+  "planted0.1_corr_logDstar_logmodsize": -0.24
+ },
+ "m3d/w8.0/rev": {
+  "null_q99": 0.0,
+  "real_share_above_null_q99": 0.061,
+  "real_ratio": 3.01,
+  "real_half_mass": 1597,
+  "real_late_slope": -0.0,
+  "real_tstar_med": 1773.62,
+  "real_Dstar_med": 4076.744,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": 1.97,
+  "null_half_mass": 1407,
+  "null_late_slope": 0.0,
+  "null_tstar_med": 886.81,
+  "null_Dstar_med": 3912.396,
+  "planted0.1_share_above_null_q99": 0.917,
+  "planted0.1_ratio": 1.4,
+  "planted0.1_half_mass": 1372,
+  "planted0.1_late_slope": -0.0,
+  "planted0.1_tstar_med": 9.798,
+  "planted0.1_Dstar_med": 323.772,
+  "planted0.1_corr_logDstar_logmodsize": 0.12
+ },
+ "m3d/w8.0/traps/real": {
+  "effective_partners_q10_50_90": [
+   41.568,
+   49.326,
+   49.816
+  ],
+  "top_partner_reciprocity": 0.4044682336513847,
+  "walker_genes_in_128_q25_50_75_95": [
+   30.769,
+   35.889,
+   45.214,
+   53.694
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 83
+ },
+ "m3d/w8.0/traps/null": {
+  "effective_partners_q10_50_90": [
+   49.513,
+   49.936,
+   49.974
+  ],
+  "top_partner_reciprocity": 0.07772864789387945,
+  "walker_genes_in_128_q25_50_75_95": [
+   43.855,
+   47.695,
+   51.629,
+   57.375
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 594
+ },
+ "m3d/w8.0/traps/planted0.1": {
+  "effective_partners_q10_50_90": [
+   49.842,
+   49.943,
+   49.975
+  ],
+  "top_partner_reciprocity": 0.06888526879218058,
+  "walker_genes_in_128_q25_50_75_95": [
+   31.028,
+   33.746,
+   36.93,
+   43.691
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 121
+ },
+ "yeast/w0.5/dir": {
+  "null_q99": 2.683,
+  "real_share_above_null_q99": 0.0,
+  "real_ratio": NaN,
+  "real_half_mass": 19,
+  "real_late_slope": -0.1,
+  "real_tstar_med": 55.426,
+  "real_Dstar_med": 124.431,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": NaN,
+  "null_half_mass": 6,
+  "null_late_slope": -0.06,
+  "null_tstar_med": 27.713,
+  "null_Dstar_med": 75.34,
+  "planted0.1_share_above_null_q99": 0.0,
+  "planted0.1_ratio": NaN,
+  "planted0.1_half_mass": 9,
+  "planted0.1_late_slope": -0.08,
+  "planted0.1_tstar_med": 1773.62,
+  "planted0.1_Dstar_med": 131.662,
+  "planted0.1_corr_logDstar_logmodsize": 0.06
+ },
+ "yeast/w0.5/rev": {
+  "null_q99": 0.09,
+  "real_share_above_null_q99": 0.062,
+  "real_ratio": 2.64,
+  "real_half_mass": 1867,
+  "real_late_slope": 0.0,
+  "real_tstar_med": 1.414,
+  "real_Dstar_med": 19.762,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": 2.01,
+  "null_half_mass": 1444,
+  "null_late_slope": -0.0,
+  "null_tstar_med": 9.798,
+  "null_Dstar_med": 544.49,
+  "planted0.1_share_above_null_q99": 0.468,
+  "planted0.1_ratio": 5.06,
+  "planted0.1_half_mass": 1337,
+  "planted0.1_late_slope": 0.0,
+  "planted0.1_tstar_med": 6.928,
+  "planted0.1_Dstar_med": 173.949,
+  "planted0.1_corr_logDstar_logmodsize": 0.05
+ },
+ "yeast/w0.5/traps/real": {
+  "effective_partners_q10_50_90": [
+   1.205,
+   7.22,
+   24.891
+  ],
+  "top_partner_reciprocity": 0.2571428571428571,
+  "walker_genes_in_128_q25_50_75_95": [
+   1.994,
+   1.999,
+   2.197,
+   4.558
+  ],
+  "walker_share_windows_under_10": 0.9872846638655463,
+  "walker_genes_half_time": 29
+ },
+ "yeast/w0.5/traps/null": {
+  "effective_partners_q10_50_90": [
+   6.101,
+   32.15,
+   42.789
+  ],
+  "top_partner_reciprocity": 0.05310924369747899,
+  "walker_genes_in_128_q25_50_75_95": [
+   1.994,
+   2.0,
+   2.639,
+   2.897
+  ],
+  "walker_share_windows_under_10": 0.9998792016806722,
+  "walker_genes_half_time": 10
+ },
+ "yeast/w0.5/traps/planted0.1": {
+  "effective_partners_q10_50_90": [
+   16.674,
+   36.569,
+   44.325
+  ],
+  "top_partner_reciprocity": 0.04672268907563025,
+  "walker_genes_in_128_q25_50_75_95": [
+   8.927,
+   11.392,
+   16.202,
+   20.569
+  ],
+  "walker_share_windows_under_10": 0.38743697478991596,
+  "walker_genes_half_time": 16
+ },
+ "yeast/w1.0/dir": {
+  "null_q99": 2.08,
+  "real_share_above_null_q99": 0.0,
+  "real_ratio": NaN,
+  "real_half_mass": 8,
+  "real_late_slope": -0.27,
+  "real_tstar_med": 156.767,
+  "real_Dstar_med": 358.628,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": NaN,
+  "null_half_mass": 2,
+  "null_late_slope": -0.4,
+  "null_tstar_med": 39.192,
+  "null_Dstar_med": 143.82,
+  "planted0.1_share_above_null_q99": 0.0,
+  "planted0.1_ratio": NaN,
+  "planted0.1_half_mass": 21,
+  "planted0.1_late_slope": -0.17,
+  "planted0.1_tstar_med": 156.767,
+  "planted0.1_Dstar_med": 384.015,
+  "planted0.1_corr_logDstar_logmodsize": 0.05,
+  "planted0.2_share_above_null_q99": 0.0,
+  "planted0.2_ratio": NaN,
+  "planted0.2_half_mass": 12,
+  "planted0.2_late_slope": -0.23,
+  "planted0.2_tstar_med": 28377.92,
+  "planted0.2_Dstar_med": 112.292,
+  "planted0.2_corr_logDstar_logmodsize": 0.05
+ },
+ "yeast/w1.0/rev": {
+  "null_q99": 0.017,
+  "real_share_above_null_q99": 0.059,
+  "real_ratio": 1.52,
+  "real_half_mass": 2017,
+  "real_late_slope": -0.0,
+  "real_tstar_med": 1.414,
+  "real_Dstar_med": 32.39,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": 2.1,
+  "null_half_mass": 1580,
+  "null_late_slope": -0.0,
+  "null_tstar_med": 443.405,
+  "null_Dstar_med": 5046.395,
+  "planted0.1_share_above_null_q99": 0.558,
+  "planted0.1_ratio": 2.65,
+  "planted0.1_half_mass": 1459,
+  "planted0.1_late_slope": 0.0,
+  "planted0.1_tstar_med": 6.928,
+  "planted0.1_Dstar_med": 173.714,
+  "planted0.1_corr_logDstar_logmodsize": 0.03,
+  "planted0.2_share_above_null_q99": 0.338,
+  "planted0.2_ratio": 1.49,
+  "planted0.2_half_mass": 1465,
+  "planted0.2_late_slope": -0.0,
+  "planted0.2_tstar_med": 6.928,
+  "planted0.2_Dstar_med": 153.564,
+  "planted0.2_corr_logDstar_logmodsize": 0.07
+ },
+ "yeast/w1.0/traps/real": {
+  "effective_partners_q10_50_90": [
+   3.539,
+   28.115,
+   42.587
+  ],
+  "top_partner_reciprocity": 0.2571428571428571,
+  "walker_genes_in_128_q25_50_75_95": [
+   1.996,
+   2.0,
+   2.98,
+   4.5
+  ],
+  "walker_share_windows_under_10": 0.9863497899159663,
+  "walker_genes_half_time": 16
+ },
+ "yeast/w1.0/traps/null": {
+  "effective_partners_q10_50_90": [
+   23.416,
+   45.392,
+   48.308
+  ],
+  "top_partner_reciprocity": 0.05310924369747899,
+  "walker_genes_in_128_q25_50_75_95": [
+   1.991,
+   1.998,
+   2.0,
+   3.282
+  ],
+  "walker_share_windows_under_10": 0.9837079831932773,
+  "walker_genes_half_time": 3
+ },
+ "yeast/w1.0/traps/planted0.1": {
+  "effective_partners_q10_50_90": [
+   36.621,
+   46.628,
+   48.65
+  ],
+  "top_partner_reciprocity": 0.04672268907563025,
+  "walker_genes_in_128_q25_50_75_95": [
+   22.35,
+   25.824,
+   29.244,
+   36.728
+  ],
+  "walker_share_windows_under_10": 0.00012079831932773109,
+  "walker_genes_half_time": 83
+ },
+ "yeast/w1.0/traps/planted0.2": {
+  "effective_partners_q10_50_90": [
+   35.38,
+   46.498,
+   48.635
+  ],
+  "top_partner_reciprocity": 0.05042016806722689,
+  "walker_genes_in_128_q25_50_75_95": [
+   20.018,
+   23.633,
+   27.516,
+   36.434
+  ],
+  "walker_share_windows_under_10": 0.0014180672268907563,
+  "walker_genes_half_time": 45
+ },
+ "yeast/w2.0/dir": {
+  "null_q99": 0.555,
+  "real_share_above_null_q99": 0.999,
+  "real_ratio": NaN,
+  "real_half_mass": 2,
+  "real_late_slope": -0.6,
+  "real_tstar_med": 7094.48,
+  "real_Dstar_med": 39.731,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": NaN,
+  "null_half_mass": 286,
+  "null_late_slope": 0.0,
+  "null_tstar_med": 221.703,
+  "null_Dstar_med": 1145.13,
+  "planted0.1_share_above_null_q99": 0.13,
+  "planted0.1_ratio": NaN,
+  "planted0.1_half_mass": 25,
+  "planted0.1_late_slope": -0.23,
+  "planted0.1_tstar_med": 156.767,
+  "planted0.1_Dstar_med": 175.553,
+  "planted0.1_corr_logDstar_logmodsize": -0.01
+ },
+ "yeast/w2.0/rev": {
+  "null_q99": 0.0,
+  "real_share_above_null_q99": 0.096,
+  "real_ratio": 1.6,
+  "real_half_mass": 2091,
+  "real_late_slope": -0.0,
+  "real_tstar_med": 1773.62,
+  "real_Dstar_med": 5552.711,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": 2.14,
+  "null_half_mass": 1649,
+  "null_late_slope": -0.0,
+  "null_tstar_med": 443.405,
+  "null_Dstar_med": 5122.668,
+  "planted0.1_share_above_null_q99": 0.592,
+  "planted0.1_ratio": 2.64,
+  "planted0.1_half_mass": 1515,
+  "planted0.1_late_slope": 0.0,
+  "planted0.1_tstar_med": 6.928,
+  "planted0.1_Dstar_med": 181.502,
+  "planted0.1_corr_logDstar_logmodsize": 0.01
+ },
+ "yeast/w2.0/traps/real": {
+  "effective_partners_q10_50_90": [
+   20.927,
+   44.466,
+   48.271
+  ],
+  "top_partner_reciprocity": 0.2571428571428571,
+  "walker_genes_in_128_q25_50_75_95": [
+   1.994,
+   1.999,
+   5.128,
+   42.243
+  ],
+  "walker_share_windows_under_10": 0.7892699579831933,
+  "walker_genes_half_time": 4
+ },
+ "yeast/w2.0/traps/null": {
+  "effective_partners_q10_50_90": [
+   42.059,
+   48.941,
+   49.601
+  ],
+  "top_partner_reciprocity": 0.05310924369747899,
+  "walker_genes_in_128_q25_50_75_95": [
+   27.641,
+   39.389,
+   45.462,
+   52.545
+  ],
+  "walker_share_windows_under_10": 0.11409663865546218,
+  "walker_genes_half_time": 285
+ },
+ "yeast/w2.0/traps/planted0.1": {
+  "effective_partners_q10_50_90": [
+   46.398,
+   49.208,
+   49.68
+  ],
+  "top_partner_reciprocity": 0.04672268907563025,
+  "walker_genes_in_128_q25_50_75_95": [
+   28.587,
+   31.515,
+   35.56,
+   42.392
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 115
+ },
+ "yeast/w4.0/dir": {
+  "null_q99": 0.264,
+  "real_share_above_null_q99": 0.943,
+  "real_ratio": NaN,
+  "real_half_mass": 130,
+  "real_late_slope": -0.0,
+  "real_tstar_med": 313.535,
+  "real_Dstar_med": 1426.8,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": NaN,
+  "null_half_mass": 550,
+  "null_late_slope": 0.0,
+  "null_tstar_med": 221.703,
+  "null_Dstar_med": 2027.994,
+  "planted0.1_share_above_null_q99": 0.956,
+  "planted0.1_ratio": NaN,
+  "planted0.1_half_mass": 28,
+  "planted0.1_late_slope": -0.24,
+  "planted0.1_tstar_med": 80264.88,
+  "planted0.1_Dstar_med": 157.912,
+  "planted0.1_corr_logDstar_logmodsize": 0.01,
+  "planted0.2_share_above_null_q99": 0.984,
+  "planted0.2_ratio": NaN,
+  "planted0.2_half_mass": 24,
+  "planted0.2_late_slope": -0.23,
+  "planted0.2_tstar_med": 10033.11,
+  "planted0.2_Dstar_med": 153.706,
+  "planted0.2_corr_logDstar_logmodsize": -0.04
+ },
+ "yeast/w4.0/rev": {
+  "null_q99": 0.0,
+  "real_share_above_null_q99": 0.175,
+  "real_ratio": 1.36,
+  "real_half_mass": 2116,
+  "real_late_slope": -0.0,
+  "real_tstar_med": 1254.139,
+  "real_Dstar_med": 5570.459,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": 2.15,
+  "null_half_mass": 1676,
+  "null_late_slope": 0.0,
+  "null_tstar_med": 886.81,
+  "null_Dstar_med": 5149.156,
+  "planted0.1_share_above_null_q99": 0.581,
+  "planted0.1_ratio": 2.63,
+  "planted0.1_half_mass": 1538,
+  "planted0.1_late_slope": 0.0,
+  "planted0.1_tstar_med": 6.928,
+  "planted0.1_Dstar_med": 179.278,
+  "planted0.1_corr_logDstar_logmodsize": -0.0,
+  "planted0.2_share_above_null_q99": 0.554,
+  "planted0.2_ratio": 1.36,
+  "planted0.2_half_mass": 1543,
+  "planted0.2_late_slope": -0.0,
+  "planted0.2_tstar_med": 6.928,
+  "planted0.2_Dstar_med": 305.681,
+  "planted0.2_corr_logDstar_logmodsize": 0.06
+ },
+ "yeast/w4.0/traps/real": {
+  "effective_partners_q10_50_90": [
+   42.393,
+   48.78,
+   49.6
+  ],
+  "top_partner_reciprocity": 0.2571428571428571,
+  "walker_genes_in_128_q25_50_75_95": [
+   34.926,
+   40.38,
+   46.516,
+   54.058
+  ],
+  "walker_share_windows_under_10": 0.019133403361344538,
+  "walker_genes_half_time": 132
+ },
+ "yeast/w4.0/traps/null": {
+  "effective_partners_q10_50_90": [
+   48.13,
+   49.75,
+   49.904
+  ],
+  "top_partner_reciprocity": 0.05310924369747899,
+  "walker_genes_in_128_q25_50_75_95": [
+   43.0,
+   46.898,
+   50.872,
+   56.688
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 550
+ },
+ "yeast/w4.0/traps/planted0.1": {
+  "effective_partners_q10_50_90": [
+   49.111,
+   49.811,
+   49.923
+  ],
+  "top_partner_reciprocity": 0.04672268907563025,
+  "walker_genes_in_128_q25_50_75_95": [
+   30.062,
+   33.192,
+   37.525,
+   43.981
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 122
+ },
+ "yeast/w4.0/traps/planted0.2": {
+  "effective_partners_q10_50_90": [
+   49.094,
+   49.808,
+   49.922
+  ],
+  "top_partner_reciprocity": 0.05042016806722689,
+  "walker_genes_in_128_q25_50_75_95": [
+   29.449,
+   32.039,
+   35.333,
+   43.139
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 43
+ },
+ "yeast/w8.0/dir": {
+  "null_q99": 0.233,
+  "real_share_above_null_q99": 0.973,
+  "real_ratio": NaN,
+  "real_half_mass": 124,
+  "real_late_slope": -0.0,
+  "real_tstar_med": 313.535,
+  "real_Dstar_med": 1443.785,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": NaN,
+  "null_half_mass": 589,
+  "null_late_slope": 0.0,
+  "null_tstar_med": 221.703,
+  "null_Dstar_med": 2126.177,
+  "planted0.1_share_above_null_q99": 0.956,
+  "planted0.1_ratio": NaN,
+  "planted0.1_half_mass": 29,
+  "planted0.1_late_slope": -0.24,
+  "planted0.1_tstar_med": 80264.88,
+  "planted0.1_Dstar_med": 191.129,
+  "planted0.1_corr_logDstar_logmodsize": -0.04
+ },
+ "yeast/w8.0/rev": {
+  "null_q99": 0.0,
+  "real_share_above_null_q99": 0.224,
+  "real_ratio": 1.49,
+  "real_half_mass": 2123,
+  "real_late_slope": 0.0,
+  "real_tstar_med": 886.81,
+  "real_Dstar_med": 5574.649,
+  "null_share_above_null_q99": 0.01,
+  "null_ratio": 2.15,
+  "null_half_mass": 1685,
+  "null_late_slope": 0.0,
+  "null_tstar_med": 886.81,
+  "null_Dstar_med": 5159.238,
+  "planted0.1_share_above_null_q99": 0.575,
+  "planted0.1_ratio": 2.63,
+  "planted0.1_half_mass": 1549,
+  "planted0.1_late_slope": 0.0,
+  "planted0.1_tstar_med": 6.928,
+  "planted0.1_Dstar_med": 177.478,
+  "planted0.1_corr_logDstar_logmodsize": 0.0
+ },
+ "yeast/w8.0/traps/real": {
+  "effective_partners_q10_50_90": [
+   48.446,
+   49.721,
+   49.904
+  ],
+  "top_partner_reciprocity": 0.2571428571428571,
+  "walker_genes_in_128_q25_50_75_95": [
+   35.774,
+   41.279,
+   47.53,
+   55.029
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 125
+ },
+ "yeast/w8.0/traps/null": {
+  "effective_partners_q10_50_90": [
+   49.566,
+   49.94,
+   49.977
+  ],
+  "top_partner_reciprocity": 0.05310924369747899,
+  "walker_genes_in_128_q25_50_75_95": [
+   43.599,
+   47.47,
+   51.384,
+   57.141
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 589
+ },
+ "yeast/w8.0/traps/planted0.1": {
+  "effective_partners_q10_50_90": [
+   49.786,
+   49.954,
+   49.981
+  ],
+  "top_partner_reciprocity": 0.04672268907563025,
+  "walker_genes_in_128_q25_50_75_95": [
+   30.568,
+   33.795,
+   38.167,
+   44.494
+  ],
+  "walker_share_windows_under_10": 0.0,
+  "walker_genes_half_time": 126
+ }
+}
