@@ -26,7 +26,7 @@ AtGenExpress (915 ATH1 arrays) with the DAP-seq truth (345 factors, 132 effectiv
 - One rule and one operator, declared before any Arabidopsis depth is computed (the rule with the best mean on the six), compared with t = 9 as a secondary contrast of the battery, with its minimum detectable difference stated at freeze. The battery's primary arm stays at the frozen depth.
 - Order: freeze the expression pipeline (normalisation, gene universe, probe collapse); commit the depth together with the decision to include the contrast; then the truth is opened as part of the battery.
 - Before that, only the depth and the sink diagnostic are reported (no reproducibility curves), and neither feeds the battery's other decisions.
-- Open (principal investigator): normalisation. The series matrices hold MAS5 linear values (one series checked), while battery item 3.1 asks for a published log-scale matrix. Recommended: RMA log2 over all 915 CEL files in one run (not yet downloaded); item 3.1 to be amended.
+- Normalisation (decided by the principal investigator, 23 Dec): RMA log2 over all 915 CEL files in one run; 20,349 genes; no array removed.
 - The rules get a smoke run first; memory is expected to be several times the HepG2 run's.
 
 ## Adoption rule
