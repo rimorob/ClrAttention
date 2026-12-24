@@ -7,7 +7,7 @@ suppressPackageStartupMessages(library(affy))
 man <- utils::read.delim("data/arabidopsis/cel_manifest.tsv", header = FALSE, col.names = c("series", "gsm", "file", "bytes", "sha256"))
 stopifnot(nrow(man) == 915L, !anyDuplicated(man$gsm), !anyDuplicated(man$sha256))
 es <- justRMA(filenames = man$file, celfile.path = "data/arabidopsis/cel")
-stopifnot(cdfName(es) == "ATH1-121501"); E <- exprs(es); colnames(E) <- man$gsm
+stopifnot(annotation(es) == "ath1121501"); E <- exprs(es); colnames(E) <- man$gsm
 ann_file <- list.files("data/arabidopsis/annotation_raw", pattern = "GPL198", full.names = TRUE)
 stopifnot(length(ann_file) == 1L)
 L <- readLines(ann_file); b <- grep("^!platform_table_begin", L); e <- grep("^!platform_table_end", L)
