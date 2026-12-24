@@ -3,9 +3,9 @@
 #   --part split : per split, direction, operator and depth: average precision of the half's walk mass for the other half's top 1% CLR pairs (rule behind t = 9),
 #                  log-likelihood C3 (descriptive), null-adjusted split-half reproducibility C2_adj. One csv per split (restartable).
 #   --part edge  : permuted-data eigenvalue edge (5 permutations) and the specific heat of the symmetrised operator's full spectrum.
-#   Rscript analysis/depth_per_dataset/dp_labelfree.R --ds yeast|... --part split|edge [--threads 8] [--out results/depth_per_dataset] [--genes 0] [--nsplit 8]
+#   Rscript analysis/depth_per_dataset/dp_labelfree.R --ds yeast|... --part split|edge [--threads 8] [--out results/depth_per_dataset] [--genes 0] [--nsplit 8] [--splits 2,3]
 source("analysis/depth_per_dataset/dp_lib.R")
-O <- gl_options(commandArgs(TRUE), list(ds = "", part = "", threads = 8L, out = DP$out, genes = 0L, nsplit = DP$nsplit)); ds <- O$ds; stopifnot(ds %in% DP$ds, O$part %in% c("split", "edge"))
+O <- gl_options(commandArgs(TRUE), list(ds = "", part = "", threads = 8L, out = DP$out, genes = 0L, nsplit = DP$nsplit, splits = "")); ds <- O$ds; stopifnot(ds %in% DP$ds, O$part %in% c("split", "edge"))
 dir.create(O$out, recursive = TRUE, showWarnings = FALSE); T0 <- Sys.time(); say <- gl_say(file.path(O$out, sprintf("%s_%s.log", O$part, ds)))
 X <- wl_load(ds)$X; stopifnot(!anyNA(X))
 if (O$genes > 0L) { set.seed(1); X <- X[sort(sample(nrow(X), O$genes)), ] }   # smoke test only
@@ -22,7 +22,8 @@ if (O$part == "split") {
     } else unit <- paste0("p", seq_len(N))
     splits <- lapply(seq_len(O$nsplit), function(s) ad_bal_split(unit, DP$seed + s)) }
   say(sprintf("%d blocks; half sizes per split: %s", length(unique(unit)), paste(vapply(splits, function(h) paste(table(h), collapse = "/"), ""), collapse = " ")))
-  for (s in seq_len(O$nsplit)) {
+  todo <- if (nzchar(O$splits)) as.integer(strsplit(O$splits, ",")[[1]]) else seq_len(O$nsplit); stopifnot(todo %in% seq_len(O$nsplit))
+  for (s in todo) {
     fo <- file.path(O$out, sprintf("split_%s_%02d.csv", ds, s)); if (file.exists(fo)) next
     h <- splits[[s]]; set.seed(DP$seed + 1000L + s)
     S <- lapply(1:2, function(d) { f <- ad_fit(X[, h == d], O$threads); C <- f$clr_scores; f$release(); C }); invisible(gc(verbose = FALSE))
