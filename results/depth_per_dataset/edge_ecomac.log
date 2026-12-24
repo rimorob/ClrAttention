@@ -1,0 +1,9 @@
+[22:06:33] ecomac: 4189 genes x 2198 experiments 
+[22:07:16] permutation 1: edge unit 0.882154, local 0.844608 
+[22:08:02] permutation 2: edge unit 0.891402, local 0.846738 
+[22:08:48] permutation 3: edge unit 0.882525, local 0.845015 
+[22:09:35] permutation 4: edge unit 0.859738, local 0.845388 
+[22:10:19] permutation 5: edge unit 0.873520, local 0.852286 
+[22:10:59] unit: specific heat peak at tau 200 
+[22:11:06] local: specific heat peak at tau 47.9 
+[22:11:06] done: 303 s, peak RSS 2.6 GB 

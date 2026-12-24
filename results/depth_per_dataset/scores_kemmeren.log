@@ -1,0 +1,32 @@
+[21:06:39] kemmeren: 6169 genes; TF-to-gene 214263 pairs; co-membership 875781 pairs 
+[21:07:42] signed score equals the package score: max abs diff 7.11e-14 
+[21:08:04] unit t = 1 done 
+[21:08:11] unit t = 2 done 
+[21:08:19] unit t = 3 done 
+[21:08:26] unit t = 4 done 
+[21:08:34] unit t = 6 done 
+[21:08:45] unit t = 9 done 
+[21:08:52] unit t = 12 done 
+[21:09:04] unit t = 18 done 
+[21:09:11] unit t = 24 done 
+[21:09:19] unit t = 32 done 
+[21:09:26] unit t = 48 done 
+[21:09:33] unit t = 64 done 
+[21:09:41] unit t = 96 done 
+[21:09:49] unit t = 128 done 
+[21:10:16] local t = 1 done 
+[21:10:28] local t = 2 done 
+[21:10:43] local t = 3 done 
+[21:10:55] local t = 4 done 
+[21:11:07] local t = 6 done 
+[21:11:23] local t = 9 done 
+[21:11:35] local t = 12 done 
+[21:11:51] local t = 18 done 
+[21:12:03] local t = 24 done 
+[21:12:17] local t = 32 done 
+[21:12:28] local t = 48 done 
+[21:12:39] local t = 64 done 
+[21:12:52] local t = 96 done 
+[21:13:02] local t = 128 done 
+[21:13:03] GATE PASSED: 6 checks, max relative diff 2.89e-15 
+[21:13:03] done: 421 s, peak RSS 5.5 GB 

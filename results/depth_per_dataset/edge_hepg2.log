@@ -1,0 +1,9 @@
+[22:13:58] hepg2: 9622 genes x 739 experiments 
+[22:15:38] permutation 1: edge unit 0.889478, local 0.911408 
+[22:17:19] permutation 2: edge unit 0.893807, local 0.910219 
+[22:18:58] permutation 3: edge unit 0.896954, local 0.902016 
+[22:20:40] permutation 4: edge unit 0.902556, local 0.906570 
+[22:22:22] permutation 5: edge unit 0.894463, local 0.911738 
+[22:24:13] unit: specific heat peak at tau 18.2 
+[22:25:05] local: specific heat peak at tau 36.3 
+[22:25:05] done: 706 s, peak RSS 7.9 GB 

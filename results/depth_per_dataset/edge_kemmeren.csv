@@ -1,0 +1,3 @@
+"dataset","op","edge","edge_min","edge_max","perms","real_lambda2","tau_peak","peak_height","peak_at_boundary","n_local_peaks","local_peaks","n_zero_modes"
+"kemmeren","unit",0.902932276762323,0.890839807118152,0.923636257617407,5,0.994215983337872,10.9647819614319,0.282860838866104,FALSE,2,"11 257",1
+"kemmeren","local",0.874082702970693,0.870991369845089,0.875657695114731,5,0.976568784726197,36.3078054770101,0.372776666961744,FALSE,2,"36.3 72.4",1

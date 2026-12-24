@@ -1,0 +1,32 @@
+[21:42:40] ecomac: 4189 genes; TF-to-gene 376861 pairs; co-membership 1673101 pairs 
+[21:43:19] signed score equals the package score: max abs diff 5.68e-14 
+[21:43:29] unit t = 1 done 
+[21:43:33] unit t = 2 done 
+[21:43:37] unit t = 3 done 
+[21:43:40] unit t = 4 done 
+[21:43:43] unit t = 6 done 
+[21:43:48] unit t = 9 done 
+[21:43:51] unit t = 12 done 
+[21:43:55] unit t = 18 done 
+[21:43:59] unit t = 24 done 
+[21:44:01] unit t = 32 done 
+[21:44:05] unit t = 48 done 
+[21:44:07] unit t = 64 done 
+[21:44:11] unit t = 96 done 
+[21:44:14] unit t = 128 done 
+[21:44:31] local t = 1 done 
+[21:44:37] local t = 2 done 
+[21:44:44] local t = 3 done 
+[21:44:49] local t = 4 done 
+[21:44:54] local t = 6 done 
+[21:45:01] local t = 9 done 
+[21:45:07] local t = 12 done 
+[21:45:13] local t = 18 done 
+[21:45:18] local t = 24 done 
+[21:45:23] local t = 32 done 
+[21:45:29] local t = 48 done 
+[21:45:34] local t = 64 done 
+[21:45:39] local t = 96 done 
+[21:45:45] local t = 128 done 
+[21:45:46] GATE PASSED: 6 checks, max relative diff 1.55e-15 
+[21:45:47] done: 261 s, peak RSS 4.3 GB 

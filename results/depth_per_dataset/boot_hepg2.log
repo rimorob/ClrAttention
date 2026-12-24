@@ -1,0 +1,4 @@
+[21:28:19] bootstrap gate passed, max diff 6.15e-14 
+[22:09:54] replicates done 
+[22:13:09] point cross-fit done 
+[22:13:09] done: 2727 s, peak RSS 4.0 GB 

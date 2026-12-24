@@ -1,0 +1,5 @@
+"dataset","check","diff","pass"
+"kemmeren","co-membership weights all one",0,TRUE
+"kemmeren","kernel vs point TF-to-gene",4.88498130835069e-15,TRUE
+"kemmeren","kernel vs point co-membership",9.10382880192628e-15,TRUE
+"kemmeren","kernel vs R weighted AP, random weights",7.7715611723761e-16,TRUE

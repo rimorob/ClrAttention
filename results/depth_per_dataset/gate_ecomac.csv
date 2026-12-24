@@ -1,0 +1,7 @@
+"dataset","arm","quantity","recomputed","stored","rel_diff","pass"
+"ecomac","unit_signed","TF-to-gene",4.47777556294163,4.47777556294163,2.22044604925031e-16,TRUE
+"ecomac","unit_signed","co-membership",1.61251679857354,1.61251679857354,1.33226762955019e-15,TRUE
+"ecomac","unit_signed","Q",7.22048831548546,7.22048831548546,6.66133814775094e-16,TRUE
+"ecomac","local_symlog_signed","TF-to-gene",4.30290549774486,4.30290549774486,8.88178419700125e-16,TRUE
+"ecomac","local_symlog_signed","co-membership",1.74218246171272,1.74218246171272,1.55431223447522e-15,TRUE
+"ecomac","local_symlog_signed","Q",7.49644649257833,7.49644649257833,4.44089209850063e-16,TRUE

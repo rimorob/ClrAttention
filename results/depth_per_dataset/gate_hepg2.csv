@@ -1,0 +1,7 @@
+"dataset","arm","quantity","recomputed","stored","rel_diff","pass"
+"hepg2","unit_signed","TF-to-gene",1.3876282291681,1.3876282291681,2.44249065417534e-15,TRUE
+"hepg2","unit_signed","co-membership",1.13205120101618,1.13205120101618,2.22044604925031e-16,TRUE
+"hepg2","unit_signed","Q",1.57086620339371,1.57086620339371,2.1094237467878e-15,TRUE
+"hepg2","local_symlog_signed","TF-to-gene",1.30231154030032,1.30231154030032,2.44249065417534e-15,TRUE
+"hepg2","local_symlog_signed","co-membership",1.17290833002069,1.17290833002069,1.77635683940025e-15,TRUE
+"hepg2","local_symlog_signed","Q",1.52749205390033,1.52749205390033,1.88737914186277e-15,TRUE

@@ -1,0 +1,40 @@
+[22:11:33] m3d: 4297 genes x 466 experiments 
+[22:11:33] 39 blocks; half sizes per split: 249/217 238/228 236/230 240/226 232/234 228/238 213/253 249/217 
+[22:14:50] split 5, unit done (peak RSS 3.5 GB) 
+[22:18:46] split 5, local done (peak RSS 4.3 GB) 
+[22:18:46] done: 452 s, peak RSS 4.3 GB 
+[22:19:10] m3d: 4297 genes x 466 experiments 
+[22:19:10] 39 blocks; half sizes per split: 249/217 238/228 236/230 240/226 232/234 228/238 213/253 249/217 
+[22:22:25] split 6, unit done (peak RSS 3.5 GB) 
+[22:26:35] split 6, local done (peak RSS 4.3 GB) 
+[22:26:35] done: 463 s, peak RSS 4.3 GB 
+[22:27:00] m3d: 4297 genes x 466 experiments 
+[22:27:00] 39 blocks; half sizes per split: 249/217 238/228 236/230 240/226 232/234 228/238 213/253 249/217 
+[22:30:23] split 7, unit done (peak RSS 3.5 GB) 
+[22:34:34] split 7, local done (peak RSS 4.3 GB) 
+[22:34:34] done: 472 s, peak RSS 4.3 GB 
+[22:34:58] m3d: 4297 genes x 466 experiments 
+[22:34:58] 39 blocks; half sizes per split: 249/217 238/228 236/230 240/226 232/234 228/238 213/253 249/217 
+[22:38:15] split 8, unit done (peak RSS 3.5 GB) 
+[22:42:20] split 8, local done (peak RSS 4.4 GB) 
+[22:42:20] done: 460 s, peak RSS 4.4 GB 
+[23:55:37] m3d: 4297 genes x 466 experiments 
+[23:55:37] 39 blocks; half sizes per split: 249/217 238/228 236/230 240/226 232/234 228/238 213/253 249/217 
+[23:58:54] split 3, unit done (peak RSS 3.4 GB) 
+[00:02:04] m3d: 4297 genes x 466 experiments 
+[00:02:04] 39 blocks; half sizes per split: 249/217 238/228 236/230 240/226 232/234 228/238 213/253 249/217 
+[00:02:53] split 3, local done (peak RSS 4.4 GB) 
+[00:02:53] done: 453 s, peak RSS 4.4 GB 
+[00:03:17] m3d: 4297 genes x 466 experiments 
+[00:03:17] 39 blocks; half sizes per split: 249/217 238/228 236/230 240/226 232/234 228/238 213/253 249/217 
+[00:05:18] split 1, unit done (peak RSS 3.5 GB) 
+[00:06:37] split 4, unit done (peak RSS 3.5 GB) 
+[00:09:13] split 1, local done (peak RSS 4.4 GB) 
+[00:09:14] done: 448 s, peak RSS 4.4 GB 
+[00:09:37] m3d: 4297 genes x 466 experiments 
+[00:09:37] 39 blocks; half sizes per split: 249/217 238/228 236/230 240/226 232/234 228/238 213/253 249/217 
+[00:10:33] split 4, local done (peak RSS 4.3 GB) 
+[00:10:33] done: 454 s, peak RSS 4.3 GB 
+[00:12:49] split 2, unit done (peak RSS 3.5 GB) 
+[00:16:37] split 2, local done (peak RSS 4.3 GB) 
+[00:16:37] done: 438 s, peak RSS 4.3 GB 

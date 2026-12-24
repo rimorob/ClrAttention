@@ -1,0 +1,9 @@
+[21:38:23] yeast: 5950 genes x 536 experiments 
+[21:39:03] permutation 1: edge unit 0.898578, local 0.869775 
+[21:39:49] permutation 2: edge unit 0.879573, local 0.861426 
+[21:40:27] permutation 3: edge unit 0.910208, local 0.865519 
+[21:41:04] permutation 4: edge unit 0.874844, local 0.871325 
+[21:41:42] permutation 5: edge unit 0.898977, local 0.862132 
+[21:42:20] unit: specific heat peak at tau 13.2 
+[21:42:40] local: specific heat peak at tau 36.3 
+[21:42:40] done: 268 s, peak RSS 2.8 GB 

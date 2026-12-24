@@ -1,0 +1,7 @@
+"dataset","arm","quantity","recomputed","stored","rel_diff","pass"
+"kemmeren","unit_signed","TF-to-gene",1.69620167392343,1.69620167392343,2.88657986402541e-15,TRUE
+"kemmeren","unit_signed","co-membership",16.0128651852166,16.0128651852166,2.22044604925031e-16,TRUE
+"kemmeren","unit_signed","Q",27.1610487314747,27.1610487314747,5.55111512312578e-16,TRUE
+"kemmeren","local_symlog_signed","TF-to-gene",1.83216223917943,1.83216223917943,4.44089209850063e-16,TRUE
+"kemmeren","local_symlog_signed","co-membership",20.1104697547745,20.1104697547745,2.22044604925031e-15,TRUE
+"kemmeren","local_symlog_signed","Q",36.845643296858,36.845643296858,1.33226762955019e-15,TRUE

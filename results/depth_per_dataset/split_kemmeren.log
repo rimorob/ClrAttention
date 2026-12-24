@@ -1,0 +1,39 @@
+[21:40:37] kemmeren: 6169 genes x 1283 experiments 
+[21:40:38] 1283 blocks; half sizes per split: 642/641 642/641 642/641 642/641 642/641 642/641 642/641 642/641 
+[21:48:49] split 1, unit done (peak RSS 6.5 GB) 
+[21:59:35] split 1, local done (peak RSS 8.1 GB) 
+[22:00:17] kemmeren: 6169 genes x 1283 experiments 
+[22:00:17] 1283 blocks; half sizes per split: 642/641 642/641 642/641 642/641 642/641 642/641 642/641 642/641 
+[22:09:00] split 2, unit done (peak RSS 6.5 GB) 
+[22:18:06] split 2, local done (peak RSS 8.1 GB) 
+[22:18:06] done: 1085 s, peak RSS 8.1 GB 
+[22:18:26] kemmeren: 6169 genes x 1283 experiments 
+[22:18:26] 1283 blocks; half sizes per split: 642/641 642/641 642/641 642/641 642/641 642/641 642/641 642/641 
+[22:26:43] split 3, unit done (peak RSS 6.5 GB) 
+[22:35:34] split 3, local done (peak RSS 8.1 GB) 
+[22:35:35] done: 1042 s, peak RSS 8.1 GB 
+[22:35:56] kemmeren: 6169 genes x 1283 experiments 
+[22:35:56] 1283 blocks; half sizes per split: 642/641 642/641 642/641 642/641 642/641 642/641 642/641 642/641 
+[22:43:56] split 4, unit done (peak RSS 6.5 GB) 
+[22:52:50] split 4, local done (peak RSS 8.1 GB) 
+[22:52:50] done: 1029 s, peak RSS 8.1 GB 
+[22:53:11] kemmeren: 6169 genes x 1283 experiments 
+[22:53:11] 1283 blocks; half sizes per split: 642/641 642/641 642/641 642/641 642/641 642/641 642/641 642/641 
+[23:01:15] split 5, unit done (peak RSS 6.5 GB) 
+[23:09:52] split 5, local done (peak RSS 8.2 GB) 
+[23:09:52] done: 1016 s, peak RSS 8.2 GB 
+[23:10:13] kemmeren: 6169 genes x 1283 experiments 
+[23:10:14] 1283 blocks; half sizes per split: 642/641 642/641 642/641 642/641 642/641 642/641 642/641 642/641 
+[23:18:18] split 6, unit done (peak RSS 6.5 GB) 
+[23:27:07] split 6, local done (peak RSS 8.1 GB) 
+[23:27:08] done: 1030 s, peak RSS 8.1 GB 
+[23:27:28] kemmeren: 6169 genes x 1283 experiments 
+[23:27:28] 1283 blocks; half sizes per split: 642/641 642/641 642/641 642/641 642/641 642/641 642/641 642/641 
+[23:35:35] split 7, unit done (peak RSS 6.5 GB) 
+[23:44:31] split 7, local done (peak RSS 8.4 GB) 
+[23:44:31] done: 1038 s, peak RSS 8.4 GB 
+[23:44:53] kemmeren: 6169 genes x 1283 experiments 
+[23:44:53] 1283 blocks; half sizes per split: 642/641 642/641 642/641 642/641 642/641 642/641 642/641 642/641 
+[23:52:53] split 8, unit done (peak RSS 6.5 GB) 
+[00:01:40] split 8, local done (peak RSS 8.1 GB) 
+[00:01:40] done: 1022 s, peak RSS 8.1 GB 

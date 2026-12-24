@@ -1,0 +1,40 @@
+[22:00:43] hepg2: 9622 genes x 739 experiments 
+[22:00:43] 739 blocks; half sizes per split: 370/369 370/369 370/369 370/369 370/369 370/369 370/369 370/369 
+[22:21:43] split 1, unit done (peak RSS 15.4 GB) 
+[22:26:01] hepg2: 9622 genes x 739 experiments 
+[22:26:01] 739 blocks; half sizes per split: 370/369 370/369 370/369 370/369 370/369 370/369 370/369 370/369 
+[22:45:32] split 1, local done (peak RSS 19.2 GB) 
+[22:45:32] done: 2733 s, peak RSS 19.2 GB 
+[22:46:18] hepg2: 9622 genes x 739 experiments 
+[22:46:18] 739 blocks; half sizes per split: 370/369 370/369 370/369 370/369 370/369 370/369 370/369 370/369 
+[22:46:22] split 4, unit done (peak RSS 15.4 GB) 
+[23:06:36] split 2, unit done (peak RSS 15.4 GB) 
+[23:09:32] split 4, local done (peak RSS 20.0 GB) 
+[23:09:33] done: 2652 s, peak RSS 20.0 GB 
+[23:10:18] hepg2: 9622 genes x 739 experiments 
+[23:10:18] 739 blocks; half sizes per split: 370/369 370/369 370/369 370/369 370/369 370/369 370/369 370/369 
+[23:30:24] split 5, unit done (peak RSS 15.2 GB) 
+[23:30:41] split 2, local done (peak RSS 19.2 GB) 
+[23:30:41] done: 2703 s, peak RSS 19.2 GB 
+[23:31:28] hepg2: 9622 genes x 739 experiments 
+[23:31:28] 739 blocks; half sizes per split: 370/369 370/369 370/369 370/369 370/369 370/369 370/369 370/369 
+[23:47:28] hepg2: 9622 genes x 739 experiments 
+[23:47:28] 739 blocks; half sizes per split: 370/369 370/369 370/369 370/369 370/369 370/369 370/369 370/369 
+[23:51:56] split 3, unit done (peak RSS 15.0 GB) 
+[23:53:56] split 5, local done (peak RSS 19.2 GB) 
+[23:53:57] done: 2657 s, peak RSS 19.2 GB 
+[23:54:42] hepg2: 9622 genes x 739 experiments 
+[23:54:42] 739 blocks; half sizes per split: 370/369 370/369 370/369 370/369 370/369 370/369 370/369 370/369 
+[00:07:36] split 7, unit done (peak RSS 15.0 GB) 
+[00:14:51] split 6, unit done (peak RSS 15.2 GB) 
+[00:15:09] split 3, local done (peak RSS 19.5 GB) 
+[00:15:10] done: 2662 s, peak RSS 19.5 GB 
+[00:28:49] split 7, local done (peak RSS 19.8 GB) 
+[00:28:49] done: 2520 s, peak RSS 19.8 GB 
+[00:29:39] hepg2: 9622 genes x 739 experiments 
+[00:29:39] 739 blocks; half sizes per split: 370/369 370/369 370/369 370/369 370/369 370/369 370/369 370/369 
+[00:36:55] split 6, local done (peak RSS 19.2 GB) 
+[00:36:55] done: 2573 s, peak RSS 19.2 GB 
+[00:48:46] split 8, unit done (peak RSS 15.2 GB) 
+[01:11:06] split 8, local done (peak RSS 19.3 GB) 
+[01:11:06] done: 2532 s, peak RSS 19.3 GB 

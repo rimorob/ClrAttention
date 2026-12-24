@@ -1,0 +1,5 @@
+"dataset","check","diff","pass"
+"hepg2","co-membership weights all one",0,TRUE
+"hepg2","kernel vs point TF-to-gene",5.55111512312578e-15,TRUE
+"hepg2","kernel vs point co-membership",6.15063555642337e-14,TRUE
+"hepg2","kernel vs R weighted AP, random weights",9.99200722162641e-16,TRUE

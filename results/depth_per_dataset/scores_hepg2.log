@@ -1,0 +1,32 @@
+[21:07:44] hepg2: 9622 genes; TF-to-gene 467727 pairs; co-membership 4382280 pairs 
+[21:09:28] signed score equals the package score: max abs diff 4.97e-14 
+[21:10:18] unit t = 1 done 
+[21:10:41] unit t = 2 done 
+[21:11:09] unit t = 3 done 
+[21:11:35] unit t = 4 done 
+[21:11:59] unit t = 6 done 
+[21:12:36] unit t = 9 done 
+[21:12:55] unit t = 12 done 
+[21:13:18] unit t = 18 done 
+[21:13:35] unit t = 24 done 
+[21:14:02] unit t = 32 done 
+[21:14:28] unit t = 48 done 
+[21:14:57] unit t = 64 done 
+[21:15:21] unit t = 96 done 
+[21:15:49] unit t = 128 done 
+[21:17:02] local t = 1 done 
+[21:17:44] local t = 2 done 
+[21:18:47] local t = 3 done 
+[21:19:35] local t = 4 done 
+[21:20:14] local t = 6 done 
+[21:21:10] local t = 9 done 
+[21:21:46] local t = 12 done 
+[21:22:44] local t = 18 done 
+[21:23:30] local t = 24 done 
+[21:24:21] local t = 32 done 
+[21:25:10] local t = 48 done 
+[21:25:57] local t = 64 done 
+[21:26:43] local t = 96 done 
+[21:27:27] local t = 128 done 
+[21:27:28] GATE PASSED: 6 checks, max relative diff 2.44e-15 
+[21:27:30] done: 1292 s, peak RSS 16.6 GB 

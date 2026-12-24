@@ -1,0 +1,32 @@
+[21:13:23] m3d: 4297 genes; TF-to-gene 391035 pairs; co-membership 1762067 pairs 
+[21:13:36] signed score equals the package score: max abs diff 7.11e-14 
+[21:13:54] unit t = 1 done 
+[21:13:58] unit t = 2 done 
+[21:14:02] unit t = 3 done 
+[21:14:07] unit t = 4 done 
+[21:14:11] unit t = 6 done 
+[21:14:16] unit t = 9 done 
+[21:14:20] unit t = 12 done 
+[21:14:24] unit t = 18 done 
+[21:14:28] unit t = 24 done 
+[21:14:32] unit t = 32 done 
+[21:14:36] unit t = 48 done 
+[21:14:40] unit t = 64 done 
+[21:14:43] unit t = 96 done 
+[21:14:47] unit t = 128 done 
+[21:15:09] local t = 1 done 
+[21:15:17] local t = 2 done 
+[21:15:28] local t = 3 done 
+[21:15:38] local t = 4 done 
+[21:15:44] local t = 6 done 
+[21:15:52] local t = 9 done 
+[21:15:58] local t = 12 done 
+[21:16:09] local t = 18 done 
+[21:16:18] local t = 24 done 
+[21:16:29] local t = 32 done 
+[21:16:37] local t = 48 done 
+[21:16:47] local t = 64 done 
+[21:16:53] local t = 96 done 
+[21:17:02] local t = 128 done 
+[21:17:02] GATE PASSED: 6 checks, max relative diff 1.11e-15 
+[21:17:03] done: 271 s, peak RSS 4.3 GB 

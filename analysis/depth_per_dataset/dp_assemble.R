@@ -65,7 +65,7 @@ g <- ggplot(A, aes(t, log(Q), colour = arm)) +
   scale_x_continuous(trans = "log2", breaks = c(1, 2, 4, 9, 18, 32, 64, 128)) + facet_wrap(~panel, ncol = 2, scales = "free_y") +
   scale_colour_manual(values = stats::setNames(c("#257de0", "#f47230"), opl), name = NULL) + scale_fill_manual(values = stats::setNames(c("#257de0", "#f47230"), opl), guide = "none") +
   scale_shape_manual(values = c(`TRUE` = 16, `FALSE` = 1), labels = c(`TRUE` = "eligible", `FALSE` = "beyond the unit-width eligibility cap"), name = NULL) +
-  labs(x = "walk depth t (log scale)", y = "log Q", caption = "Q = transcription-factor-to-gene times co-membership average precision over base rate. Band: 95% paired block bootstrap of the difference from depth 9\n(dashed line), drawn around the point value; it is not the uncertainty of log Q itself. Vertical scales differ between panels.") +
+  labs(x = "walk depth t (log scale)", y = "log Q", caption = "Q = transcription-factor-to-gene times co-membership average precision over base rate.\nBand: 95% paired block bootstrap of the difference from depth 9 (dashed line), drawn around the point value;\nit is not the uncertainty of log Q itself. Vertical scales differ between panels.") +
   theme_minimal(base_size = 10) + theme(panel.grid.minor = element_blank(), legend.position = "top", plot.caption = element_text(hjust = 0, colour = "grey30"))
 ggsave(file.path(out, "logQ_vs_depth.png"), g, width = 7.5, height = 8.2, dpi = 180, bg = "white")
 cat("\nmargin:\n"); print(margin); cat("\nbest:\n"); print(best, row.names = FALSE); cat("\ncross-fit:\n"); print(cf, row.names = FALSE, digits = 3); print(cfg, row.names = FALSE, digits = 3)

@@ -1,0 +1,9 @@
+[22:04:00] m3d: 4297 genes x 466 experiments 
+[22:04:17] permutation 1: edge unit 0.887195, local 0.879104 
+[22:04:35] permutation 2: edge unit 0.909909, local 0.883655 
+[22:04:53] permutation 3: edge unit 0.894662, local 0.891001 
+[22:05:11] permutation 4: edge unit 0.894109, local 0.887180 
+[22:05:29] permutation 5: edge unit 0.906969, local 0.883551 
+[22:05:43] unit: specific heat peak at tau 251 
+[22:05:50] local: specific heat peak at tau 38 
+[22:05:50] done: 129 s, peak RSS 1.8 GB 

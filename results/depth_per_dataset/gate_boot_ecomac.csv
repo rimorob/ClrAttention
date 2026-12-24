@@ -1,0 +1,5 @@
+"dataset","check","diff","pass"
+"ecomac","co-membership weights all one",0,TRUE
+"ecomac","kernel vs point TF-to-gene",6.99440505513849e-15,TRUE
+"ecomac","kernel vs point co-membership",3.64153152077051e-14,TRUE
+"ecomac","kernel vs R weighted AP, random weights",1.33226762955019e-15,TRUE

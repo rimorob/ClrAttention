@@ -1,0 +1,7 @@
+"dataset","arm","quantity","recomputed","stored","rel_diff","pass"
+"m3d","unit_signed","TF-to-gene",4.9365760716987,4.9365760716987,2.22044604925031e-16,TRUE
+"m3d","unit_signed","co-membership",1.63064413183185,1.63064413183185,1.11022302462516e-15,TRUE
+"m3d","unit_signed","Q",8.049798802657,8.049798802657,2.22044604925031e-16,TRUE
+"m3d","local_symlog_signed","TF-to-gene",4.51054943757514,4.51054943757514,4.44089209850063e-16,TRUE
+"m3d","local_symlog_signed","co-membership",1.73229911770324,1.73229911770324,1.11022302462516e-16,TRUE
+"m3d","local_symlog_signed","Q",7.81362081106826,7.81362081106826,4.44089209850063e-16,TRUE

@@ -1,0 +1,5 @@
+"dataset","check","diff","pass"
+"yeast","co-membership weights all one",0,TRUE
+"yeast","kernel vs point TF-to-gene",5.10702591327572e-15,TRUE
+"yeast","kernel vs point co-membership",9.76996261670138e-15,TRUE
+"yeast","kernel vs R weighted AP, random weights",1.55431223447522e-15,TRUE

@@ -1,0 +1,5 @@
+"dataset","check","diff","pass"
+"m3d","co-membership weights all one",0,TRUE
+"m3d","kernel vs point TF-to-gene",8.21565038222616e-15,TRUE
+"m3d","kernel vs point co-membership",3.21964677141295e-14,TRUE
+"m3d","kernel vs R weighted AP, random weights",1.77635683940025e-15,TRUE

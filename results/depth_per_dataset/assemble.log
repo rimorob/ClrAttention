@@ -1,0 +1,162 @@
+
+margin:
+     unit     local 
+0.1095266 0.1232023 
+
+best:
+  dataset    op cap best_t best_log_ratio best_t_uncapped
+   ecomac local 128     12    0.015341202              12
+    hepg2 local 128      6    0.007812061               6
+     k562 local 128     24    0.080260649              24
+ kemmeren local 128     24    0.127971450              24
+      m3d local 128      9    0.000000000               9
+    yeast local 128     32    0.204777590              32
+   ecomac  unit  32      9    0.000000000               9
+    hepg2  unit  18      6    0.011568075               6
+     k562  unit  18      9    0.000000000               9
+ kemmeren  unit  18      6    0.006065569               6
+      m3d  unit  96      9    0.000000000               9
+    yeast  unit  24      9    0.000000000               9
+ best_log_ratio_uncapped
+             0.015341202
+             0.007812061
+             0.080260649
+             0.127971450
+             0.000000000
+             0.204777590
+             0.000000000
+             0.011568075
+             0.000000000
+             0.006065569
+             0.000000000
+             0.000000000
+
+cross-fit:
+  dataset    op    gain      lo     hi uncapped_gain median_t t_q10 t_q90
+    yeast  unit -0.0176 -0.1363 0.2418       -0.0176        9     6    12
+ kemmeren  unit -0.0154 -0.1419 0.0978       -0.0162        6     6    12
+      m3d  unit -0.1032 -0.4997 0.1216       -0.1045        9     4    64
+   ecomac  unit -0.0699 -0.2955 0.0836       -0.0999        9     4    32
+     k562  unit -0.0351 -0.2310 0.0380       -0.0379       12     6    18
+    hepg2  unit -0.0691 -0.4096 0.0460       -0.0829        6     4    18
+    yeast local  0.1803 -0.0548 0.5171        0.1803       32    24    48
+ kemmeren local  0.0995 -0.1804 0.2751        0.0995       24    18    32
+      m3d local -0.1336 -0.5816 0.0656       -0.1336        9     4    12
+   ecomac local -0.0726 -0.5189 0.1161       -0.0726       12     4    18
+     k562 local  0.0393 -0.2379 0.1907        0.0393       24    12    32
+    hepg2 local -0.1001 -0.4659 0.0896       -0.1001        9     2    32
+ na_replicates
+             0
+             0
+             0
+             0
+             0
+             0
+             0
+             0
+             0
+             0
+             0
+             0
+    op     group     gain      lo     hi
+  unit    fungus -0.01646 -0.0985 0.1263
+  unit bacterium -0.08655 -0.3643 0.0775
+  unit     human -0.05211 -0.2276 0.0240
+  unit   all six -0.05171 -0.1691 0.0305
+ local    fungus  0.13989 -0.0443 0.3221
+ local bacterium -0.10308 -0.4997 0.0646
+ local     human -0.03041 -0.2503 0.1010
+ local   all six  0.00213 -0.1546 0.1037
+
+adoption:
+ bootstrap            rule    op eligible mean_log_ratio      lo        hi
+     plain         heldout  unit     TRUE       -0.12617 -0.2571  0.010109
+     plain         heldout local     TRUE       -0.04070 -0.0697 -0.002971
+     plain reproducibility  unit     TRUE       -0.01987 -0.0575  0.001421
+     plain reproducibility local     TRUE       -0.15193 -0.3588 -0.034098
+     plain            edge  unit     TRUE        0.00000  0.0000  0.000000
+     plain            edge local     TRUE       -0.00216 -0.0131  0.005662
+     plain      likelihood  unit    FALSE       -0.01512 -0.0420  0.018592
+     plain      likelihood local    FALSE       -0.00642 -0.0210  0.009662
+     plain   specific_heat  unit    FALSE       -0.02761 -0.0873  0.002774
+     plain   specific_heat local    FALSE       -0.02643 -0.1361  0.062924
+   cluster         heldout  unit     TRUE       -0.12617 -0.2725  0.021227
+   cluster         heldout local     TRUE       -0.04070 -0.0711  0.000512
+   cluster reproducibility  unit     TRUE       -0.01987 -0.0560  0.003627
+   cluster reproducibility local     TRUE       -0.15193 -0.3767 -0.021794
+   cluster            edge  unit     TRUE        0.00000  0.0000  0.000000
+   cluster            edge local     TRUE       -0.00216 -0.0126  0.005920
+   cluster      likelihood  unit    FALSE       -0.01512 -0.0416  0.017131
+   cluster      likelihood local    FALSE       -0.00642 -0.0192  0.010438
+   cluster   specific_heat  unit    FALSE       -0.02761 -0.0935  0.008414
+   cluster   specific_heat local    FALSE       -0.02643 -0.1621  0.074708
+     p margin   datasets_worse p_holm lower_above_0 above_margin none_worse
+ 0.969  0.110         kemmeren      1         FALSE        FALSE      FALSE
+ 0.982  0.123         kemmeren      1         FALSE        FALSE      FALSE
+ 0.968  0.110                       1         FALSE        FALSE       TRUE
+ 0.993  0.123 m3d ecomac hepg2      1         FALSE        FALSE      FALSE
+ 1.000  0.110                       1         FALSE        FALSE       TRUE
+ 0.807  0.123           ecomac      1         FALSE        FALSE      FALSE
+ 0.826  0.110                      NA            NA        FALSE       TRUE
+ 0.739  0.123         kemmeren     NA            NA        FALSE      FALSE
+ 0.971  0.110                      NA            NA        FALSE       TRUE
+ 0.678  0.123       m3d ecomac     NA            NA        FALSE      FALSE
+ 0.959  0.110         kemmeren      1         FALSE        FALSE      FALSE
+ 0.974  0.123         kemmeren      1         FALSE        FALSE      FALSE
+ 0.959  0.110                       1         FALSE        FALSE       TRUE
+ 0.992  0.123 m3d ecomac hepg2      1         FALSE        FALSE      FALSE
+ 1.000  0.110                       1         FALSE        FALSE       TRUE
+ 0.795  0.123           ecomac      1         FALSE        FALSE      FALSE
+ 0.823  0.110                      NA            NA        FALSE       TRUE
+ 0.762  0.123         kemmeren     NA            NA        FALSE      FALSE
+ 0.958  0.110                      NA            NA        FALSE       TRUE
+ 0.653  0.123       m3d ecomac     NA            NA        FALSE      FALSE
+ passes
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+  FALSE
+
+spread:
+             choice    op within_bacterium within_fungus within_human
+ best depth (truth) local            0.415         0.415        2.000
+               edge local            0.585         0.000        0.000
+            heldout local            0.000         2.170        0.000
+         likelihood local            0.000         1.000        0.415
+    reproducibility local            0.000         0.000        1.000
+      specific_heat local            0.585         0.000        0.000
+ best depth (truth)  unit            0.000         0.585        0.585
+               edge  unit            0.000         0.000        0.000
+            heldout  unit            0.000         1.000        0.000
+         likelihood  unit            0.000         1.170        0.585
+    reproducibility  unit            1.415         1.000        0.000
+      specific_heat  unit            1.585         0.000        0.000
+ between_organisms
+             1.415
+             0.708
+             1.085
+             0.292
+             1.000
+             0.292
+             0.292
+             0.000
+             0.585
+             0.292
+             0.623
+             2.208

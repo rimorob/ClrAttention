@@ -1,0 +1,5 @@
+"dataset","check","diff","pass"
+"k562","co-membership weights all one",0,TRUE
+"k562","kernel vs point TF-to-gene",4.21884749357559e-15,TRUE
+"k562","kernel vs point co-membership",5.17363929475323e-14,TRUE
+"k562","kernel vs R weighted AP, random weights",0,TRUE

@@ -1,0 +1,9 @@
+[21:24:33] kemmeren: 6169 genes x 1283 experiments 
+[21:26:19] permutation 1: edge unit 0.890840, local 0.873233 
+[21:27:58] permutation 2: edge unit 0.899051, local 0.875442 
+[21:29:30] permutation 3: edge unit 0.901619, local 0.875658 
+[21:31:21] permutation 4: edge unit 0.899515, local 0.875089 
+[21:33:00] permutation 5: edge unit 0.923636, local 0.870991 
+[21:34:48] unit: specific heat peak at tau 11 
+[21:35:29] local: specific heat peak at tau 36.3 
+[21:35:29] done: 685 s, peak RSS 3.3 GB 
