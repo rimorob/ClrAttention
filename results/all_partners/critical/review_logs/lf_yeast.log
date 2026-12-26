@@ -1,0 +1,28 @@
+          used (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells 1601596 85.6    2980790  159.2   2980790  159.2
+Vcells 6012092 45.9  163378902 1246.5 204222810 1558.1
+
+== yeast G 5950 N 536 expected max z 4.17 
+wc 0.239/0.279/0.33 
+wh 0.366/0.666/1.1 
+wl 0.204/0.379/0.815 
+ec 1.03/3.95/28.2 
+eh 40.1/104/270 
+ef 1.04/4.01/25.4 
+tv 0.00101/0.0307/0.109 
+skew 0.392/0.865/1.58 
+kurt 2.89/4.07/7.88 
+max 3.94/5.22/8.61 
+peaks 1/1/2 
+cor log eff critical vs eff at fixed 0.28: 0.977  sd(log wc) 0.122  sd(log local w) 0.554 cor(wc,wl) -0.086 
+split-half Spearman wc 0.766 
+split-half Spearman wh 0.757 
+split-half Spearman wl 0.685 
+split-half Spearman ec 0.596 
+split-half Spearman eh 0.36 
+split-half Spearman ef 0.571 
+held-out partner score: width 0.0625/0.0625/0.354 51% low edge, 0 % high edge; two directions Spearman 0.121  pooled best 0.0625 
+held-out profile prediction: width 0.25/0.707/1.41 2% low edge, 2 % high edge; two directions Spearman 0.412  pooled best 0.7071068 
+ profile error by width 0.491 0.482 0.469 0.45 0.426 0.398 0.372 0.359 0.369 0.397 0.43 0.457 0.477 0.489 0.497 
+ direction-2 error: per-gene choice 0.4076  one pooled width 0.4039 
+peak GB 3.810364 

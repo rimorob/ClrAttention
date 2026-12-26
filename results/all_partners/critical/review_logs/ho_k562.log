@@ -1,0 +1,21 @@
+[12:11:55] k562: 5671 genes x 707 profiles (quick = 0) 
+== k562 
+     critical   eff5  eff10  eff20  eff40  eff80 eff160 eff320 tail_top20
+dir1   0.8048 0.8057 0.7849 0.7672 0.7520 0.7391 0.7284 0.7202     0.7429
+dir2   0.8078 0.8153 0.7949 0.7775 0.7627 0.7501 0.7397 0.7314     0.7531
+     tail_top100 tail_51_400 tail_pooled tail_permuted  w0.25  w0.35   w0.5
+dir1      0.7299      0.7227      0.7493        0.7188 0.8179 0.7954 0.7657
+dir2      0.7408      0.7334      0.7590        0.7265 0.8216 0.7962 0.7642
+      w0.71     w1  w1.41     w2
+dir1 0.7353 0.7189 0.7202 0.7308
+dir2 0.7367 0.7265 0.7308 0.7404
+per-gene choice of width, tested in other direction: 0.7364 0.7321  one pooled width: 0.7265 0.7189 w1 w1 
+per-gene choice of effective number: 0.735 0.7235  one pooled number: 0.7314 0.7202 eff320 eff320 Spearman 0.18 
+critical width 0.272/0.296/0.347 eff 1.18/4.46/21.7 below1.5 0.17 split-half 0.65 cor with row max 0.49 
+tail_top20 width 0.372/0.598/1.06 eff 24/87.7/411 below1.5 0 split-half 0.41 cor with row max 0.78 
+tail_top100 width 0.496/0.692/1.15 eff 75.8/230/507 below1.5 0 split-half 0.5 cor with row max 0.82 
+tail_51_400 width 0.639/0.808/1.19 eff 159/546/873 below1.5 0 split-half 0.51 cor with row max 0.79 
+tail_pooled width 0.598/0.598/0.598 eff 4.85/90.9/401 below1.5 0.03 split-half NA cor with row max NA 
+tail_permuted width 1.01/1.01/1.01 eff 114/1330/2100 below1.5 0 split-half NA cor with row max NA 
+permuted per-gene tail 0.73/1.01/1.34 
+peak GB 4.356541 

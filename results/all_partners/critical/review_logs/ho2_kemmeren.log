@@ -1,0 +1,20 @@
+== kemmeren 
+     critical   eff5  eff10  eff20  eff40  eff80 eff160 eff320 tail_top20
+dir1   0.5729 0.5435 0.5121 0.4876 0.4681 0.4529 0.4417 0.4355     0.4679
+dir2   0.5713 0.5448 0.5140 0.4904 0.4719 0.4578 0.4481 0.4439     0.4752
+     tail_top100 tail_51_400 tail_pooled tail_permuted  w0.25  w0.35   w0.5
+dir1      0.4550      0.4591      0.4728        0.4669 0.5825 0.5538 0.5175
+dir2      0.4633      0.4673      0.4798        0.4773 0.5792 0.5511 0.5170
+      w0.71     w1  w1.41     w2
+dir1 0.4828 0.4669 0.4822 0.5198
+dir2 0.4864 0.4771 0.4990 0.5392
+per-gene choice of width, tested in other direction: 0.4753 0.4698  one pooled width: 0.4771 0.4669 w1 w1 
+per-gene choice of effective number: 0.4439 0.438  one pooled number: 0.4439 0.4355 eff320 eff320 Spearman 0.45 
+critical width 0.252/0.281/0.329 eff 1/2.14/12.6 below1.5 0.37 split-half 0.71 cor with row max 0.38 
+tail_top20 width 0.423/0.817/1.93 eff 24.9/164/1960 below1.5 0.01 split-half 0.79 cor with row max 0.87 
+tail_top100 width 0.527/0.849/1.69 eff 10.6/247/986 below1.5 0.04 split-half 0.81 cor with row max 0.85 
+tail_51_400 width 0.607/0.845/1.35 eff 2.44/358/950 below1.5 0.07 split-half 0.73 cor with row max 0.65 
+tail_pooled width 0.817/0.817/0.817 eff 1.95/166/1340 below1.5 0.08 split-half NA cor with row max NA 
+tail_permuted width 1.01/1.01/1.01 eff 3.67/776/2440 below1.5 0.05 split-half NA cor with row max NA 
+permuted per-gene tail 0.741/1.01/1.38 
+peak GB 4.608414 

@@ -1,0 +1,9 @@
+           used  (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells  1588829  84.9    2980782  159.2   2980782  159.2
+Vcells 13314758 101.6  180545753 1377.5 220169965 1679.8
+kemmeren k 10 observed 0.369/0.825/2.21 permuted 0.606/0.931/1.37 
+kemmeren k 20 observed 0.428/0.865/2.09 permuted 0.745/1.01/1.34 
+kemmeren k 50 observed 0.491/0.891/1.95 permuted 0.912/1.14/1.41 
+kemmeren k 100 observed 0.532/0.885/1.86 permuted 1.01/1.2/1.44 
+kemmeren k 78 observed 0.516/0.889/1.88 permuted 0.974/1.18/1.43 
+peak GB 3.080612 

@@ -1,0 +1,10 @@
+mapping: 0 duplicated symbols in compendium; 0/239 regulator genes unmapped; 715/12050 target rows unmapped
+          used (Mb) gc trigger  (Mb)  max used   (Mb)
+Ncells 1603198 85.7    4647436 248.2   4020301  214.8
+Vcells 7473157 57.1   86413345 659.3 135020851 1030.2
+m3d k 10 observed 0.399/0.839/2.63 permuted 0.616/0.938/1.37 
+m3d k 20 observed 0.45/0.846/2.25 permuted 0.744/1.01/1.35 
+m3d k 50 observed 0.522/0.881/1.99 permuted 0.872/1.1/1.39 
+m3d k 100 observed 0.558/0.915/1.84 permuted 0.945/1.14/1.37 
+m3d k 65 observed 0.537/0.897/1.91 permuted 0.903/1.11/1.38 
+peak GB 1.874943 

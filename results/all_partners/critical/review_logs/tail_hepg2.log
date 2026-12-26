@@ -1,0 +1,9 @@
+           used  (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells  1591735  85.1    5524605  295.1   8730051  466.3
+Vcells 17835036 136.1  354317303 2703.3 523210725 3991.8
+hepg2 k 10 observed 0.327/0.572/1.06 permuted 0.565/0.873/1.29 
+hepg2 k 20 observed 0.385/0.602/1.09 permuted 0.717/0.981/1.32 
+hepg2 k 50 observed 0.454/0.655/1.15 permuted 0.888/1.14/1.46 
+hepg2 k 100 observed 0.499/0.699/1.19 permuted 0.986/1.21/1.5 
+hepg2 k 98 observed 0.496/0.698/1.19 permuted 0.982/1.21/1.5 
+peak GB 6.389858 

@@ -1,0 +1,29 @@
+[11:38:39] k562: 5671 genes x 707 profiles (quick = 0) 
+           used  (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells  1594516  85.2    4535960  242.3   5562417  297.1
+Vcells 16894194 128.9  134278432 1024.5 209810049 1600.8
+
+== k562 G 5671 N 707 expected max z 4.16 
+wc 0.253/0.278/0.349 
+wh 0.405/0.603/0.992 
+wl 0.214/0.358/0.687 
+ec 1.22/4.77/24.3 
+eh 41/108/226 
+ef 1.19/4.6/22.3 
+tv 0.00318/0.0332/0.115 
+skew 0.485/0.846/1.49 
+kurt 2.98/3.79/6.81 
+max 4/4.97/7.32 
+peaks 1/1/2 
+cor log eff critical vs eff at fixed 0.28: 0.96  sd(log wc) 0.128  sd(log local w) 0.465 cor(wc,wl) 0.227 
+split-half Spearman wc 0.649 
+split-half Spearman wh 0.496 
+split-half Spearman wl 0.353 
+split-half Spearman ec 0.238 
+split-half Spearman eh 0.106 
+split-half Spearman ef 0.211 
+held-out partner score: width 0.0625/0.125/0.707 43% low edge, 0 % high edge; two directions Spearman 0.048  pooled best 0.0625 
+held-out profile prediction: width 0.5/1/8 1% low edge, 11 % high edge; two directions Spearman 0.124  pooled best 1 
+ profile error by width 0.854 0.849 0.843 0.833 0.818 0.795 0.766 0.735 0.719 0.72 0.731 0.743 0.752 0.757 0.76 
+ direction-2 error: per-gene choice 0.7369  one pooled width 0.7265 
+peak GB 4.393898 

@@ -1,0 +1,29 @@
+mapping: 0 duplicated symbols in compendium; 2/239 regulator genes unmapped (b2364,b4498); 1000/12050 target rows unmapped
+           used  (Mb) gc trigger  (Mb)  max used   (Mb)
+Ncells  4950169 264.4    9990774 533.6   9584333  511.9
+Vcells 17942489 136.9   90076580 687.3 140744654 1073.8
+
+== ecomac G 4189 N 2198 expected max z 4.08 
+wc 0.256/0.302/0.351 
+wh 0.546/0.898/2.2 
+wl 0.335/0.673/1.75 
+ec 1/1.6/7.71 
+eh 35.8/79.4/168 
+ef 1/1.49/6.2 
+tv 4.27e-07/0.013/0.0859 
+skew 0.782/1.38/3.54 
+kurt 3.42/6.12/31.7 
+max 4.58/6.88/14.1 
+peaks 1/1/2 
+cor log eff critical vs eff at fixed 0.28: 0.988  sd(log wc) 0.12  sd(log local w) 0.625 cor(wc,wl) 0.103 
+split-half Spearman wc 0.889 
+split-half Spearman wh 0.94 
+split-half Spearman wl 0.914 
+split-half Spearman ec 0.777 
+split-half Spearman eh 0.46 
+split-half Spearman ef 0.757 
+held-out partner score: width 0.0625/0.0884/0.354 46% low edge, 0 % high edge; two directions Spearman 0.242  pooled best 0.0625 
+held-out profile prediction: width 0.5/1/2 0% low edge, 0 % high edge; two directions Spearman 0.817  pooled best 1 
+ profile error by width 0.546 0.54 0.532 0.521 0.505 0.482 0.455 0.429 0.42 0.436 0.473 0.519 0.565 0.597 0.613 
+ direction-2 error: per-gene choice 0.3862  one pooled width 0.4017 
+peak GB 2.728127 

@@ -1,0 +1,13 @@
+[12:39:30] k562: 5671 genes x 707 profiles (quick = 0) 
+Warning message:
+In normalizePath(sub("^--file=", "", f[1])) :
+  path[1]="tail.R": No such file or directory
+           used  (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells  1593326  85.1    4536976  242.4   5563389  297.2
+Vcells 19096232 145.7  134279400 1024.5 209811561 1600.8
+k562 k 10 observed 0.288/0.51/1.02 permuted 0.598/0.91/1.34 
+k562 k 20 observed 0.344/0.552/1.1 permuted 0.759/1.03/1.38 
+k562 k 50 observed 0.41/0.599/1.17 permuted 0.925/1.17/1.48 
+k562 k 100 observed 0.464/0.642/1.21 permuted 1.01/1.22/1.48 
+k562 k 75 observed 0.441/0.624/1.21 permuted 0.976/1.21/1.49 
+peak GB 2.526165 

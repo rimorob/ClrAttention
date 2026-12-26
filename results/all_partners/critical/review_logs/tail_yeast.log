@@ -1,0 +1,9 @@
+          used (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells 1599416 85.5    2980782  159.2   2980782  159.2
+Vcells 8321080 63.5  163378827 1246.5 200666113 1531.0
+yeast k 10 observed 0.276/0.542/1.3 permuted 0.54/0.834/1.23 
+yeast k 20 observed 0.33/0.573/1.25 permuted 0.654/0.875/1.16 
+yeast k 50 observed 0.393/0.635/1.18 permuted 0.759/0.929/1.13 
+yeast k 100 observed 0.436/0.692/1.15 permuted 0.828/0.969/1.13 
+yeast k 77 observed 0.42/0.669/1.16 permuted 0.803/0.954/1.14 
+peak GB 2.697052 

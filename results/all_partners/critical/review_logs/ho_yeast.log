@@ -1,0 +1,20 @@
+== yeast 
+     critical   eff5  eff10  eff20  eff40 eff80 eff160 eff320 tail_top20
+dir1   0.4141 0.4093 0.3812 0.3614 0.3480 0.340 0.3373 0.3402     0.3523
+dir2   0.4316 0.4374 0.4081 0.3876 0.3741 0.367 0.3660 0.3720     0.3813
+     tail_top100 tail_51_400 tail_pooled tail_permuted  w0.25  w0.35   w0.5
+dir1      0.3462      0.3540      0.3628        0.3750 0.4264 0.3980 0.3717
+dir2      0.3745      0.3846      0.4011        0.4332 0.4404 0.4154 0.4017
+      w0.71     w1  w1.41     w2
+dir1 0.3592 0.3690 0.3969 0.4300
+dir2 0.4039 0.4235 0.4564 0.4916
+per-gene choice of width, tested in other direction: 0.4051 0.3723  one pooled width: 0.4039 0.3717 w0.71 w0.5 
+per-gene choice of effective number: 0.368 0.3393  one pooled number: 0.366 0.3373 eff160 eff160 Spearman 0.34 
+critical width 0.254/0.293/0.34 eff 1.03/4.08/30.5 below1.5 0.24 split-half 0.77 cor with row max 0.26 
+tail_top20 width 0.341/0.597/1.35 eff 20.4/90.4/991 below1.5 0.01 split-half 0.7 cor with row max 0.77 
+tail_top100 width 0.453/0.716/1.21 eff 28.2/217/609 below1.5 0.02 split-half 0.74 cor with row max 0.85 
+tail_51_400 width 0.537/0.822/1.24 eff 9.92/499/1100 below1.5 0.03 split-half 0.72 cor with row max 0.71 
+tail_pooled width 0.597/0.597/0.597 eff 2.1/76.3/595 below1.5 0.07 split-half NA cor with row max NA 
+tail_permuted width 1.09/1.09/1.09 eff 87/1600/2950 below1.5 0.02 split-half NA cor with row max NA 
+permuted per-gene tail 0.796/1.09/1.46 
+peak GB 4.541962 

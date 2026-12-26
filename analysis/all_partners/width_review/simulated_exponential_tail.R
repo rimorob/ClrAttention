@@ -1,0 +1,3 @@
+set.seed(1);eff<-function(p)exp(-sum(p*log(p)));for(n in c(4000,10000)){r<-replicate(300,{z<-rexp(n);p<-exp(z-max(z));p<-p/sum(p);c(eff(p),1-sum(sort(p,decreasing=TRUE)[1:50]))});cat(n,"exponential tail, width = tail scale: eff",median(r[1,]),"outside50",median(r[2,]),"\n")
+for(sh in c(3,8)){a<-qgamma(1/n,sh,lower=FALSE);w1<--1/((sh-1)/a-1);w2<-pgamma(a,sh,lower=FALSE)/dgamma(a,sh);r<-replicate(200,{z<-rgamma(n,sh);p<-exp((z-max(z))/w1);eff(p/sum(p))});cat("gamma",sh,"density-slope width",w1,"inverse hazard",w2,"eff",median(r),"\n")}
+a<-qnorm(1/n,lower=FALSE);cat("normal 1/a",1/a,"sqrt formula",1/sqrt(2*log(n)),"\n")}
