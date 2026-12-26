@@ -91,21 +91,22 @@ clr_packed_topk <- function(x, k = 50L) cpp_packed_topk(x$ptr, as.integer(k))
 #' keff candidates get uniform weights.
 #' @param x a `clr_packed` object.
 #' @param keff effective number of attended genes.
-#' @param cap number of candidates per row.
+#' @param cap number of candidates per row, or NULL for every other gene (the
+#'   result is then dense in content).
 #' @return sparse G x G row-stochastic matrix (dgCMatrix).
 #' @export
 softmax_operator <- function(x, keff = 10, cap = 50L) {
   if (!is.numeric(keff) || length(keff) != 1L || !(keff > 1)) stop("keff must be > 1")
-  tk <- clr_packed_topk(x, as.integer(cap))
-  G <- x$n; ii <- integer(0); jj <- integer(0); ww <- numeric(0)
+  G <- x$n; ii <- jj <- ww <- vector("list", G)
+  tk <- clr_packed_topk(x, if (is.null(cap)) G - 1L else as.integer(cap))
   for (i in seq_len(G)) {
     ok <- !is.na(tk$idx[i, ])
     if (!any(ok)) next
     top <- tk$idx[i, ok]; s <- tk$val[i, ok]
     w <- if (length(top) <= keff) rep(1 / length(top), length(top)) else .softmax_weights(s, keff)
-    ii <- c(ii, rep(i, length(top))); jj <- c(jj, top); ww <- c(ww, w)
+    ii[[i]] <- rep(i, length(top)); jj[[i]] <- top; ww[[i]] <- w
   }
-  Matrix::sparseMatrix(i = ii, j = jj, x = ww, dims = c(G, G),
+  Matrix::sparseMatrix(i = unlist(ii), j = unlist(jj), x = unlist(ww), dims = c(G, G),
                        dimnames = list(x$genes, x$genes))
 }
 

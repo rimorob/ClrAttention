@@ -5,7 +5,7 @@
 \title{Calibrate an MI matrix to CLR scores}
 \usage{
 clr_calibrate(mi, method = c("normal", "rayleigh", "kde"),
-              combine = c("stouffer", "euclidean"))
+              combine = c("stouffer", "euclidean"), clip = FALSE)
 }
 \arguments{
 \item{mi}{symmetric numeric MI matrix (e.g. from \code{bspline_mi()}).}
@@ -18,6 +18,11 @@ be negative) or \code{"euclidean"} (compatibility mode, historical 2007:
 sqrt(z_ij^2 + z_ji^2) after clipping negative z to 0).
 Ignored (with an error if non-default) for
 other methods.}
+
+\item{clip}{legacy switch for \code{combine = "stouffer"}: \code{TRUE} sets
+negative row z to 0 before combining, as the original attention CLR (aCLR,
+package versions before 0.2.0) did. Default \code{FALSE}. Euclidean always
+clips.}
 }
 \value{
 Symmetric G x G CLR score matrix with zero diagonal.

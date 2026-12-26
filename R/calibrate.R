@@ -16,10 +16,13 @@
 #'   close to 1) or "euclidean" (compatibility mode, historical 2007:
 #'   sqrt(z_ij^2 + z_ji^2) after clipping negative z to 0).
 #'   Ignored (with an error if non-default) for other methods.
+#' @param clip legacy switch for combine = "stouffer": TRUE sets negative row z
+#'   to 0 before combining, as the original attention CLR (aCLR, package
+#'   versions before 0.2.0) did. Default FALSE. Euclidean always clips.
 #' @return symmetric G x G CLR score matrix with zero diagonal.
 #' @export
 clr_calibrate <- function(mi, method = c("normal", "rayleigh", "kde"),
-                          combine = c("stouffer", "euclidean")) {
+                          combine = c("stouffer", "euclidean"), clip = FALSE) {
   combine_given <- !missing(combine)
   method <- match.arg(method)
   combine <- match.arg(combine)
@@ -29,7 +32,14 @@ clr_calibrate <- function(mi, method = c("normal", "rayleigh", "kde"),
   if (method != "normal" && combine_given)
     stop('combine is only meaningful with method = "normal"')
 
-  if (method == "normal") {
+  if (!is.logical(clip) || length(clip) != 1L || is.na(clip))
+    stop("clip must be TRUE or FALSE")
+  if (clip && (method != "normal" || combine != "stouffer"))
+    stop('clip = TRUE only applies to method = "normal", combine = "stouffer"')
+
+  if (method == "normal" && clip) {
+    out <- .clipped_stouffer(mi)
+  } else if (method == "normal") {
     code <- if (combine == "euclidean") 0L else 1L
     out <- cpp_clr_calibrate(mi, code)
   } else if (method == "rayleigh") {
@@ -40,6 +50,19 @@ clr_calibrate <- function(mi, method = c("normal", "rayleigh", "kde"),
   if (!is.null(rownames(mi))) {
     rownames(out) <- colnames(out) <- rownames(mi)
   }
+  out
+}
+
+# Stouffer combination of row z clipped at 0: the first score of the original
+# aCLR (the C++ core before 0.2.0).
+.clipped_stouffer <- function(mi) {
+  diag(mi) <- 0
+  z <- mi - rowMeans(mi)
+  s <- sqrt(rowSums(z^2) / (ncol(mi) - 1))
+  z <- pmax(z / ifelse(s > 0, s, Inf), 0)
+  out <- (z + t(z)) / sqrt(2)
+  diag(out) <- 0
+  dimnames(out) <- NULL
   out
 }
 

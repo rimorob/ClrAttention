@@ -59,12 +59,16 @@ ClrAttention <- R6::R6Class("ClrAttention",
     #' @param method "normal" | "rayleigh" | "kde".
     #' @param combine "stouffer" (default; signed, no clipping) | "euclidean"
     #'   (historical 2007, negatives clipped: compatibility mode); normal only.
-    calibrate = function(method = "normal", combine = "stouffer") {
+    #' @param clip TRUE: clip negative z before Stouffer (original aCLR).
+    calibrate = function(method = "normal", combine = "stouffer",
+                         clip = FALSE) {
       private$.need(private$mi_, "estimate_mi()")
       private$scores_ <- if (method == "normal")
-        clr_calibrate(private$mi_, method = method, combine = combine) else
+        clr_calibrate(private$mi_, method = method, combine = combine,
+                      clip = clip) else
         clr_calibrate(private$mi_, method = method)
-      private$params_$calibrate <- list(method = method, combine = combine)
+      private$params_$calibrate <- list(method = method, combine = combine,
+                                       clip = clip)
       private$operator_ <- private$trajectory_ <- private$threshold_ <- NULL
       invisible(self)
     },
@@ -155,6 +159,9 @@ ClrAttention <- R6::R6Class("ClrAttention",
         stop('select_threshold() requires calibrate(method = "normal"): ',
              "kde scores are non-positive log-probabilities and rayleigh ",
              "scores live in [0, 1]; the streaming null assumes z-type scores")
+      if (isTRUE(private$params_$calibrate$clip) && statistic == "clr")
+        stop("select_threshold() has no clipped permutation null; ",
+             "use calibrate(clip = FALSE)")
       M <- as.numeric(G) * (G - 1L) / 2
       mi_p <- private$params_$mi
       cal_p <- private$params_$calibrate
@@ -301,6 +308,9 @@ ClrAttention <- R6::R6Class("ClrAttention",
     #' @param tau keep scores >= tau (takes precedence over k). If NULL, uses
     #'   the threshold from select_threshold() when available, else k.
     #'   tau = Inf keeps nothing (empty operator).
+    #' @param softmax_keff softmax attention with this many effective partners.
+    #' @param softmax_cap candidate partners per gene for the softmax: 50
+    #'   (default, original aCLR) or NULL for every other gene (no limit).
     #' @param alpha diffusion weight in (0, 1].
     build_operator = function(k = 50, tau = NULL, alpha = 0.5,
                               topk_union = NULL, softmax_keff = NULL,
@@ -310,9 +320,12 @@ ClrAttention <- R6::R6Class("ClrAttention",
       G <- nrow(S)
       selected <- NULL
       if (!is.null(softmax_keff)) {
-        A <- .softmax_rows(S, keff = softmax_keff, cap = softmax_cap)
-        sel_label <- sprintf("softmax_keff%g_cap%d", softmax_keff,
-                             as.integer(softmax_cap))
+        # clipped scores (original aCLR): a 0 means "no partner"
+        A <- .softmax_rows(S, keff = softmax_keff, cap = softmax_cap,
+                           positive = isTRUE(private$params_$calibrate$clip))
+        sel_label <- sprintf("softmax_keff%g_cap%s", softmax_keff,
+                             if (is.null(softmax_cap)) "none" else
+                               as.integer(softmax_cap))
       } else {
         if (is.null(tau) && !is.null(private$threshold_)) {
           selected <- self$edges    # permutation-selected edge set
@@ -685,19 +698,23 @@ ClrAttention <- R6::R6Class("ClrAttention",
   A
 }
 
-# Softmax attention over each row's top-`cap` scores (any sign), with a
+# Softmax attention over each row's top-`cap` scores (any sign; cap = NULL: every
+# other gene), with a
 # per-row temperature chosen so the effective number of attended genes,
 # exp(entropy), equals keff (bisection on log temperature). Rows with fewer
 # than keff candidates get uniform weights over what they have.
-.softmax_rows <- function(S, keff = 10, cap = 50L) {
+# positive = TRUE drops partners with score <= 0 (original aCLR, clipped scores).
+.softmax_rows <- function(S, keff = 10, cap = 50L, positive = FALSE) {
   if (!is.numeric(keff) || length(keff) != 1L || !(keff > 1))
     stop("softmax_keff must be > 1")
-  cap <- as.integer(cap)
   G <- nrow(S)
+  cap <- if (is.null(cap)) G - 1L else as.integer(cap)
   A <- matrix(0, G, G)
   for (i in seq_len(G)) {
     row <- S[i, ]; row[i] <- -Inf
     top <- order(row, decreasing = TRUE)[seq_len(min(cap, G - 1L))]
+    if (positive) top <- top[row[top] > 0]
+    if (!length(top)) next
     s <- row[top]
     if (length(top) <= keff) { A[i, top] <- 1 / length(top); next }
     neff <- function(lt) {

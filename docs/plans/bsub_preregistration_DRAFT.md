@@ -11,13 +11,19 @@ Where two directions are combined by Stouffer, negative z is no longer set to ze
 - The primary with unit attention width has not been scored with the sign kept at the first step.
 - The comparator called "CLR 2007" in the spent-data runs is the Stouffer combination of clipped row z, not the Euclidean rule of the paper. Whether the comparator also drops clipping is open, and its name must say which it is.
 
+## Partner limit and clipping (decision by the principal investigator, 26 Dec 2026)
+
+- Frontier arms (the two co-primaries): no limit of 50 partners, every other gene is a partner; no clipping. Decided knowing that on the six spent datasets this scored about 10% lower in Q than top 50 (`docs/plans/all_partners_results.md`).
+- Legacy methods keep their original behaviour: CLR 2007 (Euclidean, clipped) and the original attention CLR (clipped first score, top 50). This replaces the wording elsewhere in this draft that drops clipping in every attention arm.
+- Open before freezing: at a fixed width of 1 with every gene as a partner, 38 to 76% of the median gene's probability falls outside its top 50, and that share depends on the number of genes. Effects and power must be recomputed for the new arms.
+
 ## 1. Purpose and claim
 
 Purpose: test, on one organism and one truth that were never used to choose or tune anything, whether two fixed arms of the attention method rank genes more accurately than the 2007 context likelihood of relatedness (CLR), and whether any other fixed arm beats them.
 
 Co-primary arms (both must be reported, neither is dropped after the result):
-- Unit temperature, sign kept: global softmax temperature 1, top 50 partners cap, lazy walk of 9 steps, unclipped read-out.
-- Local attention + symmetrised-log: registered local attention (10 effective partners per gene, cap 50), symmetrised-log read-out.
+- Unit temperature, sign kept: global softmax temperature 1, every other gene a partner, lazy walk of 9 steps, unclipped read-out.
+- Local attention + symmetrised-log: local attention (10 effective partners per gene, every other gene a partner), symmetrised-log read-out.
 
 Claim to be tested for each primary: (a) it scores higher than CLR 2007, and (b) no fixed comparator scores significantly higher than it. The claim is about one organism. It is not a claim of "within 5 percent of the best arm", which one dataset of about 100 regulators cannot resolve (section 9).
 
@@ -45,10 +51,10 @@ Items marked **[PI]** are open. Each must be filled before freezing.
 
 | Arm | Attention | Read-out |
 |---|---|---|
-| unit temperature (sign kept) (primary) | global softmax temperature 1, top 50 cap, lazy walk 9 steps | unclipped: row z of log P^9, Stouffer (z_ij + z_ji) / sqrt(2) |
-| local attention + symmetrised-log (primary) | registered local attention: 10 effective partners per gene, cap 50 | symmetrised-log read-out |
-| unit temperature, clipped (comparator) | as unit temperature, sign kept | clipped = the registered read-out |
-| local attention (registered) (comparator) | as local attention + symmetrised-log | registered read-out |
+| unit temperature (sign kept) (primary) | global softmax temperature 1, every other gene a partner, lazy walk 9 steps | unclipped: row z of log P^9, Stouffer (z_ij + z_ji) / sqrt(2) |
+| local attention + symmetrised-log (primary) | 10 effective partners per gene, every other gene a partner | symmetrised-log read-out |
+| unit temperature, clipped (comparator) | global softmax temperature 1, top 50 cap, lazy walk 9 steps | clipped = the registered read-out |
+| local attention (registered) (comparator) | original attention CLR: 10 effective partners per gene, cap 50, clipped first score | registered read-out |
 | CLR 2007 (comparator) | none | as in the 2007 method (Euclidean-only in the paper) |
 
 Code commit hash for each arm and for the scoring and bootstrap code: **to be inserted at freeze** (analysis code `analysis/bridging_check/` is the starting point; any B. subtilis-specific data-loading code is committed before opening the data). The random seed for the bootstrap, B = 1000, is also entered at freeze. No constant of any arm is changed for B. subtilis (including the temperature, the cap, the number of partners, the walk length).

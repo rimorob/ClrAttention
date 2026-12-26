@@ -15,12 +15,18 @@ Where two directions are combined by Stouffer, negative z is no longer set to ze
 - The primary with unit attention width has not been scored with the sign kept at the first step.
 - The comparator called "CLR 2007" in the spent-data runs is the Stouffer combination of clipped row z, not the Euclidean rule of the paper. Whether the comparator also drops clipping is open, and its name must say which it is.
 
+## Partner limit and clipping (decision by the principal investigator, 26 Dec 2026)
+
+- Frontier arms (the two co-primaries): no limit of 50 partners, every other gene is a partner; no clipping. Decided knowing that on the six spent datasets this scored about 10% lower in Q than top 50 (`docs/plans/all_partners_results.md`).
+- Legacy methods keep their original behaviour: CLR 2007 (Euclidean, clipped) and the original attention CLR (clipped first score, top 50). This replaces the wording elsewhere in this draft that drops clipping in every attention arm.
+- Open before freezing: at a fixed width of 1 with every gene as a partner, 38 to 76% of the median gene's probability falls outside its top 50, and that share depends on the number of genes. Effects and power must be recomputed for the new arms.
+
 ## 1. Arms (frozen; no constant changes for any dataset)
 
 | Arm (name used throughout) | Bridging-check id | Role |
 |---|---|---|
-| unit temperature, sign kept (global softmax temperature 1, top-50 cap, lazy walk of 9 steps, unclipped Stouffer read-out) | A1 | co-primary |
-| local attention + symmetrised-log (10 effective partners per gene, cap 50, symmetrised-log read-out) | A5 | co-primary |
+| unit temperature, sign kept (global softmax temperature 1, every other gene a partner, lazy walk of 9 steps, unclipped Stouffer read-out) | A1 | co-primary |
+| local attention + symmetrised-log (10 effective partners per gene, every other gene a partner, symmetrised-log read-out) | A5 | co-primary |
 | CLR 2007 (first-stage CLR score) | A3 | comparator in the primary tests |
 | local attention, registered (registered clipped read-out) | A4 | reported, descriptive, outside the multiplicity family |
 | unit temperature, clipped (registered read-out) | A2 | reported, descriptive, outside the multiplicity family |

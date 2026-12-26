@@ -60,3 +60,22 @@ Stay probability 0, 0.25, 0.5, 0.75 crossed with 3, 4.5 and 9 expected moves ((1
 - At 4.5 and 9 moves the stay probability hardly matters: co-membership at fixed moves varies by at most about 4% in either dataset and with either partner set. At 3 moves with top 50, low stay probabilities score much lower.
 - Kemmeren with every gene as a partner stays at 11.5 to 12.5 in all 11 settings (top 50 at 4.5 or 9 moves: 19.9 to 21.9). Neither laziness nor walk length explains the loss.
 - **Leakage out of the ribosome does not explain it by itself, contrary to the mechanism above.** Kemmeren top 50 at 9 moves leaves 42% outside and scores 21.9; every gene at 3 moves leaves 42 to 45% outside and scores 11.5 to 11.7. In yeast DREAM5 leakage is about 9% for both partner sets. The cause is open; the narrower width and the logarithmic read-out are candidates.
+
+## Width or logarithm? (diagnostic after scoring, yeast only; `analysis/all_partners/ap_ribo_cause.R`; no independent review)
+Partner set crossed with per-gene width (the one giving 10 effective partners over the top 50, or over every gene) and read-out. Kemmeren co-membership:
+
+| Read-out | Top 50, its own width | Top 50, narrower width | Every gene, narrower width | Every gene, top-50 width |
+|---|---|---|---|---|
+| Current (symmetrised log, then row z) | 20.1 | 17.4 | 12.2 | 7.6 |
+| Symmetrised log only | 15.5 | 9.0 | 8.9 | 6.3 |
+| Row z of probabilities (no log) | 10.8 | 6.4 | 6.1 | 3.5 |
+| Symmetrised probabilities (no log) | 12.8 | 7.4 | 7.3 | 5.5 |
+
+- The logarithm is not the cause: the loss is as large without it (12.8 to 7.3).
+- Kemmeren ribosomal genes have very flat scores. With every gene as a partner at the top-50 width, the median ribosomal gene has 4,372 effective partners (typical gene 23). Holding it to 10 narrows the width so far that only 2.1 effective partners remain within its top 50 (typical gene 6.9).
+- In three of the four read-outs the narrower width alone reproduces the whole loss; in the current one it gives about 30% of it (log scale) and the tail the rest.
+- Yeast DREAM5 ribosomal genes are not flat (9.7 and 10.4 for the same two figures), and the loss there is small.
+- Reading: a fixed 10 effective partners suits these genes badly. Kemmeren is one dataset; this is an account of it, not a tested rule.
+
+## Decision by the principal investigator (26 Dec 2026)
+No partner limit and no clipping in the frontier methods. CLR 2007 and the original attention CLR keep their original behaviour. Package 0.2.1: `softmax_cap = NULL`; legacy results frozen in `tests/testthat/test-methods.R`.
