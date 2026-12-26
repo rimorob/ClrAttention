@@ -55,3 +55,8 @@ This is a sensitivity check chosen after seeing scores. It does not change the p
 - Weights of softmax times one minus the local false discovery rate, suggested at design review: not recommended for testing (the related weights alone lost to the local softmax on E. coli, `hc_eig_scoring_plan.md`; it would cut the tail by another route).
 - For the evaluation as a whole: one complex carries a large share of the yeast co-membership measure.
 
+## Does the 50% stay probability cause it? (diagnostic after scoring, yeast only, local width; `analysis/all_partners/ap_stay.R`)
+Stay probability 0, 0.25, 0.5, 0.75 crossed with 3, 4.5 and 9 expected moves ((1 - stay) x steps). Not for choosing a setting; no independent review.
+- At 4.5 and 9 moves the stay probability hardly matters: co-membership at fixed moves varies by at most about 4% in either dataset and with either partner set. At 3 moves with top 50, low stay probabilities score much lower.
+- Kemmeren with every gene as a partner stays at 11.5 to 12.5 in all 11 settings (top 50 at 4.5 or 9 moves: 19.9 to 21.9). Neither laziness nor walk length explains the loss.
+- **Leakage out of the ribosome does not explain it by itself, contrary to the mechanism above.** Kemmeren top 50 at 9 moves leaves 42% outside and scores 21.9; every gene at 3 moves leaves 42 to 45% outside and scores 11.5 to 11.7. In yeast DREAM5 leakage is about 9% for both partner sets. The cause is open; the narrower width and the logarithmic read-out are candidates.
