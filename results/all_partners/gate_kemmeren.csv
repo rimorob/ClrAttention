@@ -1,0 +1,5 @@
+"dataset","arm","metric","recomputed","expected","rel_diff","pass"
+"kemmeren","unit_top50","TF-to-gene",1.69620167392343,1.69620167392343,2.88657986402541e-15,TRUE
+"kemmeren","unit_top50","co-membership",16.0128651852166,16.0128651852166,2.22044604925031e-16,TRUE
+"kemmeren","local_top50","TF-to-gene",1.83216223917943,1.83216223917943,4.44089209850063e-16,TRUE
+"kemmeren","local_top50","co-membership",20.1104697547745,20.1104697547745,2.22044604925031e-15,TRUE

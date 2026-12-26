@@ -1,0 +1,6 @@
+"dataset","arm","share_exact_zero","tf_pairs_zero_both_ways","tf_positives_zero_both_ways"
+"k562","unit_top50",0.00282137189208253,4.38707500210917e-05,0.000228937728937729
+"k562","unit_all",0,0,0
+"k562","unit_all_matched",0,0,0
+"k562","local_top50",0.00282137189208253,4.38707500210917e-05,0.000228937728937729
+"k562","local_all",0,0,0

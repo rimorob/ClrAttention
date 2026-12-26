@@ -1,0 +1,6 @@
+"dataset","arm","share_exact_zero","tf_pairs_zero_both_ways","tf_positives_zero_both_ways"
+"kemmeren","unit_top50",0.00275571405414168,0,0
+"kemmeren","unit_all",0,0,0
+"kemmeren","unit_all_matched",0,0,0
+"kemmeren","local_top50",0.00275571405414168,0,0
+"kemmeren","local_all",0,0,0

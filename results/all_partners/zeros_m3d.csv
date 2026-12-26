@@ -1,0 +1,6 @@
+"dataset","arm","share_exact_zero","tf_pairs_zero_both_ways","tf_positives_zero_both_ways"
+"m3d","unit_top50",0.000698161508028857,0,0
+"m3d","unit_all",0,0,0
+"m3d","unit_all_matched",0,0,0
+"m3d","local_top50",0.000698161508028857,0,0
+"m3d","local_all",0,0,0

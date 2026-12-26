@@ -1,0 +1,5 @@
+"dataset","arm","metric","recomputed","expected","rel_diff","pass"
+"yeast","unit_top50","TF-to-gene",1.40010743471973,1.40010743471973,2.22044604925031e-15,TRUE
+"yeast","unit_top50","co-membership",22.2928497604758,22.2928497604758,1.11022302462516e-15,TRUE
+"yeast","local_top50","TF-to-gene",1.40941417263474,1.40941417263474,3.10862446895044e-15,TRUE
+"yeast","local_top50","co-membership",20.3209873907298,20.3209873907298,2.1094237467878e-15,TRUE

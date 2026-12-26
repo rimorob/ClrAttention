@@ -1,0 +1,5 @@
+"dataset","arm","metric","recomputed","expected","rel_diff","pass"
+"hepg2","unit_top50","TF-to-gene",1.3876282291681,1.3876282291681,2.44249065417534e-15,TRUE
+"hepg2","unit_top50","co-membership",1.13205120101618,1.13205120101618,2.22044604925031e-16,TRUE
+"hepg2","local_top50","TF-to-gene",1.30231154030032,1.30231154030032,2.44249065417534e-15,TRUE
+"hepg2","local_top50","co-membership",1.17290833002069,1.17290833002069,1.77635683940025e-15,TRUE

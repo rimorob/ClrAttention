@@ -1,0 +1,6 @@
+"dataset","arm","share_exact_zero","tf_pairs_zero_both_ways","tf_positives_zero_both_ways"
+"ecomac","unit_top50",0.00095488183337312,0,0
+"ecomac","unit_all",0,0,0
+"ecomac","unit_all_matched",0,0,0
+"ecomac","local_top50",0.00095488183337312,0,0
+"ecomac","local_all",0,0,0

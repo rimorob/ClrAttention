@@ -1,0 +1,8 @@
+"check","max_abs_diff","tol","n_compared","pass"
+"kernel-density CLR: compiled vs line-by-line transcription of clr.m, pair scores",7.99360577730113e-15,1e-08,44850,TRUE
+"smoothed z: compiled vs direct, entries with z > 2",2.12293481904879e-07,0.01,1736,TRUE
+"leave-one-out adaptive z: compiled vs direct, entries with z > 2",6.11072008993574e-07,0.01,1583,TRUE
+"smoothed z: compiled vs direct, all entries of 40 genes",2.30638870224453e-07,0.01,11960,TRUE
+"leave-one-out adaptive z: compiled vs direct, all entries of 40 genes",6.11072008993574e-07,0.01,11960,TRUE
+"empirical z: matrix vs definition on one gene",3.10862446895044e-15,1e-12,299,TRUE
+"normal z: Stouffer of sz_normal_z vs gl_unclipped_clr",1.77635683940025e-15,1e-12,44850,TRUE
