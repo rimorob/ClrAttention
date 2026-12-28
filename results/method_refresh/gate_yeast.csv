@@ -1,0 +1,13 @@
+"dataset","method","metric","recomputed","expected","rel_diff","pass"
+"yeast","unit_all","TF-to-gene",1.24460070347532,1.24460070347532,1.77635683940025e-15,TRUE
+"yeast","unit_all","co-membership",16.850696637209,16.850696637209,2.66453525910038e-15,TRUE
+"yeast","local_all","TF-to-gene",1.36221483424074,1.36221483424074,2.88657986402541e-15,TRUE
+"yeast","local_all","co-membership",18.9861454084282,18.9861454084282,2.22044604925031e-16,TRUE
+"yeast","clr_euclidean","TF-to-gene",1.25529927485893,1.25529927485893,2.66453525910038e-15,TRUE
+"yeast","clr_euclidean","co-membership",17.7824143381598,17.7824143381598,1.33226762955019e-15,TRUE
+"yeast","clr_stouffer_signed","TF-to-gene",1.26703310035289,1.26703310035289,3.77475828372553e-15,TRUE
+"yeast","clr_stouffer_signed","co-membership",18.0949409671225,18.0949409671225,1.11022302462516e-15,TRUE
+"yeast","legacy_unit_clipped","TF-to-gene",1.40476945035854,1.40476945035854,2.44249065417534e-15,TRUE
+"yeast","legacy_unit_clipped","co-membership",22.4165743555575,22.4165743555575,1.55431223447522e-15,TRUE
+"yeast","legacy_local_registered","TF-to-gene",1.43529980052553,1.43529980052553,1.22124532708767e-15,TRUE
+"yeast","legacy_local_registered","co-membership",21.73932600063,21.73932600063,1.77635683940025e-15,TRUE

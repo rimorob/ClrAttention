@@ -1,0 +1,13 @@
+"dataset","method","metric","recomputed","expected","rel_diff","pass"
+"hepg2","unit_all","TF-to-gene",1.389935576717,1.389935576717,3.33066907387547e-15,TRUE
+"hepg2","unit_all","co-membership",1.0895679627501,1.0895679627501,1.22124532708767e-15,TRUE
+"hepg2","local_all","TF-to-gene",1.32480520387682,1.32480520387682,3.77475828372553e-15,TRUE
+"hepg2","local_all","co-membership",1.18738538813038,1.18738538813038,2.66453525910038e-15,TRUE
+"hepg2","clr_euclidean","TF-to-gene",1.24896489440569,1.24896489440569,2.33146835171283e-15,TRUE
+"hepg2","clr_euclidean","co-membership",1.14079166977355,1.14079166977355,4.44089209850063e-16,TRUE
+"hepg2","clr_stouffer_signed","TF-to-gene",1.29265928250593,1.29265928250593,3.33066907387547e-15,TRUE
+"hepg2","clr_stouffer_signed","co-membership",1.15050927601401,1.15050927601401,9.99200722162641e-16,TRUE
+"hepg2","legacy_unit_clipped","TF-to-gene",1.39539940021715,1.39539940021715,2.22044604925031e-15,TRUE
+"hepg2","legacy_unit_clipped","co-membership",1.12910311967991,1.12910311967991,4.32986979603811e-15,TRUE
+"hepg2","legacy_local_registered","TF-to-gene",1.31075041497301,1.31075041497301,2.66453525910038e-15,TRUE
+"hepg2","legacy_local_registered","co-membership",1.14209606581391,1.14209606581391,3.10862446895044e-15,TRUE

@@ -1,0 +1,16 @@
+"dataset","check","abs_diff","tol","pass"
+"m3d","co-membership weights all one",0,1e-09,TRUE
+"m3d","unit_all all-ones weighted AP vs point - TF-to-gene",0,1e-09,TRUE
+"m3d","tail_all all-ones weighted AP vs point - TF-to-gene",0,1e-09,TRUE
+"m3d","local_all all-ones weighted AP vs point - TF-to-gene",0,1e-09,TRUE
+"m3d","clr_euclidean all-ones weighted AP vs point - TF-to-gene",0,1e-09,TRUE
+"m3d","clr_stouffer_signed all-ones weighted AP vs point - TF-to-gene",0,1e-09,TRUE
+"m3d","legacy_unit_clipped all-ones weighted AP vs point - TF-to-gene",0,1e-09,TRUE
+"m3d","legacy_local_registered all-ones weighted AP vs point - TF-to-gene",0,1e-09,TRUE
+"m3d","unit_all all-ones weighted AP vs point - co-membership",0,1e-09,TRUE
+"m3d","tail_all all-ones weighted AP vs point - co-membership",0,1e-09,TRUE
+"m3d","local_all all-ones weighted AP vs point - co-membership",0,1e-09,TRUE
+"m3d","clr_euclidean all-ones weighted AP vs point - co-membership",0,1e-09,TRUE
+"m3d","clr_stouffer_signed all-ones weighted AP vs point - co-membership",0,1e-09,TRUE
+"m3d","legacy_unit_clipped all-ones weighted AP vs point - co-membership",0,1e-09,TRUE
+"m3d","legacy_local_registered all-ones weighted AP vs point - co-membership",0,1e-09,TRUE

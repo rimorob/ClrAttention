@@ -1,0 +1,112 @@
+                             contrast        metric     dataset log_ratio       lo      hi                         verdict
+   tail width vs unit width (decides)             Q mean of six  -0.22462 -0.46058 -0.0758 keep width 1 (tail width worse)
+   tail width vs unit width (decides)             Q         m3d  -0.53673 -1.16087 -0.0975                                
+   tail width vs unit width (decides)             Q      ecomac  -0.40759 -0.97507 -0.0349                                
+   tail width vs unit width (decides)             Q       yeast   0.07065 -0.18363  0.3813                                
+   tail width vs unit width (decides)             Q    kemmeren  -0.28837 -0.98038 -0.0391                                
+   tail width vs unit width (decides)             Q        k562  -0.14377 -0.36272  0.0684                                
+   tail width vs unit width (decides)             Q       hepg2  -0.04191 -0.20156  0.0744                                
+   tail width vs unit width (decides)    TF-to-gene mean of six  -0.17224 -0.34837 -0.0317                                
+   tail width vs unit width (decides)    TF-to-gene         m3d  -0.34131 -0.84514  0.0917                                
+   tail width vs unit width (decides)    TF-to-gene      ecomac  -0.23476 -0.71228  0.1451                                
+   tail width vs unit width (decides)    TF-to-gene       yeast  -0.09306 -0.27595  0.0370                                
+   tail width vs unit width (decides)    TF-to-gene    kemmeren  -0.15134 -0.34605 -0.0200                                
+   tail width vs unit width (decides)    TF-to-gene        k562  -0.14198 -0.36405  0.0412                                
+   tail width vs unit width (decides)    TF-to-gene       hepg2  -0.07101 -0.24763  0.0326                                
+   tail width vs unit width (decides) co-membership mean of six  -0.05238 -0.20834  0.0108                                
+   tail width vs unit width (decides) co-membership         m3d  -0.19542 -0.51442 -0.0847                                
+   tail width vs unit width (decides) co-membership      ecomac  -0.17282 -0.44658 -0.0834                                
+   tail width vs unit width (decides) co-membership       yeast   0.16371 -0.03271  0.4613                                
+   tail width vs unit width (decides) co-membership    kemmeren  -0.13703 -0.80588  0.0739                                
+   tail width vs unit width (decides) co-membership        k562  -0.00179 -0.02206  0.0506                                
+   tail width vs unit width (decides) co-membership       hepg2   0.02910  0.02574  0.0618                                
+            unit_all vs clr_euclidean             Q mean of six   0.18113  0.05483  0.2634                                
+            unit_all vs clr_euclidean             Q         m3d   0.19305  0.01847  0.3112                                
+            unit_all vs clr_euclidean             Q      ecomac   0.32346  0.13021  0.5414                                
+            unit_all vs clr_euclidean             Q       yeast  -0.06238 -0.30272  0.1365                                
+            unit_all vs clr_euclidean             Q    kemmeren   0.36318  0.03386  0.6418                                
+            unit_all vs clr_euclidean             Q        k562   0.20847 -0.05854  0.4398                                
+            unit_all vs clr_euclidean             Q       hepg2   0.06100 -0.15909  0.2240                                
+           local_all vs clr_euclidean             Q mean of six   0.21731  0.12452  0.3032                                
+           local_all vs clr_euclidean             Q         m3d   0.18259 -0.02418  0.3546                                
+           local_all vs clr_euclidean             Q      ecomac   0.26389  0.03447  0.4851                                
+           local_all vs clr_euclidean             Q       yeast   0.14724 -0.02090  0.2759                                
+           local_all vs clr_euclidean             Q    kemmeren   0.34277  0.21588  0.5207                                
+           local_all vs clr_euclidean             Q        k562   0.26837  0.06196  0.4587                                
+           local_all vs clr_euclidean             Q       hepg2   0.09898 -0.05561  0.2764                                
+            tail_all vs clr_euclidean             Q mean of six  -0.04349 -0.31206  0.1350                                
+            tail_all vs clr_euclidean             Q         m3d  -0.34369 -1.04624  0.1406                                
+            tail_all vs clr_euclidean             Q      ecomac  -0.08413 -0.76220  0.3627                                
+            tail_all vs clr_euclidean             Q       yeast   0.00827 -0.22875  0.2167                                
+            tail_all vs clr_euclidean             Q    kemmeren   0.07481 -0.79210  0.4843                                
+            tail_all vs clr_euclidean             Q        k562   0.06471 -0.12056  0.2030                                
+            tail_all vs clr_euclidean             Q       hepg2   0.01909 -0.21573  0.1946                                
+      unit_all vs clr_stouffer_signed             Q mean of six   0.15273  0.02406  0.2318                                
+      unit_all vs clr_stouffer_signed             Q         m3d   0.17353  0.00281  0.2865                                
+      unit_all vs clr_stouffer_signed             Q      ecomac   0.31432  0.12449  0.5278                                
+      unit_all vs clr_stouffer_signed             Q       yeast  -0.08910 -0.35804  0.1089                                
+      unit_all vs clr_stouffer_signed             Q    kemmeren   0.32051 -0.02392  0.6082                                
+      unit_all vs clr_stouffer_signed             Q        k562   0.17897 -0.08852  0.4059                                
+      unit_all vs clr_stouffer_signed             Q       hepg2   0.01813 -0.20661  0.1801                                
+     local_all vs clr_stouffer_signed             Q mean of six   0.18890  0.09440  0.2721                                
+     local_all vs clr_stouffer_signed             Q         m3d   0.16308 -0.04423  0.3333                                
+     local_all vs clr_stouffer_signed             Q      ecomac   0.25475  0.03302  0.4713                                
+     local_all vs clr_stouffer_signed             Q       yeast   0.12051 -0.05651  0.2354                                
+     local_all vs clr_stouffer_signed             Q    kemmeren   0.30010  0.17268  0.4731                                
+     local_all vs clr_stouffer_signed             Q        k562   0.23886  0.01780  0.4150                                
+     local_all vs clr_stouffer_signed             Q       hepg2   0.05611 -0.10583  0.2287                                
+      tail_all vs clr_stouffer_signed             Q mean of six  -0.07189 -0.33885  0.0974                                
+      tail_all vs clr_stouffer_signed             Q         m3d  -0.36320 -1.06278  0.1117                                
+      tail_all vs clr_stouffer_signed             Q      ecomac  -0.09326 -0.76506  0.3509                                
+      tail_all vs clr_stouffer_signed             Q       yeast  -0.01846 -0.24921  0.1746                                
+      tail_all vs clr_stouffer_signed             Q    kemmeren   0.03214 -0.85091  0.4538                                
+      tail_all vs clr_stouffer_signed             Q        k562   0.03520 -0.15851  0.1797                                
+      tail_all vs clr_stouffer_signed             Q       hepg2  -0.02378 -0.26270  0.1431                                
+ clr_stouffer_signed vs clr_euclidean             Q mean of six   0.02840  0.01924  0.0407                                
+ clr_stouffer_signed vs clr_euclidean             Q         m3d   0.01951 -0.00263  0.0481                                
+ clr_stouffer_signed vs clr_euclidean             Q      ecomac   0.00914 -0.01234  0.0330                                
+ clr_stouffer_signed vs clr_euclidean             Q       yeast   0.02673  0.00751  0.0548                                
+ clr_stouffer_signed vs clr_euclidean             Q    kemmeren   0.04267  0.01621  0.0769                                
+ clr_stouffer_signed vs clr_euclidean             Q        k562   0.02950  0.01164  0.0508                                
+ clr_stouffer_signed vs clr_euclidean             Q       hepg2   0.04287  0.02187  0.0668                                
+                local_all vs unit_all             Q mean of six   0.03618 -0.03591  0.1474                                
+                local_all vs unit_all             Q         m3d  -0.01046 -0.13171  0.1574                                
+                local_all vs unit_all             Q      ecomac  -0.05957 -0.25154  0.1929                                
+                local_all vs unit_all             Q       yeast   0.20961 -0.02857  0.4336                                
+                local_all vs unit_all             Q    kemmeren  -0.02040 -0.27753  0.3230                                
+                local_all vs unit_all             Q        k562   0.05989 -0.11005  0.2940                                
+                local_all vs unit_all             Q       hepg2   0.03798 -0.08275  0.2385                                
+  dataset                  method co_membership without_ribosome
+    yeast                unit_all         16.85            9.539
+    yeast                tail_all         19.85            9.630
+    yeast               local_all         18.99           10.103
+    yeast           clr_euclidean         17.78           10.215
+    yeast     clr_stouffer_signed         18.09           10.272
+    yeast     legacy_unit_clipped         22.42           10.760
+    yeast legacy_local_registered         21.74           10.457
+ kemmeren                unit_all         13.75           12.937
+ kemmeren                tail_all         11.99            6.371
+ kemmeren               local_all         12.21           14.985
+ kemmeren           clr_euclidean         10.27           12.723
+ kemmeren     clr_stouffer_signed         10.31           13.149
+ kemmeren     legacy_unit_clipped         16.00           13.798
+ kemmeren legacy_local_registered         17.64           15.273
+  dataset    method width_q10 width_median width_q90 eff_q10 eff_median eff_q90
+      m3d  unit_all     1.000        1.000      1.00    1.94        308    1429
+      m3d  tail_all     0.537        0.897      1.91    3.28        152     723
+      m3d local_all    -1.000       -1.000     -1.00   10.00         10      10
+   ecomac  unit_all     1.000        1.000      1.00    1.34        185    1256
+   ecomac  tail_all     0.582        0.947      2.04    2.66        146     660
+   ecomac local_all    -1.000       -1.000     -1.00   10.00         10      10
+    yeast  unit_all     1.000        1.000      1.00   62.96       1390    2852
+    yeast  tail_all     0.420        0.669      1.16   35.54        192     631
+    yeast local_all    -1.000       -1.000     -1.00   10.00         10      10
+ kemmeren  unit_all     1.000        1.000      1.00    2.84        583    2359
+ kemmeren  tail_all     0.516        0.889      1.88   14.07        252    1328
+ kemmeren local_all    -1.000       -1.000     -1.00   10.00         10      10
+     k562  unit_all     1.000        1.000      1.00   99.44       1565    2581
+     k562  tail_all     0.441        0.624      1.21   68.62        195     584
+     k562 local_all    -1.000       -1.000     -1.00   10.00         10      10
+    hepg2  unit_all     1.000        1.000      1.00  104.52       2021    4130
+    hepg2  tail_all     0.496        0.698      1.19   87.38        287     768
+    hepg2 local_all    -1.000       -1.000     -1.00   10.00         10      10

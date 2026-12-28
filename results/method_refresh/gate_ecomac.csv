@@ -1,0 +1,13 @@
+"dataset","method","metric","recomputed","expected","rel_diff","pass"
+"ecomac","unit_all","TF-to-gene",4.58230024763967,4.58230024763967,9.99200722162641e-16,TRUE
+"ecomac","unit_all","co-membership",1.57471499910046,1.57471499910046,2.44249065417534e-15,TRUE
+"ecomac","local_all","TF-to-gene",4.14025369705857,4.14025369705857,6.66133814775094e-16,TRUE
+"ecomac","local_all","co-membership",1.64205858395552,1.64205858395552,2.22044604925031e-15,TRUE
+"ecomac","clr_euclidean","TF-to-gene",3.75540181199282,3.75540181199282,1.11022302462516e-15,TRUE
+"ecomac","clr_euclidean","co-membership",1.39044426171533,1.39044426171533,3.10862446895044e-15,TRUE
+"ecomac","clr_stouffer_signed","TF-to-gene",3.76016876823436,3.76016876823436,1.11022302462516e-15,TRUE
+"ecomac","clr_stouffer_signed","co-membership",1.4014270124334,1.4014270124334,9.99200722162641e-16,TRUE
+"ecomac","legacy_unit_clipped","TF-to-gene",4.46128983662501,4.46128983662501,7.7715611723761e-16,TRUE
+"ecomac","legacy_unit_clipped","co-membership",1.58739792643134,1.58739792643134,8.88178419700125e-16,TRUE
+"ecomac","legacy_local_registered","TF-to-gene",4.06391995367161,4.06391995367161,6.66133814775094e-16,TRUE
+"ecomac","legacy_local_registered","co-membership",1.71829071404973,1.71829071404973,2.22044604925031e-15,TRUE
