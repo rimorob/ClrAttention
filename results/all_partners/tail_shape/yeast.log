@@ -1,0 +1,11 @@
+== yeast G 5950 N 536 
+k 10 | score tail scale 0.28 / 0.54 / 1.30 | log-strength tail scale (Hill) 0.03 / 0.06 / 0.11 | r2 at k 0.22 / 0.36 / 0.58 
+k 20 | score tail scale 0.33 / 0.57 / 1.25 | log-strength tail scale (Hill) 0.04 / 0.06 / 0.12 | r2 at k 0.20 / 0.34 / 0.56 
+k 50 | score tail scale 0.39 / 0.63 / 1.18 | log-strength tail scale (Hill) 0.06 / 0.08 / 0.14 | r2 at k 0.19 / 0.31 / 0.51 
+k 100 | score tail scale 0.44 / 0.69 / 1.15 | log-strength tail scale (Hill) 0.07 / 0.10 / 0.15 | r2 at k 0.17 / 0.29 / 0.48 
+k 200 | score tail scale 0.48 / 0.74 / 1.18 | log-strength tail scale (Hill) 0.09 / 0.12 / 0.18 | r2 at k 0.16 / 0.26 / 0.43 
+k 400 | score tail scale 0.54 / 0.78 / 1.17 | log-strength tail scale (Hill) 0.11 / 0.15 / 0.22 | r2 at k 0.14 / 0.23 / 0.37 
+slope ratio, ranks 5-45 over 45-400 | score 0.54 / 0.84 / 1.41 | log strength 0.36 / 0.54 / 0.79 
+straightness R2, ranks 5-400 | score 0.97 / 0.99 / 1.00 | log strength 0.94 / 0.97 / 0.99 | log strength straighter in 0.12 of genes
+share of genes whose 400th partner is above the shuffled 99th percentile 0.953 
+two-step pairs: log observed minus log product 0.04 / 0.29 / 0.65 Spearman 0.92 

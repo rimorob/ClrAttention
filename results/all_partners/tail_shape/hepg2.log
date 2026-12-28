@@ -1,0 +1,11 @@
+== hepg2 G 9622 N 739 
+k 10 | score tail scale 0.33 / 0.57 / 1.06 | log-strength tail scale (Hill) 0.05 / 0.08 / 0.12 | r2 at k 0.06 / 0.10 / 0.23 
+k 20 | score tail scale 0.39 / 0.60 / 1.09 | log-strength tail scale (Hill) 0.06 / 0.09 / 0.13 | r2 at k 0.05 / 0.09 / 0.22 
+k 50 | score tail scale 0.45 / 0.65 / 1.15 | log-strength tail scale (Hill) 0.08 / 0.11 / 0.15 | r2 at k 0.05 / 0.08 / 0.19 
+k 100 | score tail scale 0.50 / 0.70 / 1.19 | log-strength tail scale (Hill) 0.09 / 0.13 / 0.18 | r2 at k 0.04 / 0.07 / 0.17 
+k 200 | score tail scale 0.54 / 0.75 / 1.26 | log-strength tail scale (Hill) 0.10 / 0.15 / 0.22 | r2 at k 0.04 / 0.06 / 0.14 
+k 400 | score tail scale 0.58 / 0.80 / 1.31 | log-strength tail scale (Hill) 0.12 / 0.19 / 0.27 | r2 at k 0.04 / 0.06 / 0.11 
+slope ratio, ranks 5-45 over 45-400 | score 0.59 / 0.84 / 1.15 | log strength 0.40 / 0.60 / 0.81 
+straightness R2, ranks 5-400 | score 0.98 / 0.99 / 1.00 | log strength 0.95 / 0.98 / 0.99 | log strength straighter in 0.1 of genes
+share of genes whose 400th partner is above the shuffled 99th percentile 0.998 
+two-step pairs: log observed minus log product 0.32 / 0.83 / 1.53 Spearman 0.89 

@@ -51,3 +51,11 @@ With the top 100 the shuffled values are 0.83 to 1.22, so the number of scores u
 **Fixed settings.** 10 effective partners against width 1, every gene a partner: +0.036 mean log Q (bootstrap standard deviation 0.047; the read-outs differ too). Neither is shown better.
 
 **If a comparison is still wanted:** per-gene tail scale (mean excess over the top sqrt(n) scores) against width 1; every gene, 9 steps, same read-out; mean log Q over the six datasets, paired block bootstrap. Adopt if the lower bound is above -0.10 and the upper bound is not below 0; otherwise keep width 1. The -0.10 margin is the principal investigator's choice. Report co-membership with and without the yeast ribosome.
+
+## Tail shape (28 Dec 2026; expression data only, no truth; not reviewed)
+Question from the principal investigator: how is the number of top scores k set, and is the background really the sum of direct, two-step, three-step and longer paths? Code `analysis/all_partners/ap_tail_shape.R`, logs `results/all_partners/tail_shape/`.
+- **Shape.** From rank 5 to 400 the score tail is close to exponential (median straightness R2 0.99 in every dataset), with no visible break between near and distant partners. The simplest path model (strength multiplies along a path, a fixed number of neighbours per gene) predicts a power law in strength; that fits less well in 74 to 91% of genes.
+- **Dependence on k.** Median tail scale from k = 10 to 400: M3D 0.84 to 0.96, EcoMAC 0.95 to 0.98, Kemmeren 0.82 to 0.88, yeast DREAM5 0.54 to 0.78, K562 0.51 to 0.76, HepG2 0.57 to 0.80.
+- **Paths.** For a gene, its strongest partner and that partner's strongest other partner, the end-to-end strength follows the product of the two steps (Spearman 0.88 to 0.92) and is typically 1.3 to 2.3 times larger. Suggestive only: strongly related genes share partners by arithmetic.
+- **Consequence.** Shuffled data contain no paths, so they are not the relevant background; the near-1 shuffled tail is weak support for width 1.
+- **Efron.** Part 4 of the null-softmax probe fitted a per-gene empirical null for significance (null share 0.90, about 1 effective partner). Its normal centre says nothing about the tail. Its curve-fitting step could give the tail slope without a k; not tried.

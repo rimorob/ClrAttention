@@ -1,0 +1,12 @@
+[11:51:18] k562: 5671 genes x 707 profiles (quick = 0) 
+== k562 G 5671 N 707 
+k 10 | score tail scale 0.29 / 0.51 / 1.02 | log-strength tail scale (Hill) 0.05 / 0.08 / 0.12 | r2 at k 0.06 / 0.12 / 0.25 
+k 20 | score tail scale 0.34 / 0.55 / 1.10 | log-strength tail scale (Hill) 0.06 / 0.09 / 0.13 | r2 at k 0.06 / 0.11 / 0.23 
+k 50 | score tail scale 0.41 / 0.60 / 1.17 | log-strength tail scale (Hill) 0.08 / 0.11 / 0.16 | r2 at k 0.05 / 0.10 / 0.20 
+k 100 | score tail scale 0.46 / 0.64 / 1.21 | log-strength tail scale (Hill) 0.10 / 0.13 / 0.19 | r2 at k 0.05 / 0.09 / 0.18 
+k 200 | score tail scale 0.52 / 0.70 / 1.18 | log-strength tail scale (Hill) 0.12 / 0.16 / 0.22 | r2 at k 0.04 / 0.08 / 0.15 
+k 400 | score tail scale 0.59 / 0.76 / 1.17 | log-strength tail scale (Hill) 0.15 / 0.21 / 0.28 | r2 at k 0.04 / 0.06 / 0.12 
+slope ratio, ranks 5-45 over 45-400 | score 0.58 / 0.80 / 1.14 | log strength 0.39 / 0.54 / 0.75 
+straightness R2, ranks 5-400 | score 0.98 / 0.99 / 1.00 | log strength 0.95 / 0.97 / 0.99 | log strength straighter in 0.09 of genes
+share of genes whose 400th partner is above the shuffled 99th percentile 0.997 
+two-step pairs: log observed minus log product 0.37 / 0.75 / 1.37 Spearman 0.89 

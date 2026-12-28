@@ -1,0 +1,12 @@
+mapping: 0 duplicated symbols in compendium; 2/239 regulator genes unmapped (b2364,b4498); 1000/12050 target rows unmapped
+== ecomac G 4189 N 2198 
+k 10 | score tail scale 0.46 / 0.97 / 3.28 | log-strength tail scale (Hill) 0.05 / 0.09 / 0.20 | r2 at k 0.20 / 0.32 / 0.50 
+k 20 | score tail scale 0.52 / 0.96 / 2.63 | log-strength tail scale (Hill) 0.06 / 0.10 / 0.19 | r2 at k 0.18 / 0.30 / 0.46 
+k 50 | score tail scale 0.57 / 0.95 / 2.17 | log-strength tail scale (Hill) 0.08 / 0.12 / 0.21 | r2 at k 0.16 / 0.26 / 0.41 
+k 100 | score tail scale 0.61 / 0.95 / 1.91 | log-strength tail scale (Hill) 0.10 / 0.14 / 0.24 | r2 at k 0.14 / 0.23 / 0.36 
+k 200 | score tail scale 0.67 / 0.96 / 1.70 | log-strength tail scale (Hill) 0.12 / 0.16 / 0.26 | r2 at k 0.12 / 0.20 / 0.32 
+k 400 | score tail scale 0.73 / 0.98 / 1.48 | log-strength tail scale (Hill) 0.16 / 0.20 / 0.29 | r2 at k 0.10 / 0.17 / 0.27 
+slope ratio, ranks 5-45 over 45-400 | score 0.65 / 0.96 / 1.83 | log strength 0.39 / 0.56 / 0.91 
+straightness R2, ranks 5-400 | score 0.96 / 0.99 / 1.00 | log strength 0.95 / 0.97 / 0.99 | log strength straighter in 0.21 of genes
+share of genes whose 400th partner is above the shuffled 99th percentile 1 
+two-step pairs: log observed minus log product 0.11 / 0.38 / 0.71 Spearman 0.89 
