@@ -6,10 +6,11 @@ eval(parse(text = src[seq_len(cut - 1L)])); stopifnot(O$out == "results/method_r
 stopifnot(HCE$t == GTL$t_fixed, HCE$t == 9L, GL$alpha == 0.5)
 EF <- list(); note <- function(id, A, w) { e <- mr_eff(A); q <- function(v) unname(stats::quantile(v, c(.1, .5, .9))); EF[[id]] <<- data.frame(dataset = ds, method = id, width_q10 = q(w + 0)[1], width_median = q(w)[2], width_q90 = q(w)[3], eff_q10 = q(e)[1], eff_median = q(e)[2], eff_q90 = q(e)[3]) }
 note0 <- note; note <- function(id, A, w) if (anyNA(w)) note0(id, A, -1) else note0(id, A, w)
-mr_methods(M, U, keep, symlog_vec, note); rm(M); invisible(gc(verbose = FALSE))
-## legacy comparators: clipped first score, top 50
+mr_methods(M, U, keep, symlog_vec, note)
+## legacy comparators: clipped first score, top 50, positive partners only (since package 0.2.0 the fit returns signed scores, so the clip is applied here)
+C <- mr_stouffer(pmax(sz_normal_z(M), 0)); rm(M); invisible(gc(verbose = FALSE))
 Tm <- gt_topmat(C); P <- gt_make_P(Tm, 1); rm(Tm); gl_walk(P, 9L, function(t, Pt) keep("legacy_unit_clipped", pd_vecs(gl_zmat(Pt), U)$yes)); rm(P)
-diag(C) <- 0; P <- gl_make_P(C, HCE$keff, HCE$cap); rm(C); gl_walk(P, 9L, function(t, Pt) keep("legacy_local_registered", wl_tca_vec(Pt, U))); rm(P); invisible(gc(verbose = FALSE))
+diag(C) <- 0; A <- gl_finish_A(clr:::.softmax_rows(C, keff = HCE$keff, cap = as.integer(HCE$cap), positive = TRUE)); rm(C); P <- Matrix::Diagonal(G, 1 - GL$alpha) + GL$alpha * Matrix::Matrix(A, sparse = TRUE); rm(A); gl_walk(P, 9L, function(t, Pt) keep("legacy_local_registered", wl_tca_vec(Pt, U))); rm(P); invisible(gc(verbose = FALSE))
 rd <- function(f, d = NULL) { x <- utils::read.csv(f, stringsAsFactors = FALSE); x[x$dataset == ds, ] }
 AP <- rd(sprintf("results/all_partners/scores_%s.csv", ds)); SZ <- rd(sprintf("results/signed_z/scores_%s.csv", ds)); BC <- rd("results/bridging_check/scores.csv")
 gate <- do.call(rbind, Map(function(id, R, a) { s <- R[R$arm == a, ]; stopifnot(nrow(s) == 1L); ex <- c(s$tf_gene_aupr_over_base, s$comembership_aupr_over_base)
