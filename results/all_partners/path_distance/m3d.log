@@ -1,0 +1,8 @@
+mapping: 0 duplicated symbols in compendium; 0/239 regulator genes unmapped; 715/12050 target rows unmapped
+== m3d 
+partner rank 1-5 | log strength minus best two-step 0.35 / 0.69 / 1.18 | share below 0 (a path explains it) 0 
+partner rank 6-20 | log strength minus best two-step 0.27 / 0.56 / 1.00 | share below 0 (a path explains it) 0 
+partner rank 21-50 | log strength minus best two-step 0.23 / 0.49 / 0.92 | share below 0 (a path explains it) 0 
+partner rank 51-200 | log strength minus best two-step 0.18 / 0.42 / 0.83 | share below 0 (a path explains it) 0.01 
+partner rank 201-1000 | log strength minus best two-step -0.01 / 0.30 / 0.69 | share below 0 (a path explains it) 0.11 
+peaks in pooled density above 5% of the highest: 1 

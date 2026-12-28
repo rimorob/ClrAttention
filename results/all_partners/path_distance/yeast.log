@@ -1,0 +1,7 @@
+== yeast 
+partner rank 1-5 | log strength minus best two-step 0.28 / 0.57 / 1.05 | share below 0 (a path explains it) 0 
+partner rank 6-20 | log strength minus best two-step 0.22 / 0.47 / 0.92 | share below 0 (a path explains it) 0 
+partner rank 21-50 | log strength minus best two-step 0.18 / 0.44 / 0.87 | share below 0 (a path explains it) 0 
+partner rank 51-200 | log strength minus best two-step 0.12 / 0.38 / 0.80 | share below 0 (a path explains it) 0.02 
+partner rank 201-1000 | log strength minus best two-step -0.02 / 0.28 / 0.71 | share below 0 (a path explains it) 0.12 
+peaks in pooled density above 5% of the highest: 1 
