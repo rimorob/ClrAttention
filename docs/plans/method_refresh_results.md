@@ -1,6 +1,6 @@
 # Final method numbers: results (28 Dec 2026)
 
-Plan and rule: `method_refresh_plan.md` (committed before any score). Exploratory; six datasets used before. Independently reviewed 28 Dec (all contrasts, intervals and power reproduced from the stored bootstraps and subsets). Power against CLR 2007 done; against signed Stouffer CLR running. Tables: `results/method_refresh/`. All reproduction gates pass (relative difference below 1e-14). A first run failed the gate for the two legacy comparators (clip not applied in my script); corrected and rerun in full before any contrast was read.
+Plan and rule: `method_refresh_plan.md` (committed before any score). Exploratory; six datasets used before. Independently reviewed 28 Dec (all contrasts, intervals and power reproduced from the stored bootstraps and subsets). Power done against both comparisons; the signed Stouffer CLR run finished after the review and was not reviewed. Tables: `results/method_refresh/`. All reproduction gates pass (relative difference below 1e-14). A first run failed the gate for the two legacy comparators (clip not applied in my script); corrected and rerun in full before any contrast was read.
 
 ## Data-derived (tail) width: verdict by the pre-set rule: keep width 1 (worse under the pre-set interval rule)
 Mean log Q ratio against width 1: -0.225 [-0.461, -0.076], about 20% lower. Lower on five of six datasets (interval below 0 on M3D, EcoMAC, Kemmeren); yeast DREAM5 +0.071 [-0.184, +0.381]. Transcription-factor targets -0.172 [-0.348, -0.032]; co-membership -0.052 [-0.208, +0.011]. No further width variant will be tried. The decision to keep width 1 is robust; the label "worse" is less so (a reflected clustered interval is [-0.373, +0.011], reviewer).
@@ -38,7 +38,10 @@ Pass probability if B. subtilis behaved like each dataset (previous methods and 
 
 Mean of four: at least one passes 0.35 (0.40), both pass 0.08 (0.23); inconclusive about 0.7 for each method. Unit width fell because its effect shrank on yeast and, on E. coli, through smaller effects and larger variance; the change of comparison did not cause it. The four datasets are two organisms; resampling the 10 subsets alone moves power over 0.10 to 0.22 (unit) and 0.20 to 0.39 (local) (reviewer).
 
+Against signed Stouffer CLR (secondary comparison), same setting, mean of the four: unit width 0.15, local width 0.23, at least one 0.31, both 0.06; K562 and HepG2 mean 0.04 and 0.02.
+
 ## Power for the wider held-out set
+Organism group of three, growth/deletion-size effects, estimated spread between datasets: at least one method passes 0.72 against CLR 2007 and 0.65 against signed Stouffer CLR; both pass 0.50 and 0.41.
 Tables: `results/method_refresh/power/clr_euclidean/results/battery_power/`. They are optimistic: the estimated spread between datasets fell to 0.025 (it was 0.060 and 0.087), with a wide interval. At the old spread, organism group, power is 0.51 (unit) and 0.47 (local) (reviewer).
 
 ## Reviewer's recommendations (proposals; the principal investigator decides)
