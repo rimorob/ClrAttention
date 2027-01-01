@@ -1,5 +1,7 @@
 # Pre-registration for the held-out B. subtilis test: DRAFT (not frozen)
 
+**SUPERSEDED on 1 January 2027 by `heldout_plan_DRAFT.md`, which merges the two held-out tests. Kept as history; nothing here will be frozen.**
+
 Status: DRAFT. Not frozen. Nothing here is binding until the PI has decided the items in section 13 and the freeze entry (section 4, 12) has been completed and committed before any B. subtilis data are opened. Power numbers come from `docs/plans/bsub_power_audit_addendum.md` (which supersedes the power section of `docs/plans/bsub_power_audit.md`); fixed arms and noise levels come from `docs/plans/bridging_check_plan.md` and `results/bridging_check/`.
 
 

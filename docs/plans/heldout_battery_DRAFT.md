@@ -1,5 +1,7 @@
 # Held-out battery: pre-registration DRAFT (not frozen) and per-dataset feasibility
 
+**SUPERSEDED on 1 January 2027 by `heldout_plan_DRAFT.md`, which merges the two held-out tests. Kept as history; nothing here will be frozen.**
+
 Status: DRAFT. Nothing here binds until the PI has decided the items in section 9 and the freeze entry (section 8) is committed before any arm is scored on any dataset below. No arm output has been computed on any dataset in this document. For counting and identifier checks only, the new-organism truth tables were read (M. tuberculosis, P. aeruginosa, Arabidopsis; section 2). B. subtilis stays SEALED. None of its files were opened. Its two extra expression sets (PY79, GSE67023; the 782-sample RNA-seq set) use the same sealed truth. They are therefore replications of the B. subtilis test, not part of this battery.
 
 Sources: the arms, metric and bootstrap come from `docs/plans/bridging_check_plan.md`. The noise levels come from `results/bridging_check/` (mdd.csv, tests.csv, margin.csv). The decision structure follows `docs/plans/bsub_preregistration_DRAFT.md`. Candidates come from `docs/plans/heldout_dataset_survey.md` and `docs/plans/heldout_mammalian_pseudobulk_survey.md`.
