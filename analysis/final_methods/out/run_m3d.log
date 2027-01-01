@@ -1,0 +1,8 @@
+[13:44:07] m3d: 4297 genes, mode full; TF-to-gene 391035 pairs, 3971 positive, 199 regulator blocks; co-membership 1762067 pairs, 166112 positive, 155 groups 
+[13:44:27] fit done (peak RSS 2.2 GB); mutual information symmetric: TRUE 
+[13:45:59] M3D: 4297 genes; unit width 8 s, local width 75 s; process peak RSS so far 3.25 GB 
+[13:46:00] M3D gate: max relative difference 2.66e-15; PASSED; total 136 s, peak RSS 3.25 GB 
+[13:50:22] m3d: 4297 genes, mode full; TF-to-gene 391035 pairs, 3971 positive, 199 regulator blocks; co-membership 1762067 pairs, 166112 positive, 155 groups 
+[13:50:41] fit done (peak RSS 2.1 GB); mutual information symmetric: TRUE 
+[13:52:03] M3D: 4297 genes; unit width 6 s, local width 73 s; process peak RSS so far 2.47 GB 
+[13:52:03] M3D gate: max relative difference 2.66e-15; PASSED; total 125 s, peak RSS 2.47 GB 

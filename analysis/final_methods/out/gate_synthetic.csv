@@ -1,0 +1,3 @@
+"method","max_abs_diff_packed","max_abs_diff_lower_triangle","asymmetry","max_abs_diagonal","dimnames_kept","score_range","pass"
+"unit_all",8.88178419700125e-15,8.88178419700125e-15,0,0,TRUE,11.0053593684067,TRUE
+"local_all",1.02140518265514e-14,1.02140518265514e-14,0,0,TRUE,8.94366610028653,TRUE

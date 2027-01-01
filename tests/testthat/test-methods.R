@@ -22,11 +22,23 @@ fit <- function(X, combine, clip = FALSE, attention = FALSE, cap = 50L) {
   } else out$result <- out$score
   out
 }
+# the two final methods (R/final_methods.R): operator = their attention matrix,
+# walk = its 9-step lazy walk, result = the package function applied to the score
+final <- function(X, local) {
+  f <- fit(X, "stouffer")
+  out <- list(score = f$score)
+  out$operator <- clr:::.fm_attention(f$score, local, 10, lazy = FALSE)
+  out$walk <- walk9(out$operator)
+  out$result <- if (local) attention_local_width(f$score) else attention_unit_width(f$score)
+  out
+}
 methods <- list(
   "CLR 2007" = function(X) fit(X, "euclidean"),
   "aCLR" = function(X) fit(X, "stouffer", clip = TRUE, attention = TRUE),
   "frontier, every gene a partner" = function(X)
-    fit(X, "stouffer", attention = TRUE, cap = NULL))
+    fit(X, "stouffer", attention = TRUE, cap = NULL),
+  "final, unit attention width" = function(X) final(X, FALSE),
+  "final, local attention width" = function(X) final(X, TRUE))
 runs <- lapply(methods, function(m) m(ref$X))
 
 test_that("legacy methods are unchanged", {
@@ -59,9 +71,9 @@ for (m in setdiff(names(methods), "CLR 2007")) {
     }
     expect_true(all(diag(r$operator) == 0))
     eff <- apply(r$operator, 1, function(w) { w <- w[w > 0]; exp(-sum(w * log(w))) })
-    # a gene with 10 candidates or fewer uses them all equally
+    # a gene with 10 candidates or fewer uses them all equally (not with a fixed width)
     want <- pmin(10, rowSums(r$operator > 0))
-    expect_lt(maxdiff(eff, want), 1e-6)
+    if (m != "final, unit attention width") expect_lt(maxdiff(eff, want), 1e-6)
   })
 }
 
@@ -69,6 +81,7 @@ test_that("the partner limit and clipping apply to aCLR only", {
   n <- function(r) rowSums(r$operator > 0)
   expect_true(all(n(runs[["aCLR"]]) <= 50))
   expect_true(all(n(runs[[3]]) == nrow(ref$X) - 1))
+  for (m in grep("^final", names(runs))) expect_true(all(n(runs[[m]]) == nrow(ref$X) - 1))
   expect_true(all(runs[["aCLR"]]$score >= 0))
   expect_true(any(runs[[3]]$score < 0))
 })

@@ -1,0 +1,9 @@
+"file","method","metric","package","expected","rel_diff","pass"
+"results/all_partners/scores_m3d.csv","unit_all","TF-to-gene",4.98103430043597,4.98103430043597,4.44089209850063e-16,TRUE
+"results/all_partners/scores_m3d.csv","unit_all","co-membership",1.65964809202371,1.65964809202371,2.66453525910038e-15,TRUE
+"results/all_partners/scores_m3d.csv","local_all","TF-to-gene",4.7887593332492,4.7887593332492,6.66133814775094e-16,TRUE
+"results/all_partners/scores_m3d.csv","local_all","co-membership",1.70832713446472,1.70832713446472,2.22044604925031e-16,TRUE
+"results/method_refresh/scores_m3d.csv","unit_all","TF-to-gene",4.98103430043597,4.98103430043597,4.44089209850063e-16,TRUE
+"results/method_refresh/scores_m3d.csv","unit_all","co-membership",1.65964809202371,1.65964809202371,2.66453525910038e-15,TRUE
+"results/method_refresh/scores_m3d.csv","local_all","TF-to-gene",4.7887593332492,4.7887593332492,6.66133814775094e-16,TRUE
+"results/method_refresh/scores_m3d.csv","local_all","co-membership",1.70832713446472,1.70832713446472,2.22044604925031e-16,TRUE

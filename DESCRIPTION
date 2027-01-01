@@ -1,6 +1,6 @@
 Package: clr
 Title: Context Likelihood of Relatedness as Iterative Attention
-Version: 0.2.1
+Version: 0.3.0
 Authors@R: person(given = "Boris", family = "Hayete",
     email = "rimorob@users.noreply.github.com", role = c("aut", "cre"),
     comment = "Email is a placeholder GitHub noreply address")
@@ -25,6 +25,7 @@ Imports:
 LinkingTo:
     Rcpp
 Suggests:
+    RhpcBLASctl,
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
 SystemRequirements: C++17

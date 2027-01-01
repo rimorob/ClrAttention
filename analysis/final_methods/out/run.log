@@ -1,0 +1,2 @@
+[13:49:50] clr 0.3.0; OpenBLAS threads 8 
+[13:49:58] synthetic gate (300 genes): max abs difference 1.02e-14; PASSED 
