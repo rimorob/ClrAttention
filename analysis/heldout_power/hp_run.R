@@ -14,7 +14,7 @@ proxy <- function(d, n, N, infl) {            # mean log Q and covariance of the
   e <- apply(mu, 2, function(y) approx(x, y, log(n), rule = 2)$y)
   f <- ok[1 / (1 - ok / full[[d]]) <= 4]; s <- f[which.min(abs(log(f / n)))]; P <- cov(reps(d, s)) / (1 - s / full[[d]]); if (d %in% growth) P <- P * (s / n)^SLOPE
   S <- boot[[d]]$S / N * infl^2; dimnames(S) <- dimnames(P); list(mu = e, S = P + S) }
-org <- data.frame(name = c("M. tuberculosis", "P. aeruginosa", "Arabidopsis", "B. subtilis"), n = c(647, 1051, 915, 104), N = c(194, 170, 132, 100), infl = c(1.12, 1.12, 1, 1.12))  # Arabidopsis N = its regulator clusters
+org <- data.frame(name = c("M. tuberculosis", "P. aeruginosa", "Arabidopsis", "B. subtilis"), n = c(647, 1051, 915, 104), N = c(178, 95, 132, 100), infl = c(1, 1, 1, 1.12))  # N = regulator clusters counted from the truth labels (heldout_cluster_counts.md); B. subtilis assumed, with the development overlap ratio
 bp <- readLines("analysis/battery_power/bpw_sim.R"); i <- grep("^reml_vec <- ", bp); j <- grep("^pool <- ", bp); eval(parse(text = bp[i:(j + 6)]))   # pooling functions, unchanged
 holmM <- function(P) { k <- ncol(P); o <- t(apply(P, 1, order)); A <- P; cm <- rep(0, nrow(P)); for (r in 1:k) { ix <- cbind(seq_len(nrow(P)), o[, r]); cm <- pmax(cm, pmin(1, (k - r + 1) * P[ix])); A[ix] <- cm }; A }
 ctr <- function(a, b) { v <- setNames(rep(0, 5), names(m5)); v[a] <- 1; v[b] <- -1; v }

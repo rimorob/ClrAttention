@@ -33,8 +33,8 @@ where A_TF is the average precision for regulator-to-gene pairs, A_co the averag
 
 | Organism | Expression | Profiles | Truth | Regulators | Status |
 |---|---|---|---|---|---|
-| *M. tuberculosis* | All public H37Rv RNA-seq (Yoo et al. 2022), log2(TPM + 1) | 647 | Two truths, counted once: binding (Minch et al. 2015) and overexpression response (Rustad et al. 2014) | 137 and 179; 194 in either | Regulator counts verified; clusters not yet counted, so inclusion is pending |
-| *P. aeruginosa* PAO1 | eADAGE Affymetrix compendium, RMA log2 | 1,051 | Binding (Huang et al. 2026; GSE241603, GSE271817), peak summit -150 to +70 from the start codon | 170 | Regulator count verified; clusters not yet counted, so inclusion is pending |
+| *M. tuberculosis* | All public H37Rv RNA-seq (Yoo et al. 2022), log2(TPM + 1) | 647 | Two truths, counted once: binding (Minch et al. 2015) and overexpression response (Rustad et al. 2014) | 137 and 179; 194 in either; 178 clusters | Passes the inclusion rule |
+| *P. aeruginosa* PAO1 | eADAGE Affymetrix compendium, RMA log2 | 1,051 | Binding (Huang et al. 2026; GSE241603, GSE271817), peak summit -150 to +70 from the start codon | 170; 95 clusters | Passes the inclusion rule; regulators overlap heavily |
 | *Arabidopsis* | AtGenExpress ATH1, 31 series, RMA | 915 | In vitro binding (O'Malley et al. 2016): top 1,000 peaks per factor, gene start 0 to 1,000 base pairs downstream | 345; 132 clusters | Passes the inclusion rule under this truth rule |
 | *B. subtilis* | Nicolas et al. 2012 tiling arrays, GSE27219 | 269 arrays, 104 conditions | SubtiWiki regulons, release to be fixed | Unknown until release; about 100 assumed | **Sealed** |
 
@@ -115,16 +115,16 @@ A data problem or software bug found after the first freeze is logged, with time
 
 ## 10. Power (from the six earlier datasets only)
 
-Code `analysis/heldout_power/hp_run.R`; tables `results/heldout_power/`. Each organism gets both noise sources at its own number of profiles and regulators. *B. subtilis* is set at 104 profiles and 100 regulators, and Arabidopsis at 132 regulators (its clusters). 20,000 simulated studies per row.
+Code `analysis/heldout_power/hp_run.R`; tables `results/heldout_power/`. Each organism gets both noise sources at its own number of profiles and regulators. *B. subtilis* is set at 104 profiles and 100 regulators, and the other three at their counted regulator clusters: 178 for *M. tuberculosis*, 95 for *P. aeruginosa* and 132 for Arabidopsis. 20,000 simulated studies per row.
 
 | If the new organisms behave like | Unit width beats CLR 2007 | Local width beats CLR 2007 | At least one does | At least one, without *B. subtilis* |
 |---|---|---|---|---|
-| a random mix of our yeast and *E. coli* data | 0.37 | 0.61 | **0.65** | 0.47 |
-| *E. coli* | 0.72 | 0.61 | 0.76 | 0.57 |
+| a random mix of our yeast and *E. coli* data | 0.37 | 0.60 | **0.63** | 0.46 |
+| *E. coli* | 0.70 | 0.59 | 0.75 | 0.55 |
 | yeast | 0.15 | 0.64 | 0.64 | 0.43 |
-| human perturbation data | 0.12 | 0.23 | 0.26 | 0.28 |
-| the average of yeast and *E. coli*, spread between organisms 0.06 and 0.09 | 0.47 | 0.60 | 0.66 | 0.51 |
-| the same, with twice that spread | 0.34 | 0.38 | 0.46 | 0.35 |
+| human perturbation data | 0.12 | 0.22 | 0.25 | 0.27 |
+| the average of yeast and *E. coli*, spread between organisms 0.06 and 0.09 | 0.45 | 0.59 | 0.65 | 0.50 |
+| the same, with twice that spread | 0.33 | 0.38 | 0.45 | 0.35 |
 | no true difference | 0.03 | 0.03 | 0.05 | 0.05 |
 
 Spread is the standard deviation between organisms of the log ratio, for unit and local width.
@@ -133,10 +133,10 @@ A method passes exactly when it beats CLR 2007, so the two middle columns are al
 
 - **The *E. coli* row is the closest match to the plan,** because its truth is built the same way. Yeast co-membership used protein complexes, not regulons.
 - **Otherwise the likeliest result for a method is inconclusive.** A fail is rare: 3% with no true difference, and 1% or less in the other rows.
-- **All four organisms matter.** In the first row, losing any one of them lowers "at least one" from 0.65 to between 0.44 and 0.47. Only on human-like data does *B. subtilis* add nothing.
-- **Limits.** Effects are borrowed from three organisms used in development. *P. aeruginosa* and *M. tuberculosis* are assumed to have modest overlap between regulators; heavier overlap lowers power. This is the main unknown.
+- **All four organisms matter.** In the first row, losing any one of them lowers "at least one" from 0.63 to between 0.42 and 0.46. Only on human-like data does *B. subtilis* add nothing.
+- **Limits.** Effects are borrowed from three organisms used in development. The number of *B. subtilis* regulators is assumed. At a looser overlap cut (Jaccard 0.10) *P. aeruginosa* would have only 35 clusters, so its regulator noise may be larger than assumed here; the bootstrap will measure it.
 
-These figures replace every earlier power figure for the held-out tests. An earlier quick estimate for four organisms gave 0.88, 0.78 and 0.56 as the assumed spread grew. At the middle spread the figure here is 0.66, mainly because overlap between regulators is now counted.
+These figures replace every earlier power figure for the held-out tests. An earlier quick estimate for four organisms gave 0.88, 0.78 and 0.56 as the assumed spread grew. At the middle spread the figure here is 0.65, mainly because overlap between regulators is now counted.
 
 ## 11. Disclosures (printed with the result)
 
@@ -172,7 +172,7 @@ These figures replace every earlier power figure for the held-out tests. An earl
 8. **Inclusion thresholds** in section 4, with the floor of 50 read on clusters.
 9. ***P. aeruginosa* truth:** union of the two series, window -150 to +70; a target in both series as a sensitivity analysis.
 10. **Arabidopsis truth rule** as in section 3, one native-DNA experiment per factor where available; top 500 peaks with the nearest gene as a sensitivity analysis.
-11. **Half-samples:** 20 per organism, not 100. Power is the same (0.64 against 0.65), and 100 would be very slow for Arabidopsis.
+11. **Half-samples:** 20 per organism, not 100. Power is the same with 20 as with 100, and 100 would be very slow for Arabidopsis.
 12. **Human and mouse group:** estimates only, on its own timetable.
 
 ## 13. Where the two drafts differed
@@ -195,6 +195,6 @@ These figures replace every earlier power figure for the held-out tests. An earl
 
 - *B. subtilis*, from public descriptions only: whether GSE27219 has a gene-level table, and how SubtiWiki records the evidence for each edge.
 - *P. aeruginosa*: which rule reproduces the paper's 81,009 peaks.
-- *M. tuberculosis* and *P. aeruginosa*: regulator clusters, which also decide inclusion (from the truth files alone), then rerun section 10 with it.
+- Done 1 January 2027: regulator clusters for *M. tuberculosis* and *P. aeruginosa* (`heldout_cluster_counts.md`). *P. aeruginosa* gives 39,347 regulator-to-gene pairs against 39,818 in the earlier count (1.2% fewer, probably retired gene identifiers); the annotation now on file is the one to freeze. The earlier figure of 140 regulators with targets in both series was wrong; it is 116.
 - Memory and time for Arabidopsis, from a test run with no truth loaded.
 - Human and mouse group: the unverified counts listed in `heldout_battery_DRAFT.md`, section 9.
