@@ -1,6 +1,6 @@
 # Held-out test on four organisms: pre-registration DRAFT (not frozen)
 
-**Status.** Draft of 1 January 2027. It replaces `bsub_preregistration_DRAFT.md` and `heldout_battery_DRAFT.md`, which are kept as history. The principal investigator decided on 1 January 2027 to treat the two held-out tests as one. Nothing binds until the decisions in section 12 are made and the freeze entry (section 9) is committed. **B. subtilis stays sealed until the principal investigator releases it.** No method has been scored on any dataset below, and no *B. subtilis* expression, regulon or operon file has been opened. The truth files of the other three organisms were opened for counting only. Independently reviewed 1 January 2027; the reviewer's fixes are included.
+**Status.** Draft of 1 January 2027. It replaces `bsub_preregistration_DRAFT.md` and `heldout_battery_DRAFT.md`, which are kept as history. The principal investigator decided on 1 January 2027 to treat the two held-out tests as one. The decisions in section 12 were made on 1 January 2027. Nothing binds until the freeze entry (section 9) is committed. **B. subtilis stays sealed until the principal investigator releases it.** No method has been scored on any dataset below, and no *B. subtilis* expression, regulon or operon file has been opened. The truth files of the other three organisms were opened for counting only. Independently reviewed 1 January 2027; the reviewer's fixes are included.
 
 ## 1. Question and claim
 
@@ -81,6 +81,7 @@ Printed beside the result, with no effect on the outcome:
 - each primary against the two legacy versions, pooled, with intervals;
 - any organism in which CLR 2007 is significantly better (combined variance, Holm over the organisms);
 - unit against local width, and each primary against signed Stouffer CLR;
+- a scree plot of the methods: pooled log ratio to CLR 2007 with its 95% interval, in rank order, with the test statistic t under each method and one dot per organism (`analysis/heldout_power/scree_plot.R`, fixed now; the version for the development datasets is `docs/figures/scree_methods_development.png`);
 - each factor of Q, the spread between organisms, the prediction interval for a new organism, the equal-weight average, and the pooled result with each organism left out in turn.
 
 ## 7. Outcomes, per primary method
@@ -107,6 +108,8 @@ CD4 T-cell Perturb-seq, GEUVADIS lymphoblastoid cells and mouse embryonic stem c
 4. **Counts only.** A script applies the frozen rules to *B. subtilis* and writes the number of regulators, clusters, groups and the inclusion verdict. It computes no score.
 5. **Second freeze.** The counts and the verdict are committed. Between the freezes, only loader faults that stop a file being read may be fixed, and each is logged. After the second freeze no included organism may be withdrawn.
 6. **Score all included organisms once.** Scores are written to files that nobody opens until every organism has finished. All are then read together, so no organism's result can affect another's handling. Completion is checked by file presence and row counts only. If a run cannot finish, that organism is reported as not completed and the rules for the remaining number apply.
+
+7. **Update the truth inventory.** `docs/truth_inventory.md` is brought up to date and summarised with the result: which truths are now used, which are still unused, and what each is kept for.
 
 A data problem or software bug found after the first freeze is logged, with time and reason, before the affected result is seen. A fix that changes any score is applied to every method and every organism.
 
@@ -157,20 +160,20 @@ These figures replace every earlier power figure for the held-out tests. An earl
 - Comparisons with the legacy versions are reported and do not affect the outcome.
 - *B. subtilis* stays in with a note unless the vast majority of its links rest on its own arrays.
 
-**Open, each with a recommendation already written into the text**
+**Accepted as recommended by the principal investigator on 1 January 2027**
 
-1. **Overlap limit for *B. subtilis*:** 80% of links, counted as links and not as arrays. *Recommended reading of "vast majority".*
-2. **Expression set for *B. subtilis*:** GSE27219; the PY79 arrays and the RNA-seq compendium kept for later replication. *Recommended.*
-3. **SubtiWiki release:** the latest at the first freeze, downloaded by script after release, with its file hash recorded. *Recommended.*
-4. **Sigma factors and regulatory RNAs:** left out of the main analysis. *Recommended*, and it also removes the main route for overlap with the arrays.
-5. **Operon table:** SubtiWiki operons, sealed with the truth. *Recommended.*
-6. **Array-to-gene mapping:** the depositors' gene-level table if there is one; otherwise a rule written before release. *Recommended.*
-7. **Replicates:** as published for all four, averaging as a sensitivity analysis. *Recommended.* Power is about the same either way.
-8. **Inclusion thresholds** in section 4, with the floor of 50 read on clusters. *Recommended.*
-9. ***P. aeruginosa* truth:** union of the two series, window -150 to +70; a target in both series as a sensitivity analysis. *Recommended.*
-10. **Arabidopsis truth rule** as in section 3, one native-DNA experiment per factor where available; top 500 peaks with the nearest gene as a sensitivity analysis. *Recommended.*
-11. **Half-samples:** 20 per organism, not 100. *Recommended.* Power is the same (0.64 against 0.65), and 100 would be very slow for Arabidopsis.
-12. **Human and mouse group:** estimates only, on its own timetable. *Recommended.*
+1. **Overlap limit for *B. subtilis*:** 80% of links, counted as links and not as arrays.
+2. **Expression set for *B. subtilis*:** GSE27219; the PY79 arrays and the RNA-seq compendium kept for later replication.
+3. **SubtiWiki release:** the latest at the first freeze, downloaded by script after release, with its file hash recorded.
+4. **Sigma factors and regulatory RNAs:** left out of the main analysis. This also removes the main route for overlap with the arrays.
+5. **Operon table:** SubtiWiki operons, sealed with the truth.
+6. **Array-to-gene mapping:** the depositors' gene-level table if there is one; otherwise a rule written before release.
+7. **Replicates:** as published for all four, averaging as a sensitivity analysis. Power is about the same either way.
+8. **Inclusion thresholds** in section 4, with the floor of 50 read on clusters.
+9. ***P. aeruginosa* truth:** union of the two series, window -150 to +70; a target in both series as a sensitivity analysis.
+10. **Arabidopsis truth rule** as in section 3, one native-DNA experiment per factor where available; top 500 peaks with the nearest gene as a sensitivity analysis.
+11. **Half-samples:** 20 per organism, not 100. Power is the same (0.64 against 0.65), and 100 would be very slow for Arabidopsis.
+12. **Human and mouse group:** estimates only, on its own timetable.
 
 ## 13. Where the two drafts differed
 
