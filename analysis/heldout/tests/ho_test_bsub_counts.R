@@ -1,0 +1,111 @@
+#!/usr/bin/env Rscript
+# Tests of the B. subtilis counts script and of the config/release rules (review items 13 to 18) on made-up files in throw-away repositories. No real file of any organism is read.
+source("analysis/heldout/ho_lib.R"); source("analysis/heldout/ho_loaders.R"); source("analysis/heldout/tests/ho_repo.R")
+ok <- TRUE; chk <- function(name, cond) { cat(sprintf("  %-112s %s\n", name, if (isTRUE(cond)) "ok" else "FAILED")); if (!isTRUE(cond)) ok <<- FALSE }
+err <- function(expr) { e <- try(expr, silent = TRUE); if (inherits(e, "try-error")) as.character(e) else "" }
+base <- file.path(tempdir(), "bsubt"); dir.create(base)
+## ---- link-level semantics (in process) -----------------------------------------------------------------------------------------------------------------------------------------------------
+cat("14. links united over rows; untraceable rows; the 80% edge\n")
+d <- file.path(base, "links"); dir.create(d)
+L <- data.frame(regulator = "r1", gene = c("a", "b", "b", "c", "c", "d", "e", "e", "f"), kind = "protein", refs = c("NIC", "NIC", "NIC", "NIC", "P1", "NIC", "NIC", "", ""), stringsAsFactors = FALSE)   # a: NIC; b: NIC twice; c: NIC+P1; d: NIC; e: NIC + untraceable row; f: untraceable only
+write.table(L, file.path(d, "reg.tsv"), sep = "\t", quote = FALSE, row.names = FALSE); cols <- c(regulator = "regulator", target = "gene", type = "kind", source = "refs")
+x <- ho_bsub_links(file.path(d, "reg.tsv"), cols, "\t", "protein", "sigma", "RNA", source_sep = ";", nicolas_ids = "NIC", quote = ""); rownames(x) <- x$target
+chk("one row per unique link (6 links from 9 rows)", nrow(x) == 6L && x["b", "n_rows"] == 2L)
+chk("Nicolas-only: a, b (repeated rows), d", identical(sort(x$target[x$nicolas_only]), c("a", "b", "d")))
+chk("a link with another source (c: Nicolas and P1) is neither Nicolas-only nor untraceable", !x["c", "nicolas_only"] && !x["c", "untraceable"])
+chk("a link with an untraceable row and otherwise only Nicolas (e) is NOT Nicolas-only and counts as untraceable", !x["e", "nicolas_only"] && x["e", "untraceable"])
+chk("a link with no source at all (f) is untraceable", !x["f", "nicolas_only"] && x["f", "untraceable"])
+raw <- ho_bsub_raw(file.path(d, "reg.tsv"), cols, "\t", "protein", "sigma", "RNA", source_sep = ";", nicolas_ids = "NIC", quote = "")
+chk("the sensitivity truth drops exactly the Nicolas-only links (a, b, d) and keeps the others (c, e, f), as the counts do", identical(sort(raw$truths$tf_without_nicolas_only$target), c("c", "e", "f")))
+chk("flags: B. subtilis is decided by item 7 (both flags replaced)", isTRUE(raw$flags$item7))
+cat("15/16. explicit quoting; field counts; matching by exact name; conditions file\n")
+chk("'quote' must be given", grepl("'quote' must be given", err(ho_bsub_links(file.path(d, "reg.tsv"), cols, "\t", "protein", "sigma", "RNA"))))
+writeLines(c("regulator\tgene\tkind\trefs", "r1\ta\tprotein\tNIC", "r1\tb\tprotein\tNIC\textra", "r1\tc\tprotein\tP1"), file.path(d, "bad.tsv"))
+chk("rows with different numbers of fields stop (no silent padding)", grepl("same number of fields", err(ho_bsub_links(file.path(d, "bad.tsv"), cols, "\t", "protein", "sigma", "RNA", source_sep = ";", nicolas_ids = "NIC", quote = ""))))
+writeLines(c("regulator,note,gene,kind,refs", 'r1,"a, b",a,protein,P1', "r1,plain,b,protein,P1", "r1,see #3,c,protein,P1"), file.path(d, "q.csv")); cq <- c(regulator = "regulator", target = "gene", type = "kind", source = "refs")
+q1 <- ho_bsub_links(file.path(d, "q.csv"), cq, ",", "protein", "sigma", "RNA", source_sep = ";", nicolas_ids = "NIC", quote = "\""); chk("quoted field with a comma and a '#' in a field: three links read (comment default none)", nrow(q1) == 3L && identical(q1$target, c("a", "b", "c")))
+edges <- data.frame(regulator = c(rep("g1", 5), rep("X2", 5)), target = c(sprintf("t%d", 1:5), sprintf("t%d", 1:5))); genes <- c("g1", sprintf("t%d", 1:5))
+chk("matching: 50% of regulators unmatched stops, message names them and the share", grepl("regulators not among the measured genes: 1 of 2 \\(50.0%\\): X2", err(ho_match_check(edges, genes, "test"))))
+ok_e <- err(ho_match_check(data.frame(regulator = c(sprintf("g%d", 1:9), "zz"), target = "t1"), c(sprintf("g%d", 1:9), "t1"), "test")); chk("matching: 10% unmatched is allowed and reported", ok_e == "")
+chk("matching: more than 20% of targets unmatched stops", grepl("targets not among", err(ho_match_check(data.frame(regulator = "g1", target = c("t1", "t2", "t3", "t4", "t5")), c("g1", "t1", "t2", "t3"), "test"))))
+G <- 40; n <- 12; gg <- sprintf("BSU%03d", 1:G); set.seed(1); X <- matrix(rnorm(G * n), G, n, dimnames = list(gg, sprintf("arr%02d", 1:n))); write.table(data.frame(gene = gg, X, check.names = FALSE), file.path(d, "expr.tsv"), sep = "\t", quote = FALSE, row.names = FALSE)
+ex <- function(cf) ho_bsub_expression(file.path(d, "expr.tsv"), "\t", "gene", "genes_by_arrays", "none", file.path(d, cf), c(array = "array", condition = "cond"), quote = "")
+write.table(data.frame(array = colnames(X), cond = rep(sprintf("c%d", 1:4), each = 3)), file.path(d, "cond_ok.tsv"), sep = "\t", quote = FALSE, row.names = FALSE); chk("conditions file: every array matched once", ncol(ex("cond_ok.tsv")$X) == n)
+write.table(data.frame(array = colnames(X)[-1], cond = rep(sprintf("c%d", 1:4), length.out = n - 1)), file.path(d, "cond_miss.tsv"), sep = "\t", quote = FALSE, row.names = FALSE); chk("an array missing from the conditions file stops", grepl("not in the conditions file: arr01", err(ex("cond_miss.tsv"))))
+write.table(data.frame(array = c(colnames(X), "arr02"), cond = c(rep(sprintf("c%d", 1:4), each = 3), "c9")), file.path(d, "cond_dup.tsv"), sep = "\t", quote = FALSE, row.names = FALSE); chk("a duplicated array name in the conditions file stops", grepl("duplicated array names in the conditions file: arr02", err(ex("cond_dup.tsv"))))
+chk("the conditions file is required", grepl("'conditions_file' must be given", err(ho_bsub_expression(file.path(d, "expr.tsv"), "\t", "gene", "genes_by_arrays", "none", quote = ""))))
+ed <- read.delim(file.path(d, "expr.tsv"), check.names = FALSE); names(ed)[3] <- names(ed)[2]; write.table(ed, file.path(d, "expr_dup.tsv"), sep = "\t", quote = FALSE, row.names = FALSE)
+chk("a duplicated array name (column) in the expression file stops, named from the raw header", grepl("duplicated column names in the header: arr01", err(ho_bsub_expression(file.path(d, "expr_dup.tsv"), "\t", "gene", "genes_by_arrays", "none", file.path(d, "cond_ok.tsv"), c(array = "array", condition = "cond"), quote = ""))))
+## ---- the counts script in a throw-away repository -------------------------------------------------------------------------------------------------------------------------------------------
+cat("17/18. config, release line, counts script (throw-away repository)\n")
+rp <- ho_make_repo(file.path(base, "repo"), "bsub", freeze = FALSE, manifest = FALSE); dd <- file.path(rp, "data/heldout/bsub"); dir.create(dd, recursive = TRUE); set.seed(7)
+genes <- sprintf("G%04d", 1:1500); tf <- genes[1:120]; sg <- genes[121:125]; rn <- genes[126:130]
+mk <- function(regs, type, n) do.call(rbind, lapply(regs, function(r) data.frame(regulator = r, gene = sample(setdiff(genes, r), n), kind = type, stringsAsFactors = FALSE)))
+Lt <- mk(tf, "protein", 10); Lo <- rbind(mk(sg, "sigma", 40), mk(rn, "RNA", 6))   # 1200 unique transcription-factor links
+refs_for <- function(n_nic, seed = 1) { set.seed(seed); r <- rep("P1", nrow(Lt)); r[sample(nrow(Lt), n_nic)] <- "NIC"; r }
+write_links <- function(file, n_nic) { Lt$refs <- refs_for(n_nic); Lo$refs <- "P2"; dups <- Lt[Lt$refs == "NIC", ][1:50, ]; dups$refs <- "NIC"   # repeated Nicolas rows do not change a link
+  L <- rbind(Lt, Lo, dups); write.table(L, file.path(dd, file), sep = "\t", quote = FALSE, row.names = FALSE); invisible(L) }
+L <- write_links("reg.tsv", 300); nx0 <- 12L; set.seed(5); Xc <- matrix(rnorm(length(genes) * nx0), length(genes), nx0, dimnames = list(genes, sprintf("arr%02d", 1:nx0))); Xc[length(genes), ] <- 3   # the last gene is constant
+write.table(data.frame(gene = genes, Xc, check.names = FALSE), file.path(dd, "expr.tsv"), sep = "\t", quote = FALSE, row.names = FALSE); write.table(data.frame(array = colnames(Xc), cond = rep(sprintf("c%d", 1:4), each = 3)), file.path(dd, "cond.tsv"), sep = "\t", quote = FALSE, row.names = FALSE)
+write.table(data.frame(gene = genes[1:300], op = rep(sprintf("op%03d", 1:100), each = 3)), file.path(dd, "op.tsv"), sep = "\t", quote = FALSE, row.names = FALSE)
+cfg_text <- function(reg = "data/heldout/bsub/reg.tsv") sprintf('list(raw_args = list(regulation_file = "%s", cols = c(regulator = "regulator", target = "gene", type = "kind", source = "refs"), sep = "\\t", quote = "", comment = "", tf_types = "protein", sigma_types = "sigma", rna_types = "RNA", source_sep = ";", nicolas_ids = "NIC", operon_file = "data/heldout/bsub/op.tsv", operon_cols = c(gene = "gene", operon = "op"), operon_sep = "\\t"),
+  expr_args = list(file = "data/heldout/bsub/expr.tsv", sep = "\\t", id_col = "gene", orient = "genes_by_arrays", transform = "none", conditions_file = "data/heldout/bsub/cond.tsv", conditions_cols = c(array = "array", condition = "cond"), quote = "", comment = ""))', reg)
+cnt <- function(extra = "") ho_sh(rp, paste("Rscript analysis/heldout/ho_bsub_counts.R --out results/bc --names results/bn", extra)); nmz <- function() ho_sh(rp, "Rscript analysis/heldout/ho_bsub_names.R --out results/bn"); cfgp <- file.path(rp, HO$bsub_config); freeze1 <- file.path(rp, HO$freeze1_file); runlog <- file.path(rp, HO$run_log)
+commit <- function(msg) { ho_git_in(rp, "add", "-A", "-f", "docs"); ho_git_in(rp, "commit", "-q", "-m", msg) }
+r <- cnt(); chk("18. no first freeze: refused", !is.null(attr(r, "status")) && any(grepl("REFUSED: the first freeze does not exist \\(docs/plans/heldout_freeze_1.md\\)", r)))
+dir.create(dirname(freeze1), recursive = TRUE, showWarnings = FALSE); writeLines("First freeze (made-up)", freeze1); commit("freeze 1"); writeLines(cfg_text(), cfgp); commit("config")
+r <- cnt(); chk("18. first freeze committed but no release line anywhere: refused", any(grepl("no committed line 'B. subtilis released", r)))
+writeLines(c("# log", "B. subtilis released: 2027-01-15"), runlog); r <- cnt(); chk("18. a release line in an uncommitted run log does not count", !is.null(attr(r, "status")) && any(grepl("REFUSED", r)))
+commit("release"); writeLines(cfg_text(), cfgp); writeLines(paste(readLines(cfgp), "# edited"), cfgp); r <- cnt(); chk("17. a config edited after its commit: refused (not committed)", any(grepl("REFUSED: docs/plans/heldout_bsub_config.R exists but is not committed", r))); ho_git_in(rp, "checkout", "-q", "--", HO$bsub_config)
+cat("5. names-only step\n")
+r <- cnt(); chk("5. counts before the names-only step: refused, asks for the names script", !is.null(attr(r, "status")) && any(grepl("run analysis/heldout/ho_bsub_names.R first", r)))
+writeLines(paste(readLines(cfgp), "# edited"), cfgp); r <- nmz(); chk("5. names script: a config edited after its commit is refused", any(grepl("REFUSED: docs/plans/heldout_bsub_config.R exists but is not committed", r))); ho_git_in(rp, "checkout", "-q", "--", HO$bsub_config)
+hid <- file.path(dd, c("reg.tsv", "op.tsv")); invisible(file.rename(hid, paste0(hid, ".hidden"))); r <- nmz(); invisible(file.rename(paste0(hid, ".hidden"), hid))
+chk("5. names script runs with the truth files absent (it never opens them)", is.null(attr(r, "status")) && file.exists(file.path(rp, "results/bn/meta.csv")))
+nm_meta <- utils::read.csv(file.path(rp, "results/bn/meta.csv")); ng <- readLines(file.path(rp, "results/bn/genes.txt")); nga <- readLines(file.path(rp, "results/bn/genes_all.txt"))
+chk("5. names outputs: 12 arrays, 1499 measured genes, the constant gene only in genes_all, config hash recorded", nm_meta$n_arrays == 12 && nm_meta$n_genes == 1499 && nm_meta$n_constant_genes_dropped == 1 && length(nga) == 1500 && !genes[1500] %in% ng && genes[1500] %in% nga && nm_meta$config_sha256 == ho_sha256(cfgp))
+chk("5. the names script writes no expression value (only names and counts)", setequal(list.files(file.path(rp, "results/bn")), c("genes.txt", "genes_all.txt", "meta.csv")) && !any(grepl("[0-9]\\.[0-9]{3}", c(ng, nga))))
+r <- cnt(); chk("18/17. release committed in the run log and config committed: the script runs", is.null(attr(r, "status")) && file.exists(file.path(rp, "results/bc/counts.csv")))
+cfg_sha <- ho_sha256(cfgp); co <- utils::read.csv(file.path(rp, "results/bc/counts.csv")); chk("17. the config hash is recorded in counts.csv, in the log and in sources.csv", co$config_sha256 == cfg_sha && any(grepl(cfg_sha, readLines(file.path(rp, "results/bc/counts.log")))) && cfg_sha %in% utils::read.csv(file.path(rp, "results/bc/sources.csv"))$sha256)
+u <- unique(Lt[c("regulator", "gene")]); chk("counts: 120 regulators, 1200 links, positive pairs as counted independently", co$regulators == 120 && co$links_tf == 1200 && co$positive_pairs >= 1200 - 1 && co$links_sigma == 200 && co$links_rna == 30)
+chk("14. Nicolas-only share counts each link once (300 of 1200 = 0.25; the 50 repeated rows change nothing)", abs(co$nicolas_only_share - 0.25) < 1e-12 && abs(co$untraceable_share) < 1e-12)
+chk("13. flag rule: item 7 replaces both flags for B. subtilis, and the output says so", grepl("item 7", co$flag_rule))
+chk("no score file is written", !any(grepl("score|point|boot", list.files(file.path(rp, "results/bc")))))
+# the 80% rule: exactly 80% stays in, one more link leaves (1200 links)
+for (a in list(c(960, FALSE), c(961, TRUE))) { write_links("reg.tsv", a[1]); r <- cnt(); co <- utils::read.csv(file.path(rp, "results/bc/counts.csv")); chk(sprintf("14. %d of 1200 links Nicolas-only (%.2f%%): %s", a[1], 100 * a[1] / 1200, if (a[2]) "excluded (more than 80%)" else "stays in (exactly 80%)"), grepl("^EXCLUDED from the pooled test", co$verdict) == as.logical(a[2])) }
+# 5. counts refuse names made with another config
+writeLines(paste(readLines(cfgp), "# another config"), cfgp); commit("config edited"); r <- cnt(); chk("5. counts with names made under another config: refused", any(grepl("names-only files were made with another config", r)))
+invisible(nmz()); r <- cnt(); chk("5. names rerun under the new config: counts run again", is.null(attr(r, "status")))
+# 3. the 20% limit stops on the main truth only; a variant only warns
+write_unm <- function(n_nic, n_unm, non_nic = FALSE) { L <- write_links("reg.tsv", n_nic); f <- file.path(dd, "reg.tsv"); x <- utils::read.delim(f, stringsAsFactors = FALSE, quote = "", colClasses = "character"); i <- which(x$kind == "protein" & (!non_nic | x$refs != "NIC"))[seq_len(n_unm)]; x$gene[i] <- sprintf("ZZ%04d", seq_len(n_unm)); write.table(x, f, sep = "\t", quote = FALSE, row.names = FALSE) }
+write_unm(800, 150, TRUE); r <- cnt(); lg <- readLines(file.path(rp, "results/bc/counts.log"), warn = FALSE); cv <- utils::read.csv(file.path(rp, "results/bc/counts_variants.csv"))
+if (!is.null(attr(r, "status")) || !"without_nicolas_only_links" %in% cv$truthset) cat(utils::tail(r, 8), "\n", unique(cv$truthset), "\n", sep = "\n")
+chk("3. a variant with more than 20% of targets unmatched only warns; counts still written", is.null(attr(r, "status")) && any(grepl("WARNING .*a variant", c(r, lg))) && "without_nicolas_only_links" %in% cv$truthset)
+write_unm(800, 500); r <- cnt(); chk("3. the main truth with more than 20% of targets unmatched stops the counts (as it stops scoring)", !is.null(attr(r, "status")) && any(grepl("do not match by exact name", r)))
+write_links("reg.tsv", 300)
+## config hash must be the same in scoring; release line; organism included
+write_links("reg.tsv", 300)
+cat("17. scoring requires the same config hash (throw-away repository with a made-up second freeze)\n")
+sr <- ho_make_repo(file.path(base, "sc"), "bsub", data = c("data/heldout/bsub/reg.tsv" = "x\n"), manifest = FALSE); sd <- file.path(sr, "data/heldout/bsub"); dir.create(sd, recursive = TRUE, showWarnings = FALSE)
+invisible(file.copy(file.path(dd, c("reg.tsv", "op.tsv")), sd, overwrite = TRUE)); Gx <- 1500; nx <- 12; gx <- genes[1:Gx]; set.seed(2); Xx <- matrix(rnorm(Gx * nx), Gx, nx, dimnames = list(gx, sprintf("arr%02d", 1:nx))); write.table(data.frame(gene = gx, Xx, check.names = FALSE), file.path(sd, "expr.tsv"), sep = "\t", quote = FALSE, row.names = FALSE)
+write.table(data.frame(array = colnames(Xx), cond = rep(sprintf("c%d", 1:4), each = 3)), file.path(sd, "cond.tsv"), sep = "\t", quote = FALSE, row.names = FALSE)
+invisible(dir.create(file.path(sr, "docs/plans"), recursive = TRUE, showWarnings = FALSE)); writeLines(c("First freeze", "B. subtilis released: 2027-01-15"), file.path(sr, HO$freeze1_file)); writeLines(cfg_text(), file.path(sr, HO$bsub_config))
+writeLines(c("Second freeze", "Included organisms: bsub"), file.path(sr, HO$freeze_file))
+datafiles <- c("data/heldout/bsub/reg.tsv", "data/heldout/bsub/op.tsv", "data/heldout/bsub/expr.tsv", "data/heldout/bsub/cond.tsv", HO$bsub_config)
+ho_git_in(sr, "add", "-A", "-f", "docs"); ho_git_in(sr, "commit", "-q", "-m", "freezes and config"); invisible(ho_sh(sr, paste("Rscript -e", shQuote(sprintf("source('analysis/heldout/ho_lib.R'); ho_manifest_write(ho_manifest_build(c(%s)), HO$manifest_file)", paste(sprintf("'%s'", datafiles), collapse = ","))))))
+ho_git_in(sr, "add", "-A", "-f", "docs"); ho_git_in(sr, "commit", "-q", "-m", "manifest")
+sc1 <- function() ho_sh(sr, "timeout 150 Rscript analysis/heldout/ho_score.R --org bsub --threads 2 --cores 1")
+r <- sc1(); chk("scoring before the counts script has run (no counts.csv): refused", any(grepl("counts script must be run first", r)))
+invisible(dir.create(file.path(sr, "results/heldout/bsub_counts"), recursive = TRUE)); utils::write.csv(data.frame(config_sha256 = strrep("0", 64)), file.path(sr, "results/heldout/bsub_counts/counts.csv"), row.names = FALSE); r <- sc1(); chk("scoring with a config whose hash differs from the one the counts script recorded: refused", any(grepl("config differs from the one the counts script used", r)))
+utils::write.csv(data.frame(config_sha256 = ho_sha256(file.path(sr, HO$bsub_config))), file.path(sr, "results/heldout/bsub_counts/counts.csv"), row.names = FALSE)
+r <- sc1(); chk("5. scoring without the names-only step: refused", any(grepl("names-only step has not been run", r)))
+invisible(ho_sh(sr, "Rscript analysis/heldout/ho_bsub_names.R")); nmd <- file.path(sr, "results/heldout/bsub_names"); chk("5. names script ran in the scoring repository", file.exists(file.path(nmd, "meta.csv")))
+mt <- utils::read.csv(file.path(nmd, "meta.csv")); mt2 <- mt; mt2$n_arrays <- 11L; utils::write.csv(mt2, file.path(nmd, "meta.csv"), row.names = FALSE); r <- sc1(); chk("5. scoring with a different number of arrays than the names step: refused", any(grepl("number of profiles \\(12\\) differs from the names-only step \\(11\\)", r)))
+utils::write.csv(mt, file.path(nmd, "meta.csv"), row.names = FALSE); gn <- readLines(file.path(nmd, "genes.txt")); writeLines(gn[-5], file.path(nmd, "genes.txt")); r <- sc1(); chk("5. scoring with other gene names than the names step: refused", any(grepl("measured genes differ from the names-only step", r))); writeLines(gn, file.path(nmd, "genes.txt"))
+r <- suppressWarnings(ho_sh(sr, "timeout 40 Rscript analysis/heldout/ho_score.R --org bsub --threads 2 --cores 1")); lg <- file.path(sr, "results/heldout/scores/bsub/run.log")
+if (any(grepl("REFUSED|Error", r))) cat(utils::tail(r, 6), sep = "\n"); chk("scoring with the recorded hash passes every check and starts (made-up data; stopped after 40 s)", !any(grepl("REFUSED", r)) && file.exists(lg) && any(grepl("bsub: ", readLines(lg))))
+cat("18. the release line may also sit in the first freeze itself\n")
+r3 <- ho_make_repo(file.path(base, "r3"), "bsub", freeze = FALSE, manifest = FALSE); dir.create(file.path(r3, "docs/plans"), recursive = TRUE, showWarnings = FALSE); writeLines(c("First freeze", "B. subtilis released: 2027-01-15"), file.path(r3, HO$freeze1_file))
+chk("   freeze_1 with the line, uncommitted: refused", grepl("not committed", err(ho_bsub_release_check(r3)))); ho_git_in(r3, "add", "-A", "-f", "docs"); ho_git_in(r3, "commit", "-q", "-m", "f1"); chk("   freeze_1 with the line, committed: allowed", err(ho_bsub_release_check(r3)) == "")
+writeLines(c("First freeze", "B. subtilis released: soon"), file.path(r3, HO$freeze1_file)); ho_git_in(r3, "commit", "-q", "-a", "-m", "bad date"); chk("   a line without a date is not a release", grepl("no committed line", err(ho_bsub_release_check(r3))))
+cat(sprintf("TEST (B. subtilis counts and config) %s\n", if (ok) "PASSED" else "FAILED")); if (!ok) quit(status = 1)

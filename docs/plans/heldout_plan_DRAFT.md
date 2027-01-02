@@ -43,7 +43,7 @@ Sources, file locations and per-dataset notes are in section 2 of `heldout_batte
 ## 4. Data and truth rules (the same for all four)
 
 1. **Expression.** The published log-scale matrix as distributed, run through the same code as the six earlier datasets. Arabidopsis is the exception: RMA over all 915 raw files, already done. Genes with zero variance are removed; probe sets are collapsed to genes by the existing rule.
-2. **Replicates.** Profiles as published, not averaged. Averaging per condition is reported as a sensitivity analysis.
+2. **Replicates.** Profiles as published, not averaged. Averaging per condition is reported as a sensitivity analysis for *M. tuberculosis* and *B. subtilis*; the other two tables carry no condition record.
 3. **Genes and pairs scored.** Known regulators by genes with at least one known edge. Genes with no known edge are dropped.
 4. **Co-membership.** Genes sharing a regulon of 5 to 500 genes, with same-operon pairs removed where an operon table exists. Same-operon regulator-to-target pairs stay in the main score, as in 2007; dropping them is a sensitivity analysis.
 5. **Regulators.** Transcription factors only. For *B. subtilis*, sigma factors and regulatory RNAs are left out of the main analysis and added in a sensitivity analysis.
@@ -55,8 +55,11 @@ Sources, file locations and per-dataset notes are in section 2 of `heldout_batte
    - no expression sample comes from the experiments that produced the truth;
    - the truth was not inferred from co-variation of expression.
 
+   Checked on 1 January 2027: the *M. tuberculosis* profiles are all RNA sequencing and its truths come from ChIP sequencing and microarrays; the *P. aeruginosa* profiles are all microarrays and its truth is ChIP sequencing. A condition that has not been verified counts as failed.
+
    A dataset that fails is excluded and reported as excluded, with the reason. For *B. subtilis*, item 7 replaces the last two conditions.
 7. ***B. subtilis* truth and the Nicolas arrays.** SubtiWiki is curated from many papers, and some regulator-to-gene links may rest on the same arrays used here as expression data. *B. subtilis* is kept and this is disclosed (decision of the principal investigator, 1 January 2027).
+   - A link is counted once, with the sources of all its rows united. A link with any source that cannot be traced is not called Nicolas-only.
    - After release, the counts-only script reports the share of links whose only cited source is the Nicolas study, and the share whose source cannot be traced.
    - The pooled result without the Nicolas-only links is always reported too.
    - *B. subtilis* leaves the pooled test only if Nicolas-only links are the vast majority, set here at more than 80%.
@@ -67,7 +70,7 @@ Sources, file locations and per-dataset notes are in section 2 of `heldout_batte
 
 Two sources are measured and their variances added:
 - **Which regulators are labelled.** Paired bootstrap, 1,000 replicates, the same resample for every method. Clusters of regulators with similar target sets are resampled together (average linkage, Jaccard index at least 0.25, computed from the truth alone). The plain regulator bootstrap is reported beside it. One draw of regulators drives both factors of Q.
-- **Which profiles were measured.** 20 random halves of the profiles, drawn by whole study or condition where the records allow, with every method recomputed. The variance across halves estimates the variance of the full set. It may recover only about 80% of it, so the check on single organisms (section 6) has a false-alarm rate of about 6 to 7%, not 5%. The pooled test is hardly affected.
+- **Which profiles were measured.** 20 random halves of the profiles, drawn by whole study or condition where the records allow, with every method recomputed. *M. tuberculosis* (53 studies) and Arabidopsis (31 series) are halved by whole study and *B. subtilis* by condition. *P. aeruginosa* has no study record, so its halves are random profiles. The variance across halves estimates the variance of the full set. It may recover only about 80% of it, so the check on single organisms (section 6) has a false-alarm rate of about 6 to 7%, not 5%. The pooled test is hardly affected.
 
 *M. tuberculosis* enters as the mean of its two truths' log ratios. Its bootstrap draws from the 194 regulators once per replicate and applies the draw to both truths; its clusters are computed on each regulator's targets from the two truths combined.
 
@@ -107,7 +110,7 @@ CD4 T-cell Perturb-seq, GEUVADIS lymphoblastoid cells and mouse embryonic stem c
 3. **Release.** The principal investigator releases *B. subtilis* in writing.
 4. **Counts only.** A script applies the frozen rules to *B. subtilis* and writes the number of regulators, clusters, groups and the inclusion verdict. It computes no score.
 5. **Second freeze.** The counts and the verdict are committed. Between the freezes, only loader faults that stop a file being read may be fixed, and each is logged. After the second freeze no included organism may be withdrawn.
-6. **Score all included organisms once.** Scores are written to files that nobody opens until every organism has finished. All are then read together, so no organism's result can affect another's handling. Completion is checked by file presence and row counts only. If a run cannot finish, that organism is reported as not completed and the rules for the remaining number apply.
+6. **Score all included organisms once.** Scores are written to files that nobody opens until every organism has finished. All are then read together, so no organism's result can affect another's handling. Completion is checked by file presence, row counts and the absence of missing values only. No result is printed while an included organism is unfinished. If a run cannot finish, that is first committed with its reason in `heldout_run_log.md`; the organism is then reported as not completed and the rules for the remaining number apply. Scoring stops if any data file, script or installed package differs from the committed list of file hashes (`heldout_manifest.tsv`), and a finished organism cannot be scored again.
 
 7. **Update the truth inventory.** `docs/truth_inventory.md` is brought up to date and summarised with the result: which truths are now used, which are still unused, and what each is kept for.
 
@@ -149,6 +152,7 @@ These figures replace every earlier power figure for the held-out tests. An earl
 - A width derived from each gene's own scores was tested once and lost; width 1 stayed.
 - *B. subtilis* was first planned as a separate test that would never be pooled. It was moved into the group, before any of its data were opened, because power calculations on earlier data showed the separate test would most likely be inconclusive.
 - *P. aeruginosa* is a close relative of *E. coli*. *M. tuberculosis*, *B. subtilis* and Arabidopsis are more distant.
+- The *P. aeruginosa* table does not say which study each profile came from. Its noise from profiles is therefore probably understated, and its own interval too narrow. In simulation the pooled test was barely affected (false-alarm rate 0.050 to 0.055).
 - Three of the truths are or include binding, which is not the same as regulation. Those for *M. tuberculosis* and *P. aeruginosa* come from strains that overexpress the factor. Some *M. tuberculosis* expression studies come from the laboratories that made its truth.
 
 **What a pass would support:** the method ranks genes better than CLR 2007 on average across organisms like these four. **What it would not support:** that it is better in every organism, that it is within some percentage of the best method, or that the two primaries are equal.
@@ -196,5 +200,6 @@ These figures replace every earlier power figure for the held-out tests. An earl
 - *B. subtilis*, from public descriptions only: whether GSE27219 has a gene-level table, and how SubtiWiki records the evidence for each edge.
 - *P. aeruginosa*: which rule reproduces the paper's 81,009 peaks.
 - Done 1 January 2027: regulator clusters for *M. tuberculosis* and *P. aeruginosa* (`heldout_cluster_counts.md`). *P. aeruginosa* gives 39,347 regulator-to-gene pairs against 39,818 in the earlier count (1.2% fewer, probably retired gene identifiers); the annotation now on file is the one to freeze. The earlier figure of 140 regulators with targets in both series was wrong; it is 116.
-- Memory and time for Arabidopsis, from a test run with no truth loaded.
+- Done 1 January 2027: memory and time for Arabidopsis, from a test run with no truth loaded. One full run takes 57 minutes and 35 GB; 20 half-samples take about 18 hours in sequence.
+- Done 1 January 2027: independent review of the scoring code. The statistics were confirmed; the faults found in the procedure were fixed, rechecked by the same reviewer in a full rehearsal on made-up data, and covered by 11 test files, all passing.
 - Human and mouse group: the unverified counts listed in `heldout_battery_DRAFT.md`, section 9.
