@@ -1,6 +1,6 @@
-# Held-out test on four organisms: pre-registration DRAFT (not frozen)
+# Held-out test on four organisms: pre-registration
 
-**Status.** Draft of 1 January 2027. It replaces `bsub_preregistration_DRAFT.md` and `heldout_battery_DRAFT.md`, which are kept as history. The principal investigator decided on 1 January 2027 to treat the two held-out tests as one. The decisions in section 12 were made on 1 January 2027. Nothing binds until the freeze entry (section 9) is committed. **B. subtilis stays sealed until the principal investigator releases it.** No method has been scored on any dataset below, and no *B. subtilis* expression, regulon or operon file has been opened. The truth files of the other three organisms were opened for counting only. Independently reviewed 1 January 2027; the reviewer's fixes are included.
+**Status.** First freeze, 1 January 2027 (`heldout_freeze_1.md`). The file keeps its draft name because the scoring code refers to it. It replaces `bsub_preregistration_DRAFT.md` and `heldout_battery_DRAFT.md`, which are kept as history. The principal investigator decided on 1 January 2027 to treat the two held-out tests as one. The decisions in section 12 were made on 1 January 2027. **B. subtilis stays sealed until the principal investigator releases it.** No method has been scored on any dataset below, and no *B. subtilis* expression, regulon or operon file has been opened. The truth files of the other three organisms were opened for counting only. Independently reviewed 1 January 2027; the reviewer's fixes are included.
 
 ## 1. Question and claim
 
@@ -65,6 +65,13 @@ Sources, file locations and per-dataset notes are in section 2 of `heldout_batte
    - *B. subtilis* leaves the pooled test only if Nicolas-only links are the vast majority, set here at more than 80%.
 
    What is known from published text, with no regulon file opened: the Nicolas study assigned promoters to **sigma factors** (2,935 promoters; doi:10.1126/science.1206848), and sigma factors are outside the main analysis (item 5). A database from 2008, before the arrays, already listed 120 binding factors and 1,475 regulatory relations from 947 papers (DBTBS, PMC2247474). SubtiWiki calls its links experimentally validated, and no passage read credits them to the arrays; the papers were not all readable in full, and none gives the evidence behind each link. A vast majority is therefore very unlikely, but the share is not known.
+
+8. ***B. subtilis* files, rules written before any of them was opened.**
+   - **Gene values.** The depositors' gene-level table on the log scale, if there is one. Otherwise a gene's value in an array is the median of the published normalised log2 signals of the probes lying wholly inside its coding sequence on the coding strand; genes with fewer than 3 such probes are dropped. No further normalisation.
+   - **Names.** Genes are matched by locus tag where both tables give one; otherwise by gene name, first exactly and then ignoring upper and lower case, because regulators are often written as proteins (AbrB for *abrB*). A name that matches no gene or more than one is dropped and counted.
+   - **Several rows for one gene** in the expression table: the mean, as for Arabidopsis.
+   - **Regulator type.** As SubtiWiki labels it. A regulator with no label counts as a transcription factor only if SubtiWiki describes it as a DNA-binding or transcriptional regulator; the number of such cases is reported.
+   - **Converting files.** If the released files do not fit the loader, a separate script rewrites them under these rules only. It is committed and logged before the counts are made, and it reads truth and expression in separate runs.
 
 ## 5. Noise in each organism's estimate
 
@@ -195,11 +202,11 @@ These figures replace every earlier power figure for the held-out tests. An earl
 | Order of scoring | not applicable | one after another | all read together |
 | Scores at other attention widths | reported | none | dropped; the width question is closed |
 
-## 14. To verify before the first freeze
+## 14. Checks made before the first freeze
 
-- *B. subtilis*, from public descriptions only: whether GSE27219 has a gene-level table, and how SubtiWiki records the evidence for each edge.
-- *P. aeruginosa*: which rule reproduces the paper's 81,009 peaks.
+- Not settled: whether GSE27219 has a gene-level table, and how SubtiWiki records the source of each link. Section 4, item 8 gives the rule for either case. If no source is recorded, the Nicolas-only share cannot be counted; *B. subtilis* then stays in and this is disclosed.
+- Not settled: which rule gives the 81,009 peaks in the *P. aeruginosa* paper. It does not affect the truth used here, which takes all 117,553 deposited peaks.
 - Done 1 January 2027: regulator clusters for *M. tuberculosis* and *P. aeruginosa* (`heldout_cluster_counts.md`). *P. aeruginosa* gives 39,347 regulator-to-gene pairs against 39,818 in the earlier count (1.2% fewer, probably retired gene identifiers); the annotation now on file is the one to freeze. The earlier figure of 140 regulators with targets in both series was wrong; it is 116.
 - Done 1 January 2027: memory and time for Arabidopsis, from a test run with no truth loaded. One full run takes 57 minutes and 35 GB; 20 half-samples take about 18 hours in sequence.
 - Done 1 January 2027: independent review of the scoring code. The statistics were confirmed; the faults found in the procedure were fixed, rechecked by the same reviewer in a full rehearsal on made-up data, and covered by 11 test files, all passing.
-- Human and mouse group: the unverified counts listed in `heldout_battery_DRAFT.md`, section 9.
+- Left for later, with the human and mouse group: the unverified counts listed in `heldout_battery_DRAFT.md`, section 9.
