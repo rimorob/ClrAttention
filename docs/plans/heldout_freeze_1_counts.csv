@@ -1,0 +1,8 @@
+"org","truth","regulators","known_genes","positive_pairs","universe_pairs","base_rate","regulator_clusters","clusters_J0.10","clusters_J0.50","groups_5_500","genes_in_groups","comembership_positive_pairs","comembership_pairs","same_operon_tf_pairs","same_operon_comembership_pairs_removed","regulators_not_in_expression"
+"mtb","binding",137,2476,6317,329759,0.019156414229786,119,98,133,92,2431,453849,2953665,NA,0,0
+"mtb","overexpression",179,2724,8753,471486,0.0185647081779735,156,116,171,124,2407,566169,2895621,NA,0,2
+"paer","union",170,4439,39347,740095,0.0531647964112715,95,35,167,143,3550,1399124,6297382,69,2093,0
+"paer","both_series_gene",90,1318,4149,114525,0.0362278978388998,65,32,88,69,1246,187087,775294,6,341,0
+"paer","both_series_factor",116,4303,31106,492362,0.0631770932768979,63,19,115,96,3230,1194281,5213012,51,1823,0
+"athal","primary",345,14441,72404,4922460,0.0147089057097468,132,74,273,345,14374,4830911,103298751,NA,0,0
+"athal","top500_nearest",345,9767,33613,3309930,0.0101551996567903,152,87,284,345,9615,1135407,46219305,NA,0,0
